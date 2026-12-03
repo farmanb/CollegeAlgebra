@@ -99,28 +99,39 @@
 
   <exercises component="web">
     <exercise xml:id="exercise-circles-equation_from_radius_and_center">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Write down the equation of the circle of radius <m>\sqrt{2}</m> centered at <m>(-3, 1)</m>.
       </p>
+      </statement>
     </exercise>
     
     <exercise xml:id="exercise-circles-radius_and_center_from_equation">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Find the center and radius of the circle
 	<md>(x - 3)^2 + (y - 17)^2  = 1225.</md>
 	Sketch a graph of the equation.
       </p>
+      </statement>
     </exercise>
 
     <exercise xml:id="exercise-circles-radius_from_two_points">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Find the radius of the circle with center <m>(2,3)</m> that passes through the point <m>(-1,7)</m>.
 	Write the equation of this circle in standard form.
 	Sketch a graph of the circle.
       </p>
+      </statement>
     </exercise>
 
     <exercise xml:id="exercise-circles-equation_from_diameter">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	The endpoints of a diameter of a circle are <m>(2,2)</m> and <m>(4,4)</m> as in <xref ref="fig-diameter_exercise"/>.
 	Write the equation for this circle in standard form.
@@ -140,6 +151,7 @@
 		</prefigure>
 	</image>
       </figure>
+      </statement>
     </exercise>
   </exercises>
 </section>

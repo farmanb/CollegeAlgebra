@@ -908,6 +908,7 @@
 
   <exercises component="web">
     <exercise xml:id="exercise-sets-interval-notation">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>
 	<p>
 	  Write the real numbers that are at least as large as 2 and less than 5 in set notation.
@@ -916,6 +917,7 @@
     </exercise>
 
     <exercise xml:id="exercise-sets-intersection_rays">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>
 	<p>
 	  Write <m>[0,\infty) \cap (-\infty, 5)</m> in set notation.
@@ -925,6 +927,7 @@
     </exercise>
     
     <exercise xml:id="exercise-sets-intersection_finite_intervals">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>
 	<p>
 	  Write <m>[0,5) \cap (3, 5)</m> in set notation.
@@ -934,6 +937,7 @@
     </exercise>
   
     <exercise xml:id="exercise-sets-union_finite_intervals">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>
 	<p>
 	  Write <m>[0,5) \cup (3, 5)</m> in set notation.
@@ -943,6 +947,7 @@
     </exercise>
     
     <exercise xml:id="exercise-sets-union_rays">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>
 	<p>
 	  Write <m>[0,\infty) \cup (-\infty, 5)</m> in set notation.

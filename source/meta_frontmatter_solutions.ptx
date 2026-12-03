@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Front matter for the solutions manual (solutions-manual.ptx).  -->
+<!-- It omits the license statement of the book, since the manual -->
+<!-- is not distributed under that license.                       -->
+
+<frontmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="frontmatter">
+  <bibinfo>
+    <author>
+      <personname>Blake Farman</personname>
+      <department>Mathematics and Statistics</department>
+      <institution>Louisiana Tech University</institution>
+    </author>
+    <date>
+      <today />
+    </date>
+    <website>
+      <url href="https://blakefarman.phd"/>
+    </website>
+
+    <copyright>
+      <year>2020<ndash />2024</year>
+      <holder>Blake Farman</holder>
+    </copyright>
+  </bibinfo>
+  <titlepage>
+    <titlepage-items/>
+  </titlepage>
+
+  <colophon>
+    <colophon-items/>
+  </colophon>
+</frontmatter>
+

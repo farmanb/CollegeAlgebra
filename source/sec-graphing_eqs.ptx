@@ -429,31 +429,43 @@
     </introduction>
     
     <exercise xml:id="exercise-graphing_eqs-find_x_intercept">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Find the value of <m>x</m> such that the point <m>(x,0)</m> lies on the graph of the equation.
 	Plot this point on the graph above and label it.
       </p>
+      </statement>
     </exercise>
 
     <exercise xml:id="exercise-graphing_eqs-find_y_intercept">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Find the value of <m>y</m> such that the point <m>(0,y)</m> lies on the graph of the equation.
 	Plot this point on the graph above and label it.
       </p>
+      </statement>
     </exercise>
     
     <exercise xml:id="exercise-graphing_eqs-point_on_graph">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Is the point <m>(-3,-4)</m> on the graph of the equation?
 	Justify your answer using the equation of the graph.
       </p>
+      </statement>
     </exercise>
     
     <exercise xml:id="exercise-graphing_eqs-point_not_on_graph">
+      <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
+      <statement>
       <p>
 	Is the point <m>\left(4,\frac{1}{2}\right)</m> on the graph of the equation?
 	Justify your answer using the equation of the graph.
       </p>
+      </statement>
     </exercise>
   </exercises>
 </section>

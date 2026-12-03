@@ -548,6 +548,7 @@
 	</p>
       </introduction>
       <exercise xml:id="exercise-functions-domain_codomain_range-sqrt">
+        <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
 	<statement>
 	  <p>
 	    <m>f(x) = \sqrt{x}</m>
