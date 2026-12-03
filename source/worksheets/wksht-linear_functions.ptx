@@ -40,9 +40,15 @@
 	Find the <m>x</m>- and <m>y</m>-intercepts of the linear equation <m>5x - 2y = 10</m> and sketch the graph of the equation.
       </p>
       <image>
-	<latex-image >
-	  <xi:include parse="text" href="../tex/10_10_grid.tex" />
-	</latex-image>
+        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+        <description>
+          <p>
+            The grid has axes labelled <m>x</m> and <m>y</m>, with integer tick marks from <m>-10</m> to <m>10</m> on each axis and no graph drawn on it.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-linear_functions-grid">
+          <xi:include href="../prefigure/10_10_grid.xml"/>
+        </prefigure>
       </image>
     </exercise>
   </page>
@@ -74,41 +80,87 @@
       <sbsgroup>
 	<sidebyside>
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="../tex/wksht-lin_eq-match_grid_e.tex"/>
-	    </latex-image>
+	    <shortdescription>A horizontal line one unit above the x-axis.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a horizontal line on a coordinate grid from -5 to 5 on both axes.
+	        The line crosses the <m>y</m>-axis at <m>(0, 1)</m> and extends across the full width of the grid, so it does not cross the <m>x</m>-axis.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-wksht-lin_eq-match_grid_e">
+	      <xi:include href="../prefigure/wksht-lin_eq-match_grid_e.xml"/>
+	    </prefigure>
 	  </image> 
 	  
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="../tex/wksht-lin_eq-match_grid_a.tex"/>
-	    </latex-image>
+	    <shortdescription>A line that falls from left to right and crosses the y-axis above the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a single straight line on a coordinate grid from -5 to 5 on both axes.
+	        The line falls from left to right and crosses the <m>y</m>-axis at <m>(0, 2)</m> and the <m>x</m>-axis at <m>(\frac{4}{3}, 0)</m>.
+	        It runs from <m>(-2, 5)</m> at the top edge of the grid to <m>(\frac{14}{3}, -5)</m> at the bottom edge.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-wksht-lin_eq-match_grid_a">
+	      <xi:include href="../prefigure/wksht-lin_eq-match_grid_a.xml"/>
+	    </prefigure>
 	  </image>
 
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="../tex/wksht-lin_eq-match_grid_d.tex"/>
-	    </latex-image>
+	    <shortdescription>A line that falls from left to right and crosses the y-axis below the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a single straight line on a coordinate grid from -5 to 5 on both axes.
+	        The line falls from left to right and crosses the <m>y</m>-axis at <m>(0, -2)</m> and the <m>x</m>-axis at <m>(-3, 0)</m>.
+	        It runs from <m>(-5, \frac{4}{3})</m> at the left edge of the grid to <m>(4.5, -5)</m> at the bottom edge.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-wksht-lin_eq-match_grid_d">
+	      <xi:include href="../prefigure/wksht-lin_eq-match_grid_d.xml"/>
+	    </prefigure>
 	  </image>
 	</sidebyside>
 
 	<sidebyside>
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="../tex/wksht-lin_eq-match_grid_f.tex"/>
-	    </latex-image>
+	    <shortdescription>A horizontal line one unit below the x-axis.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a horizontal line on a coordinate grid from -5 to 5 on both axes.
+	        The line crosses the <m>y</m>-axis at <m>(0, -1)</m> and extends across the full width of the grid, so it does not cross the <m>x</m>-axis.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-wksht-lin_eq-match_grid_f">
+	      <xi:include href="../prefigure/wksht-lin_eq-match_grid_f.xml"/>
+	    </prefigure>
 	  </image>
 
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="../tex/wksht-lin_eq-match_grid_b.tex"/>
-	    </latex-image>
+	    <shortdescription>A line that rises from left to right and crosses the y-axis above the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a single straight line on a coordinate grid from -5 to 5 on both axes.
+	        The line rises from left to right and crosses the <m>y</m>-axis at <m>(0, 2)</m> and the <m>x</m>-axis at <m>(-\frac{4}{3}, 0)</m>.
+	        It runs from <m>(-\frac{14}{3}, -5)</m> at the bottom edge of the grid to <m>(2, 5)</m> at the top edge.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-wksht-lin_eq-match_grid_b">
+	      <xi:include href="../prefigure/wksht-lin_eq-match_grid_b.xml"/>
+	    </prefigure>
 	  </image>
 
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="../tex/wksht-lin_eq-match_grid_c.tex"/>
-	    </latex-image>
+	    <shortdescription>A line that rises from left to right and crosses the y-axis below the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a single straight line on a coordinate grid from -5 to 5 on both axes.
+	        The line rises from left to right and crosses the <m>y</m>-axis at <m>(0, -2)</m> and the <m>x</m>-axis at <m>(3, 0)</m>.
+	        It runs from <m>(-4.5, -5)</m> at the bottom edge of the grid to <m>(5, \frac{4}{3})</m> at the right edge.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-wksht-lin_eq-match_grid_c">
+	      <xi:include href="../prefigure/wksht-lin_eq-match_grid_c.xml"/>
+	    </prefigure>
 	  </image>
 	</sidebyside>
       </sbsgroup>

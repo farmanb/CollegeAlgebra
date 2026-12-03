@@ -35,9 +35,19 @@
     <figure xml:id="fig-slope">
       <caption>The slope of the line through the points <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m>.</caption>
       <image xml:id="img-slope">
-	<latex-image label="tikz-slope">
-	  <xi:include parse="text" href="tex/slope.tex"/>
-	</latex-image>
+        <shortdescription>A line with a right triangle drawn between two points on it, showing the horizontal and vertical changes.</shortdescription>
+        <description>
+          <p>
+            The picture shows a line that rises from left to right on a coordinate grid.
+            Two points on the line are marked and labelled <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m>, with the second point above and to the right of the first.
+            A horizontal segment runs from the first point to the right, and a vertical segment rises from its right end to the second point, so the two segments and the line form a right triangle.
+            The horizontal segment is labelled <m>x_2 - x_1</m> and the vertical segment is labelled <m>y_2 - y_1</m>.
+            The values <m>x_1</m> and <m>x_2</m> are marked on the <m>x</m>-axis, with the segment between them highlighted in green, and the values <m>y_1</m> and <m>y_2</m> are marked on the <m>y</m>-axis, with the segment between them highlighted in red.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-slope">
+          <xi:include href="prefigure/slope.xml"/>
+        </prefigure>
       </image>
     </figure>
     

@@ -173,60 +173,35 @@
 	      <figure xml:id="fig-quadratic-parabola_shifted_left">
 		<caption>Translate the graph of <m>y = x^2</m> to the left by <m>1</m></caption>
 		<image xml:id="img-quadratic-parabola_shifted_left">
-		  <latex-image label="tikz-quadratic-parabola_shifted_left">
-		    \begin{tikzpicture}
-		    \draw[very thin,color=gray] (-4,-4) grid (4,4);
-		    \draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		    \draw[very thick,->] (0,-4.2) -- (0,4.2) node[above] {$y$};
-		    
-		    \begin{scope}
-		    \clip (-4,-4) rectangle (4,4);
-		    \draw [color=blue,thick,dashed] plot[smooth,samples=500,domain=-4:4] (\x,{(\x)^2});
-		    \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] (\x,{(\x+1)^2});
-		    \end{scope}
-
-		    \node at (0,0) {$\bullet$};
-		    \node [below right] at (0,0) {$(0,0)$};
-
-		    \node at (-1,0) {$\bullet$};
-		    \node [below] at (-1,0) {$(-1,0)$};
-
-		    \node at (0,1) {$\bullet$};
-		    \node [right] at (0,1) {$(0,1)$};
-
-		    <!-- \draw [->,thick,color=red] (1.5, {(1.5)^2}) -\- (.5,{(1.5)^2}); -->
-		    \end{tikzpicture}
-		  </latex-image>
+		  <shortdescription>The parabola y = x^2 drawn dashed together with a solid copy shifted one unit to the left.</shortdescription>
+		  <description>
+		    <p>
+		      The picture shows two parabolas on a coordinate grid from -4 to 4 on both axes.
+		      The dashed parabola is the graph of <m>y = x^2</m> with its vertex at <m>(0, 0)</m>.
+		      The solid parabola has the same shape but is shifted one unit to the left, so its vertex is at <m>(-1, 0)</m>.
+		      The points <m>(0, 0)</m>, <m>(-1, 0)</m>, and <m>(0, 1)</m> are marked and labelled, where <m>(0, 1)</m> lies on the solid parabola.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-quadratic-parabola_shifted_left">
+		    <xi:include href="prefigure/quadratic/parabola_shifted_left.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	      <figure xml:id="fig-quadratic-stretch">
 		<caption>Stretch the graph of <m>y = (x + 1)^2</m> by a factor of <m>2</m></caption>
 		<image xml:id="img-quadratic-stretch">
-		  <latex-image label="tikz-quadratic-stretch">
-		    \begin{tikzpicture}
-		    \draw[very thin,color=gray] (-4,-4) grid (4,4);
-		    \draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		    \draw[very thick,->] (0,-4.2) -- (0,4.2) node[above] {$y$};
-
-		    \begin{scope}
-		    \clip (-4,-4) rectangle (4,4);
-		    \draw [color=blue,thick,dashed] plot[smooth,samples=500,domain=-4:4] (\x,{(\x+1)^2});
-		    \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] (\x,{2*(\x+1)^2});
-		    \end{scope}
-
-		    \node at (-1,0) {$\bullet$};
-		    \node [below] at (-1,0) {$(-1,0)$};
-
-		    \node at (0,2) {$\bullet$};
-		    \node [left] at (0,2) {$(0,2)$};
-
-		    \node at (0,1) {$\bullet$};
-		    \node [right] at (0,1) {$(0,1)$};
-
-		    <!-- \draw [->,thick,color=red] (-2, 1) -\- (-2,1.9); -->
-		    <!-- \draw [->,thick,color=red] (0, 1) -\- (0,1.9); -->
-		    \end{tikzpicture}
-		  </latex-image>
+		  <shortdescription>The parabola y = (x + 1)^2 drawn dashed together with a solid parabola that is narrower.</shortdescription>
+		  <description>
+		    <p>
+		      The picture shows two parabolas on a coordinate grid from -4 to 4 on both axes.
+		      The dashed parabola is the graph of <m>y = (x + 1)^2</m> with its vertex at <m>(-1, 0)</m>, and it passes through <m>(0, 1)</m>.
+		      The solid parabola has the same vertex but is narrower, and it passes through <m>(0, 2)</m>.
+		      The points <m>(-1, 0)</m>, <m>(0, 1)</m>, and <m>(0, 2)</m> are marked and labelled.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-quadratic-stretch">
+		    <xi:include href="prefigure/quadratic/stretch.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	    </sidebyside>
@@ -234,55 +209,35 @@
 	      <figure xml:id="fig-quadratic-reflection">
 		<caption>Reflect the graph of <m>y = 2(x+1)^2</m> across the <m>x</m>-axis</caption>
 		<image xml:id="img-quadratic-reflection">
-		  <latex-image label="tikz-quadratic-reflection">
-		    \begin{tikzpicture}
-		    \draw[very thin,color=gray] (-4,-4) grid (4,4);
-		    \draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		    \draw[very thick,->] (0,-4.2) -- (0,4.2) node[above] {$y$};
-		    
-		    \begin{scope}
-		    \clip (-4,-4) rectangle (4,4);
-		    \draw [color=blue,thick,dashed] plot[smooth,samples=500,domain=-4:4] (\x,{2*(\x+1)^2});
-		    \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] (\x,{-2*(\x+1)^2});
-		    \end{scope}
-
-		    \node at (-1,0) {$\bullet$};
-		    \node [below] at (-1,0) [yshift=-10pt] {$(-1,0)$};
-
-		    \node at (0,-2) {$\bullet$};
-		    \node [right] at (0,-2) {$(0,-2)$};
-		    \end{tikzpicture}
-		  </latex-image>
+		  <shortdescription>A dashed parabola opening upward and its reflection across the x-axis drawn solid opening downward.</shortdescription>
+		  <description>
+		    <p>
+		      The picture shows two parabolas on a coordinate grid from -4 to 4 on both axes.
+		      The dashed parabola is the graph of <m>y = 2(x + 1)^2</m>, which opens upward with its vertex at <m>(-1, 0)</m>.
+		      The solid parabola is its reflection across the <m>x</m>-axis, which opens downward with the same vertex and passes through <m>(0, -2)</m>.
+		      The points <m>(-1, 0)</m> and <m>(0, -2)</m> are marked and labelled.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-quadratic-reflection">
+		    <xi:include href="prefigure/quadratic/reflection.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	      <figure xml:id="fig-quadratic-vert_translate">
 		<caption>Translate the graph of <m>y = -2(x+1)^2</m> up by <m>1</m></caption>
 		<image xml:id="img-quadratic-vert_translate">
-		  <latex-image label="tikz-quadratic-vert_translate">
-		    \begin{tikzpicture}
-		    \draw[very thin,color=gray] (-4,-4) grid (4,4);
-		    \draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		    \draw[very thick,->] (0,-4.2) -- (0,4.2) node[above] {$y$};
-		    
-		    \begin{scope}
-		    \clip (-4,-4) rectangle (4,4);
-		    \draw [color=blue,thick,dashed] plot[smooth,samples=500,domain=-4:4] (\x,{-2*(\x+1)^2});
-		    \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] (\x,{-2*(\x+1)^2 + 1});
-		    \end{scope}
-
-		    \node at (-1,1) {$\bullet$};
-		    \node [above] at (-1,1) {$(-1,1)$};
-
-		    \node at (-1,0) {$\bullet$};
-		    \node [below] at (-1,0) [yshift=-10pt] {$(-1,0)$};
-
-		    \node at (0,-1) {$\bullet$};
-		    \node [right] at (0,-1) {$(0,-1)$};
-
-		    \node at (0,-2) {$\bullet$};
-		    \node [right] at (0,-2) {$(0,-2)$};
-		    \end{tikzpicture}
-		  </latex-image>
+		  <shortdescription>A dashed parabola opening downward and a solid copy shifted up by one unit.</shortdescription>
+		  <description>
+		    <p>
+		      The picture shows two parabolas that open downward on a coordinate grid from -4 to 4 on both axes.
+		      The dashed parabola is the graph of <m>y = -2(x + 1)^2</m> with its vertex at <m>(-1, 0)</m>, and it passes through <m>(0, -2)</m>.
+		      The solid parabola has the same shape but is shifted up by one unit, so its vertex is at <m>(-1, 1)</m>, and it passes through <m>(0, -1)</m>.
+		      The points <m>(-1, 1)</m>, <m>(-1, 0)</m>, <m>(0, -1)</m>, and <m>(0, -2)</m> are marked and labelled.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-quadratic-vert_translate">
+		    <xi:include href="prefigure/quadratic/vert_translate.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	    </sidebyside>
@@ -301,26 +256,50 @@
 	  <sbsgroup>
 	    <sidebyside>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="tex/5_5_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	        <description>
+	          <p>
+	            The grid has axes labelled <m>x</m> and <m>y</m>, with integer tick marks from <m>-5</m> to <m>5</m> on each axis and no graph drawn on it.
+	          </p>
+	        </description>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-quadratic_functions-grid-1">
+	          <xi:include href="prefigure/5_5_grid.xml"/>
+	        </prefigure>
 	      </image>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="tex/5_5_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	        <description>
+	          <p>
+	            The grid has axes labelled <m>x</m> and <m>y</m>, with integer tick marks from <m>-5</m> to <m>5</m> on each axis and no graph drawn on it.
+	          </p>
+	        </description>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-quadratic_functions-grid-2">
+	          <xi:include href="prefigure/5_5_grid.xml"/>
+	        </prefigure>
 	      </image>
 	    </sidebyside>
 	    <sidebyside>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="tex/5_5_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	        <description>
+	          <p>
+	            The grid has axes labelled <m>x</m> and <m>y</m>, with integer tick marks from <m>-5</m> to <m>5</m> on each axis and no graph drawn on it.
+	          </p>
+	        </description>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-quadratic_functions-grid-3">
+	          <xi:include href="prefigure/5_5_grid.xml"/>
+	        </prefigure>
 	      </image>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="tex/5_5_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	        <description>
+	          <p>
+	            The grid has axes labelled <m>x</m> and <m>y</m>, with integer tick marks from <m>-5</m> to <m>5</m> on each axis and no graph drawn on it.
+	          </p>
+	        </description>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-quadratic_functions-grid-4">
+	          <xi:include href="prefigure/5_5_grid.xml"/>
+	        </prefigure>
 	      </image>
 	    </sidebyside>
 	  </sbsgroup>
@@ -386,9 +365,16 @@
     <figure component="notes">
       <caption>The graph of <m>y = x^2</m></caption>
       <image>
-	<latex-image>
-	  <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	</latex-image>
+        <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>, which is marked and labelled.
+            The curve is symmetric about the <m>y</m>-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="prefig-quadratic_functions-parabola">
+          <xi:include href="prefigure/basic_functions/parabola.xml"/>
+        </prefigure>
       </image>
     </figure>
   </subsection>
@@ -407,7 +393,16 @@
     </p>
     <figure xml:id="fig-FOIL">
       <caption> Multiplying binomials using the FOIL method.</caption>
-      <image xml:id="img-FOIL" source="images/FOIL.png"/>
+      <image xml:id="img-FOIL" source="images/FOIL.png">
+        <shortdescription>The product of two binomials with arrows marking the first, outer, inner, and last products.</shortdescription>
+        <description>
+          <p>
+            The picture shows the equation <m>(a + b)(c + d) = ac + ad + bc + bd</m>.
+            Four blue arrows above and below the left side of the equation show which terms are multiplied.
+            The arrow labelled F runs from <m>a</m> to <m>c</m>, the arrow labelled O runs from <m>a</m> to <m>d</m>, the arrow labelled I runs from <m>b</m> to <m>c</m>, and the arrow labelled L runs from <m>b</m> to <m>d</m>.
+          </p>
+        </description>
+      </image>
     </figure>
     <p>
       If we use this method to multiply a binomial by itself, then we find the useful formula

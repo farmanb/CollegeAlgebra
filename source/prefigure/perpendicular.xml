@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-5.3,-5.3,5.3,5.3]">
+    <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" xlabel="x" ylabel="y" hlabels="(-5,1,5)" vlabels="(-5,1,5)" hticks="(-5,1,5)" vticks="(-5,1,5)" tick-size="(3,3)"/>
+    <line endpoints="((-5,-4),(4,5))" stroke="blue" thickness="2"/>
+    <line endpoints="((-1,5),(5,-1))" stroke="blue" thickness="2"/>
+    <polygon points="((1.4,2.6),(1.5,2.7),(1.6,2.6))" closed="no" stroke="black" thickness="1"/>
+  </coordinates>
+</diagram>

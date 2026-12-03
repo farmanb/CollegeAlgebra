@@ -29,9 +29,18 @@
     <figure xml:id="fig-parallel_lines">
       <caption>Parallel lines.</caption>
       <image xml:id="img-parallel_lines">
-	<latex-image label="tikz-parallel_lines">
-	  <xi:include parse="text" href="tex/parallel.tex"/>
-	</latex-image>
+        <shortdescription>Two parallel lines that both rise from left to right.</shortdescription>
+        <description>
+          <p>
+            The picture shows two straight lines on a coordinate grid from -5 to 5 on both axes.
+            Both lines rise from left to right at the same angle, with a slope of 1.
+            One line passes through <m>(-1, 0)</m> and <m>(0, 1)</m>, and the other passes through <m>(-2, 0)</m> and <m>(0, 2)</m>.
+            The lines are the same distance apart everywhere, and they never intersect.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-parallel_lines">
+          <xi:include href="prefigure/parallel.xml"/>
+        </prefigure>
       </image>
     </figure>
 
@@ -171,9 +180,18 @@
     <figure xml:id="fig-perpendicular_lines">
       <caption>Perpendicular lines.</caption>
       <image xml:id="img-perpendicular_lines">
-	<latex-image label="tikz-perpendicular_lines">
-	  <xi:include parse="text" href="tex/perpendicular.tex"/>
-	</latex-image>
+        <shortdescription>Two lines that cross at a right angle.</shortdescription>
+        <description>
+          <p>
+            The picture shows two straight lines on a coordinate grid from -5 to 5 on both axes.
+            One line rises from left to right with slope 1 and passes through <m>(-1, 0)</m> and <m>(0, 1)</m>.
+            The other line falls from left to right with slope <m>-1</m> and passes through <m>(0, 4)</m> and <m>(4, 0)</m>.
+            The lines intersect at the point <m>(\frac{3}{2}, \frac{5}{2})</m>, where a small right-angle symbol marks that they meet at a right angle.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-perpendicular_lines">
+          <xi:include href="prefigure/perpendicular.xml"/>
+        </prefigure>
       </image>
     </figure>
 
