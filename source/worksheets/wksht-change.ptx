@@ -61,25 +61,24 @@
 	<figure>
 	  <caption>The graph of <m>f</m></caption>
 	  <image>
-	    <latex-image>
-	      \begin{tikzpicture}[scale=0.5]
-	      \draw[very thin,color=gray] (-15,-15) grid (15,15);
-	      
-	      \draw[very thick,->] (-15.2,0) -- (15.2,0) node[right] {$x$};
-	      \draw[very thick,->] (0,-15.2) -- (0,15.2) node[above] {$y$};
-
-	      \begin{scope}
-	      \clip (-15,-15) rectangle (15,15);
-	      \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] (\x,{2*(\x)^3 - 3*(\x)^2 - 12*\x + 5});
-	      \end{scope}
-
-	      \node at (-1,12) {$\bullet$};
-	      \node [above left] at (-1,12) {$(-1,12)$};
-
-	      \node at (2,-15) {$\bullet$};
-	      \node [below right] at (2,-15) {$(2,-15)$};
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A curve that rises to a peak at (-1,12), falls to a valley at (2,-15), and then rises again.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>f</m> is drawn on a grid with both axes running from <m>-15</m> to <m>15</m> and grid lines every unit.
+	      </p>
+	      <p>
+	        The curve enters the grid at the bottom near <m>x = -2.5</m> and rises to the marked point <m>(-1,12)</m>, where it turns downward.
+	      </p>
+	      <p>
+	        It passes through <m>(0,5)</m> on the <m>y</m>-axis and reaches the marked point <m>(2,-15)</m>, which lies on the bottom edge of the grid, where it turns upward.
+	      </p>
+	      <p>
+	        From there it rises and leaves the grid at the top near <m>x = 3.6</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-change-local_extrema_worksheet">
+	      <xi:include href="../prefigure/change/local_extrema_worksheet.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </statement>

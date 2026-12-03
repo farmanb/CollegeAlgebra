@@ -39,23 +39,21 @@
     <figure xml:id="fig-halved_parabola">
       <caption>The graph of <m>y = x^2</m> cut in half at <m>(0,0)</m>.</caption>
       <image xml:id="img-halved_parabola">
-	<latex-image label="tikz-halved_parabola">
-	  \begin{tikzpicture}
-	  \path [draw, help lines, opacity=.5]  (-4,0) grid (4,4);
-
-	  \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,0) -- (0,4+.2) node [anchor=west] {$y$};
-
-	  \node at (0,0) {$\bullet$};
-	  
-	  \begin{scope}
-	  \clip (-4,0) rectangle (4,4);
-	  \draw [color=red,thick] plot[smooth,samples=500,domain=-4:0] (\x,{(\x)^2});
-	  \draw [color=blue,thick] plot[smooth,samples=500,domain=0:4] (\x,{(\x)^2});
-	  \end{scope}
-
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>A parabola opening upward with its left half drawn in red and its right half drawn in blue.</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = x^2</m> is drawn on a grid with <m>x</m> running from <m>-4</m> to <m>4</m> and <m>y</m> running from 0 to 4.
+          </p>
+          <p>
+            The part of the curve to the left of the <m>y</m>-axis is red and the part to the right is blue.
+          </p>
+          <p>
+            The two halves meet at the marked point <m>(0,0)</m>, and the halves reach a height of 4 at <m>x = -2</m> and <m>x = 2</m> respectively.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-halved_parabola">
+          <xi:include href="prefigure/symmetry/halved_parabola.xml"/>
+        </prefigure>
       </image>
     </figure>
     <p>
@@ -65,23 +63,21 @@
     <figure xml:id="fig-reflected_parabola">
       <caption>The reflection of <m>y = x^2</m> across the <m>y</m>-axis.</caption>  
       <image xml:id="img-reflected_parabola">
-	<latex-image label="tikz-reflected_parabola">
-	  \begin{tikzpicture}
-	  \path [draw, help lines, opacity=.5]  (-4,0) grid (4,4);
-
-	  \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,0) -- (0,4+.2) node [anchor=west] {$y$};
-
-	  \node at (0,0) {$\bullet$};
-	  
-	  \begin{scope}
-	  \clip (-4,0) rectangle (4,4);
-	  \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:0] (\x,{(\x)^2});
-	  \draw [color=red,thick] plot[smooth,samples=500,domain=0:4] (\x,{(\x)^2});
-	  \end{scope}
-
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>A parabola opening upward with its left half drawn in blue and its right half drawn in red.</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = x^2</m> is drawn on a grid with <m>x</m> running from <m>-4</m> to <m>4</m> and <m>y</m> running from 0 to 4.
+          </p>
+          <p>
+            The part of the curve to the left of the <m>y</m>-axis is blue and the part to the right is red, so the colors are switched relative to the previous figure while the shape of the curve is unchanged.
+          </p>
+          <p>
+            The two halves meet at the marked point <m>(0,0)</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-reflected_parabola">
+          <xi:include href="prefigure/symmetry/reflected_parabola.xml"/>
+        </prefigure>
       </image>
     </figure>
     
@@ -147,20 +143,24 @@
 	<figure xml:id="fig-example_even">
 	  <caption>The graph of <m>y = x^4 - 5x^2 + 4</m></caption>
 	  <image xml:id="img-example_even">
-	    <latex-image label="tikz-example_even">
-	      \begin{tikzpicture}
-	      \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
-
-	      \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-4) -- (0,4+.2) node [anchor=west] {$y$};
-
-	      \begin{scope}
-	      \clip (-4,-4) rectangle (4,4);
-	      \draw [color=blue,thick] plot[smooth,samples=500,domain=-3:3] (\x,{(\x)^4 - 5*(\x)^2 + 4});
-	      \end{scope}
-	      
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A W-shaped curve that is symmetric about the y-axis.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^4 - 5x^2 + 4</m> is drawn on a grid with both axes running from <m>-4</m> to <m>4</m>.
+	      </p>
+	      <p>
+	        The curve crosses the <m>x</m>-axis at <m>x = -2</m>, <m>-1</m>, <m>1</m>, and <m>2</m> and crosses the <m>y</m>-axis at <m>(0,4)</m>, which lies on the top edge of the grid.
+	      </p>
+	      <p>
+	        It has two lowest points, one on each side of the <m>y</m>-axis, at about <m>x = \pm 1.6</m> where <m>y</m> is about <m>-2.25</m>.
+	      </p>
+	      <p>
+	        The two sides are mirror images across the <m>y</m>-axis, and each side leaves the top of the grid at about <m>x = \pm 2.2</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_even">
+	      <xi:include href="prefigure/symmetry/example_even.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<p>
@@ -182,23 +182,24 @@
 	<figure>
 	  <caption>The graph of <m>y = x^4 - 5x^2 + 4</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}[domain=-3:3]
-	      \clip (-\size,-\size) rectangle (\size, \size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{(\x)^4 - 5*(\x)^2 + 4});
-	      \end{scope}
-	      
-	      \end{tikzpicture}
-
-	    </latex-image>
+	    <shortdescription>A W-shaped curve that is symmetric about the y-axis.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^4 - 5x^2 + 4</m> is drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	      </p>
+	      <p>
+	        The curve crosses the <m>x</m>-axis at <m>x = -2</m>, <m>-1</m>, <m>1</m>, and <m>2</m> and crosses the <m>y</m>-axis at <m>(0,4)</m>.
+	      </p>
+	      <p>
+	        It has two lowest points, one on each side of the <m>y</m>-axis, at about <m>x = \pm 1.6</m> where <m>y</m> is about <m>-2.25</m>.
+	      </p>
+	      <p>
+	        The two sides are mirror images across the <m>y</m>-axis, and each side leaves the top of the grid at about <m>x = \pm 2.3</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-symmetry-example_even_worksheet">
+	      <xi:include href="prefigure/symmetry/example_even_worksheet.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -239,26 +240,24 @@
     <figure xml:id="fig-example_odd">
       <caption>The graph of <m>y = x^3</m></caption>
       <image xml:id="img-example_odd">
-	<latex-image label="tikz-example_odd">
-	  \begin{tikzpicture}
-
-	  \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
-
-	  \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,-4) -- (0,4+.2) node [anchor=west] {$y$};
-
-	  \begin{scope}
-	  \clip (-4,-4) rectangle (4,4);
-	  \draw [color=blue,thick] plot[smooth,samples=500,domain=-3:3] (\x,\x^3);
-	  \end{scope}
-	  
-	  \node at (1,1) {$\bullet$};
-
-	  \node at (0,0) {$\bullet$};
-	  \node [below right] at (0,0) {$(0,0)$};
-	  
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>The graph of the cubic y = x^3 with the origin and the point (1,1) marked.</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = x^3</m> is drawn on a grid with both axes running from <m>-4</m> to <m>4</m>.
+          </p>
+          <p>
+            The curve rises from the lower left to the upper right and passes through the origin, which is marked and labeled <m>(0,0)</m>.
+          </p>
+          <p>
+            A second point on the curve, <m>(1,1)</m>, is marked but not labeled.
+          </p>
+          <p>
+            The curve leaves the grid at the bottom near <m>x = -1.6</m> and at the top near <m>x = 1.6</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-example_odd">
+          <xi:include href="prefigure/symmetry/example_odd.xml"/>
+        </prefigure>
       </image>
     </figure>
 
@@ -272,27 +271,24 @@
       <caption>The graph of <m>y=x^3</m> rotated 90 degrees counter-clockwise.</caption>
       
       <image>
-	<latex-image>
-	  \begin{tikzpicture}
-
-	  \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
-
-	  \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,-4) -- (0,4+.2) node [anchor=west] {$y$};
-	  
-	  \draw [color=blue,thick,dashed] plot[smooth,samples=500,domain={-4^(1/3)}:{4^(1/3)}] (\x,\x^3);
-	  \draw [thick,->] plot [domain=45:130] ({sqrt(2)*cos(\x)}, {sqrt(2)*sin(\x)}) node [midway,above,yshift=45pt,xshift=-10pt] {$90^\circ$};
-
-	  \draw [color=blue,thick] plot[smooth,samples=500,domain={-4}:{4)}] (\x,{-\x^(1/3)});
-
-	  \node at (1,1) {$\bullet$};
-	  \node at (-1,1) {$\bullet$};
-
-	  \node at (0,0) {$\bullet$};
-	  \node [below right] at (0,0) {$(0,0)$};
-	  
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>The graph of y = x^3 as a dashed curve and its rotation by 90 degrees counter-clockwise as a solid curve.</shortdescription>
+        <description>
+          <p>
+            The dashed blue curve is the graph of <m>y = x^3</m>, which passes through the origin and the marked point <m>(1,1)</m>.
+          </p>
+          <p>
+            The solid blue curve is the result of rotating this graph by <m>90^\circ</m> counter-clockwise about the origin, which is the graph of <m>y = -\sqrt[3]{x}</m>.
+          </p>
+          <p>
+            It falls from the upper left to the lower right and passes through the origin, which is marked and labeled <m>(0,0)</m>, and through the marked point <m>(-1,1)</m>.
+          </p>
+          <p>
+            A black arrow curves counter-clockwise about the origin from <m>(1,1)</m> to <m>(-1,1)</m> and is labeled <m>90^\circ</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="prefig-symmetry-rotated_90">
+          <xi:include href="prefigure/symmetry/rotated_90.xml"/>
+        </prefigure>
       </image>
     </figure>
 
@@ -305,28 +301,21 @@
       <caption>The graph of <m>y=x^3</m> rotated 180 degrees counter-clockwise.</caption>
       
       <image>
-	<latex-image>
-	  \begin{tikzpicture}
-
-	  \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
-
-	  \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,-4) -- (0,4+.2) node [anchor=west] {$y$};
-
-
-	  \draw [color=blue,thick] plot[smooth,samples=500,domain={-4^(1/3)}:{4^(1/3)}] (\x,\x^3);
-	  \draw [thick,->] plot [domain=135:220] ({sqrt(2)*cos(\x)}, {sqrt(2)*sin(\x)}) node [midway,above,xshift=-50pt,yshift=-15pt] {$90^\circ$};
-
-	  \draw [color=blue,thick,dashed] plot[smooth,samples=500,domain={-4}:{4)}] (\x,{-\x^(1/3)});
-
-	  \node at (-1,-1) {$\bullet$};
-	  \node at (-1,1) {$\bullet$};
-
-	  \node at (0,0) {$\bullet$};
-	  \node [below right] at (0,0) {$(0,0)$};
-	  
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>The graph of y = x^3 as a solid curve and its 90 degree rotation as a dashed curve.</shortdescription>
+        <description>
+          <p>
+            The solid blue curve is the graph of <m>y = x^3</m>, which passes through the origin, marked and labeled <m>(0,0)</m>, and through the marked point <m>(-1,-1)</m>.
+          </p>
+          <p>
+            The dashed blue curve is the graph from the previous figure, the graph of <m>y = -\sqrt[3]{x}</m>, which passes through the marked point <m>(-1,1)</m>.
+          </p>
+          <p>
+            A black arrow curves counter-clockwise about the origin from <m>(-1,1)</m> to <m>(-1,-1)</m> and is labeled <m>90^\circ</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="prefig-symmetry-rotated_180">
+          <xi:include href="prefigure/symmetry/rotated_180.xml"/>
+        </prefigure>
       </image>
     </figure>
     
@@ -337,7 +326,21 @@
 
     <figure component="web" xml:id="fig-rotation_cubic_animation">
       <caption>Rotation of <m>y = x^3</m> 180 degrees counter-clockwise</caption>
-      <image xml:id="img-rotation_cubic_animation" source="images/origin_symmetry.gif"/>
+      <image xml:id="img-rotation_cubic_animation" source="images/origin_symmetry.gif">
+        <shortdescription>An animation of the graph of y = x^3 rotating 180 degrees counter-clockwise about the origin.</shortdescription>
+        <description>
+          <p>
+            The animation begins with the graph of <m>y = x^3</m> on a grid, with the origin labeled <m>(0,0)</m> and a marked point <m>(1,1)</m> on the graph.
+          </p>
+          <p>
+            A dashed line segment joins the origin to the marked point.
+            As the graph turns counter-clockwise about the origin, the marked point moves along a dashed circular arc, and the segment turns with it.
+          </p>
+          <p>
+            After a rotation of <m>180^\circ</m>, the marked point has moved to <m>(-1,-1)</m> in the third quadrant and the graph is back in its original position.
+          </p>
+        </description>
+      </image>
     </figure>
     
     <p>
@@ -348,27 +351,21 @@
     <figure xml:id="fig-rotation_cubic">
       <caption>The graph of <m>y=x^3</m> with a marked point and the rotation of that point by <m>180^\circ</m></caption>
       <image xml:id="img-rotation_cubic">
-	<latex-image label="tikz-rotation_cubic">
-	  \begin{tikzpicture}
-
-	  \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
-
-	  \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,-4) -- (0,4+.2) node [anchor=west] {$y$};
-
-
-	  \draw [thick,dashed] (1,1) -- (-1,-1);
-	  \draw [thick] (0,0) circle ({sqrt(2)});
-	  \draw [color=blue,thick] plot[smooth,samples=500,domain={-4^(1/3)}:{4^(1/3)}] (\x,\x^3);
-	  
-	  \node at (1,1) {$\bullet$};
-	  \node at (-1,-1) {$\bullet$};
-
-	  \node at (0,0) {$\bullet$};
-	  \node [below right] at (0,0) {$(0,0)$};
-	  
-	  \end{tikzpicture}	    
-	</latex-image>
+        <shortdescription>The graph of y = x^3 and a circle about the origin, with a dashed diameter joining two marked points.</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = x^3</m> is drawn on a grid with both axes running from <m>-4</m> to <m>4</m>, along with a black circle of radius <m>\sqrt{2}</m> centered at the origin.
+          </p>
+          <p>
+            The graph meets the circle at the marked points <m>(1,1)</m> and <m>(-1,-1)</m>.
+          </p>
+          <p>
+            A dashed line segment joins these two points and passes through the origin, which is marked and labeled <m>(0,0)</m>, so the segment is a diameter of the circle.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-rotation_cubic">
+          <xi:include href="prefigure/symmetry/rotation_cubic.xml"/>
+        </prefigure>
       </image>
     </figure>
 
@@ -424,20 +421,24 @@
 	<figure xml:id="fig-example_origin_symmetry">
 	  <caption>The graph of <m>y = x^3 - 4x</m></caption>
 	  <image xml:id="img-example_origin_symmetry">
-	    <latex-image label="tikz-example_origin_symmetry">
-	      \begin{tikzpicture}
-	      \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
-
-	      \draw [very thick,->] (-4,0) -- (4+.2,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-4) -- (0,4+.2) node [anchor=west] {$y$};
-
-	      \begin{scope}
-	      \clip (-4,-4) rectangle (4,4);
-	      \draw [color=blue,thick] plot[smooth,samples=500,domain=-3:3] (\x,{\x^3 - 4*\x});
-	      \end{scope}
-	      
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>An S-shaped cubic curve that is symmetric about the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^3 - 4x</m> is drawn on a grid with both axes running from <m>-4</m> to <m>4</m>.
+	      </p>
+	      <p>
+	        The curve crosses the <m>x</m>-axis at <m>x = -2</m>, <m>0</m>, and <m>2</m>.
+	      </p>
+	      <p>
+	        It rises to a highest point of about 3 near <m>x = -1.2</m>, falls to a lowest point of about <m>-3</m> near <m>x = 1.2</m>, and then rises again.
+	      </p>
+	      <p>
+	        The curve leaves the grid at the bottom near <m>x = -2.4</m> and at the top near <m>x = 2.4</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_origin_symmetry">
+	      <xi:include href="prefigure/symmetry/example_origin_symmetry.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<p>
@@ -460,23 +461,24 @@
 	<figure>
 	  <caption>The graph of <m>y = x^3 - 4x</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}[domain=-3:3]
-	      \clip (-\size,-\size) rectangle (\size, \size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{\x^3 - 4*\x});
-	      \end{scope}
-	      
-	      \end{tikzpicture}
-
-	    </latex-image>
+	    <shortdescription>An S-shaped cubic curve that is symmetric about the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^3 - 4x</m> is drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	      </p>
+	      <p>
+	        The curve crosses the <m>x</m>-axis at <m>x = -2</m>, <m>0</m>, and <m>2</m>.
+	      </p>
+	      <p>
+	        It rises to a highest point of about 3 near <m>x = -1.2</m>, falls to a lowest point of about <m>-3</m> near <m>x = 1.2</m>, and then rises again.
+	      </p>
+	      <p>
+	        The curve leaves the grid at the bottom near <m>x = -2.5</m> and at the top near <m>x = 2.5</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-symmetry-example_origin_symmetry_worksheet">
+	      <xi:include href="prefigure/symmetry/example_origin_symmetry_worksheet.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>

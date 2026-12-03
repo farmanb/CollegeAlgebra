@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(360,360)" margins="5">
+  <coordinates bbox="[-5.3,-5.3,5.3,5.3]">
+    <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" xlabel="x" ylabel="y" hlabels="(-5,1,5)" vlabels="(-5,1,5)" hticks="(-5,1,5)" vticks="(-5,1,5)" tick-size="(3,3)"/>
+    <circle center="(0,0)" radius="1" stroke="blue" thickness="2"/>
+    <point p="(0,1)" size="3" fill="blue" stroke="blue"/>
+    <point p="(1,0)" size="3" fill="blue" stroke="blue"/>
+    <point p="(0,-1)" size="3" fill="blue" stroke="blue"/>
+    <point p="(-1,0)" size="3" fill="blue" stroke="blue"/>
+  </coordinates>
+</diagram>

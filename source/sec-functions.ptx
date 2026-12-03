@@ -396,9 +396,24 @@
 	    <caption>The graph <m>y = x + 2</m> and <m>y = a</m>.</caption>
 	    
 	    <image xml:id="img-verify_function">
-	      <latex-image label="tikz-verify_function">
-		<xi:include parse="text" href="tex/vertical_line_test.tex"/>
-	      </latex-image>
+	      <shortdescription>The line y = x + 2 together with a dashed vertical line that crosses it once.</shortdescription>
+	      <description>
+	        <p>
+	          The graph shows the line <m>y = x + 2</m> on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	        </p>
+	        <p>
+	          The line runs from the point <m>(-5,-3)</m> to the point <m>(3,5)</m>.
+	        </p>
+	        <p>
+	          A dashed vertical line is drawn at <m>x = a</m>, to the left of the <m>y</m>-axis and between <m>x = -2</m> and <m>x = -1</m>, and it extends from the bottom to the top of the grid.
+	        </p>
+	        <p>
+	          This vertical line meets the graph at exactly one point, which is marked and labeled <m>(a, a+2)</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-verify_function">
+	        <xi:include href="prefigure/functions/vertical_line_test.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	</solution>
@@ -430,27 +445,21 @@
 	      <figure>
 		<caption>The graph of <m>y = x + 2</m></caption>
 		<image width="50%">
-		  <latex-image>
-		    \begin{tikzpicture}[scale=0.5]
-		    \def\size{5};
-
-		    \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-		    \foreach \i in {1,...,\size}
-		    \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-		    (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-		    (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-		    (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-		    
-		    \draw [very thick,->] (-\size,0) -- (\size+.2,0) node [anchor=south] {$x$};
-		    \draw [very thick,->] (0,-\size) -- (0,\size+.2) node [anchor=west] {$y$};
-
-		    \begin{scope}
-		    \clip (-5,-5) rectangle (5,5);
-		    \draw [thick,blue] plot (\x, \x + 2);
-		    \end{scope}
-		    \end{tikzpicture}
-		  </latex-image>
+		  <shortdescription>A line with slope 1 that crosses the vertical axis at 2.</shortdescription>
+		  <description>
+		    <p>
+		      The graph is the line <m>y = x + 2</m>, drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+		    </p>
+		    <p>
+		      The line rises from left to right, crossing the <m>x</m>-axis at <m>(-2, 0)</m> and the <m>y</m>-axis at <m>(0, 2)</m>.
+		    </p>
+		    <p>
+		      It runs from the point <m>(-5,-3)</m> at the left edge of the grid to the point <m>(3,5)</m> at the top edge.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="prefig-functions-line_plus_2">
+		    <xi:include href="prefigure/functions/line_plus_2.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	    </statement>
@@ -477,9 +486,21 @@
 	  <figure xml:id="fig-non_function">
 	    <caption>The graph of the equation <m>x = y^2</m> and the line <m>x = 1</m>.</caption>
 	    <image xml:id="img-non_function">
-	      <latex-image label="tikz-non_function">
-		<xi:include parse="text" href="tex/non_function.tex"/>
-	      </latex-image>
+	      <shortdescription>A parabola opening to the right with a dashed vertical line that crosses it at two points.</shortdescription>
+	      <description>
+	        <p>
+	          The graph of the equation <m>x = y^2</m> is a curve with its vertex at the origin that opens to the right.
+	        </p>
+	        <p>
+	          It consists of the upper branch <m>y = \sqrt{x}</m> and the lower branch <m>y = -\sqrt{x}</m>, drawn for <m>x</m> between 0 and 4 on a grid whose <m>y</m>-values run from <m>-2</m> to <m>2</m>.
+	        </p>
+	        <p>
+	          A dashed vertical line at <m>x = 1</m> crosses the curve at two marked points, <m>(1,1)</m> on the upper branch and <m>(1,-1)</m> on the lower branch.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-non_function">
+	        <xi:include href="prefigure/functions/non_function.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
       </solution>
@@ -491,17 +512,18 @@
 	<figure>
 	  <caption>The graph of the equation <m>x = y^2</m>.</caption>
 	  <image width="50%">
-	    <latex-image>
-	      \begin{tikzpicture}[domain=0:4]
-	      \draw[very thin,color=gray] (0,-2) grid (4,2);
-
-	      \draw[very thick,->] (0,0) -- (4.2,0) node[right] {$x$};
-	      \draw[very thick,->] (0,-2) -- (0,2.2) node[above] {$y$};
-	      
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{sqrt(\x)});
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{-sqrt(\x)});
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A parabola that opens to the right, with its vertex at the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of the equation <m>x = y^2</m> is a curve with its vertex at the origin that opens to the right.
+	      </p>
+	      <p>
+	        It consists of the upper branch <m>y = \sqrt{x}</m> and the lower branch <m>y = -\sqrt{x}</m>, drawn for <m>x</m> between 0 and 4 on a grid whose <m>y</m>-values run from <m>-2</m> to <m>2</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-functions-x_equals_y_squared">
+	      <xi:include href="prefigure/functions/x_equals_y_squared.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -595,9 +617,18 @@
       <exercise>
 	<statement>
 	  <image xml:id="img-vlt_wave">
-	    <latex-image label="tikz-vlt_wave">
-	      <xi:include parse="text" href="./tex/wksht-functions_a.tex"/>
-	    </latex-image>
+	    <shortdescription>A wave-shaped curve with a closed point at each end.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a smooth wave drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	      </p>
+	      <p>
+	        It begins at a closed point near <m>(-4, 0.76)</m> in the second quadrant, falls to a lowest point near <m>(-1.6, -1)</m>, passes through the origin, rises to a highest point near <m>(1.6, 1)</m>, and ends at a closed point near <m>(3, 0.14)</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-vlt_wave">
+	      <xi:include href="prefigure/functions/sine_wave.xml"/>
+	    </prefigure>
 	  </image>
 	</statement>
       </exercise>
@@ -605,9 +636,18 @@
       <exercise>
 	<statement>
 	  <image xml:id="img-vlt_circle">
-	    <latex-image label="tikz-vlt_circle">
-	      <xi:include parse="text" href="./tex/wksht-functions_b.tex"/>
-	    </latex-image>
+	    <shortdescription>A circle of radius 1 centered at the origin with four marked points.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a circle of radius 1 centered at the origin, drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	      </p>
+	      <p>
+	        The four points where the circle meets the axes, namely <m>(1,0)</m>, <m>(0,1)</m>, <m>(-1,0)</m>, and <m>(0,-1)</m>, are marked with closed points.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-vlt_circle">
+	      <xi:include href="prefigure/functions/unit_circle.xml"/>
+	    </prefigure>
 	  </image>
 	</statement>
       </exercise>

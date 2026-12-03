@@ -78,16 +78,34 @@
       </introduction>
       <task>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/wksht-functions_a.tex"/>
-	  </latex-image>
+	  <shortdescription>A wave-shaped curve with a closed point at each end.</shortdescription>
+	  <description>
+	    <p>
+	      The graph is a smooth wave drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	    </p>
+	    <p>
+	      It begins at a closed point near <m>(-4, 0.76)</m> in the second quadrant, falls to a lowest point near <m>(-1.6, -1)</m>, passes through the origin, rises to a highest point near <m>(1.6, 1)</m>, and ends at a closed point near <m>(3, 0.14)</m>.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-functions-wksht_wave">
+	    <xi:include href="../prefigure/functions/sine_wave.xml"/>
+	  </prefigure>
 	</image>
       </task>
       <task>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/wksht-functions_b.tex"/>
-	  </latex-image>
+	  <shortdescription>A circle of radius 1 centered at the origin with four marked points.</shortdescription>
+	  <description>
+	    <p>
+	      The graph is a circle of radius 1 centered at the origin, drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	    </p>
+	    <p>
+	      The four points where the circle meets the axes, namely <m>(1,0)</m>, <m>(0,1)</m>, <m>(-1,0)</m>, and <m>(0,-1)</m>, are marked with closed points.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-functions-wksht_circle">
+	    <xi:include href="../prefigure/functions/unit_circle.xml"/>
+	  </prefigure>
 	</image>
       </task>
     </exercise>

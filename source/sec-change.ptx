@@ -25,41 +25,41 @@
 	<figure xml:id="fig-increasing">
 	  <caption>An increasing function</caption>
 	  <image xml:id="img-increasing">
-	    <latex-image label="tikz-increasing">
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,0) grid (\size,\size);
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,0) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}
-	      \clip (-\size,0) rectangle (\size,\size);
-	      \draw[thick,blue] plot[smooth,samples=500,domain=0:\size] (\x,\x^2);
-	      \end{scope}
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A curve that starts at the origin and rises from left to right.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is drawn on a grid with <m>x</m> running from <m>-5</m> to <m>5</m> and <m>y</m> running from 0 to 5.
+	      </p>
+	      <p>
+	        The curve is part of a parabola that starts at the origin and rises from left to right, becoming steeper as <m>x</m> increases, until it leaves the top of the grid at about <m>x = 2.2</m>.
+	      </p>
+	      <p>
+	        Nothing is drawn to the left of the <m>y</m>-axis.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-increasing">
+	      <xi:include href="prefigure/change/increasing.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<figure xml:id="fig-decreasing">
 	  <caption>A decreasing function</caption>
 	  <image xml:id="img-decreasing">
-	    <latex-image label="tikz-decreasing">
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,0) grid (\size,\size);
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,0) -- (0,\size+.1) node [anchor=west] {$y$};
-	      
-	      \begin{scope}
-	      \clip (-\size,0) rectangle (\size,\size);
-	      \draw[thick,blue] plot[smooth,samples=500,domain=-\size:0] (\x,{(\x)^2});
-	      \end{scope}
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A curve that falls from left to right until it reaches the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is drawn on a grid with <m>x</m> running from <m>-5</m> to <m>5</m> and <m>y</m> running from 0 to 5.
+	      </p>
+	      <p>
+	        The curve is part of a parabola that enters the grid at the top at about <m>x = -2.2</m>, falls from left to right, and becomes less steep until it reaches the origin.
+	      </p>
+	      <p>
+	        Nothing is drawn to the right of the <m>y</m>-axis.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-decreasing">
+	      <xi:include href="prefigure/change/decreasing.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </sidebyside>
@@ -73,22 +73,24 @@
     <figure xml:id="fig-non_monotone">
       <caption>The graph of a function that is neither increasing nor decreasing</caption>
       <image xml:id="img-non_monotone">
-	<latex-image label="tikz-non_monotone">
-	  \begin{tikzpicture}
-	  \def\size{5}
-	  
-	  \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-	  \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	  \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	  \begin{scope}
-	  \clip (-\size,-\size) rectangle (\size,\size);
-	  \draw [thick,blue] plot[smooth,samples=500,domain=-3:3] (\x, \x^5 - 5*\x^3 + 4*\x);
-	  \end{scope}
-	  
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>A curve with two peaks and two valleys that rises to the top of the grid on the right and enters from the bottom on the left.</shortdescription>
+        <description>
+          <p>
+            The graph is a smooth curve drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+          </p>
+          <p>
+            It enters the grid at the bottom near <m>x = -2.2</m> and rises to a peak near <m>(-1.6, 3.6)</m>.
+          </p>
+          <p>
+            It then falls through the point <m>(-1, 0)</m> to a valley near <m>(-0.5, -1.4)</m>, rises through the origin to a peak near <m>(0.5, 1.4)</m>, and falls through <m>(1,0)</m> to a valley near <m>(1.6, -3.6)</m>.
+          </p>
+          <p>
+            Finally it rises through <m>(2, 0)</m> and leaves the grid at the top near <m>x = 2.2</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-non_monotone">
+          <xi:include href="prefigure/change/non_monotone.xml"/>
+        </prefigure>
       </image>
     </figure>
 
@@ -213,34 +215,27 @@
 	<figure xml:id="fig-example_monotone_intervals">
 	  <caption>The graph of <m>y = f(x)</m></caption>
 	  <image xml:id="img-example_monotone_intervals">
-	    <latex-image label="tikz-example_monotone_intervals">
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}
-	      \clip (-\size,-\size) rectangle (\size,\size);
-	      \draw [thick,blue] plot[smooth,samples=500,domain=-3:3] (\x, \x^5 - 5*\x^3 + 4*\x);
-	      \end{scope}
-
-	      \node at (-1.644,3.631)  {$\bullet$};
-	      \node at (-1.644,3.631) [above] {$(a,f(a))$};
-
-	      \node at (-0.544,-1.419) {$\bullet$};
-	      \node at (-0.544,-1.419) [below] {$(b, f(b))$};
-	      
-	      \node at (0.544,1.419)   {$\bullet$};
-	      \node at (0.544,1.419)   [above] {$(c, f(c))$};
-	      
-	      \node at (1.644,-3.631)  {$\bullet$};
-	      \node at (1.644,-3.631)  [below] {$(d, f(d))$};
-	      
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A curve with two peaks and two valleys that rises to the top of the grid on the right and enters from the bottom on the left.</shortdescription>
+	    <description>
+	      <p>
+	        The graph is a smooth curve drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	      </p>
+	      <p>
+	        It enters the grid at the bottom near <m>x = -2.2</m> and rises to a peak near <m>(-1.6, 3.6)</m>.
+	      </p>
+	      <p>
+	        It then falls through the point <m>(-1, 0)</m> to a valley near <m>(-0.5, -1.4)</m>, rises through the origin to a peak near <m>(0.5, 1.4)</m>, and falls through <m>(1,0)</m> to a valley near <m>(1.6, -3.6)</m>.
+	      </p>
+	      <p>
+	        Finally it rises through <m>(2, 0)</m> and leaves the grid at the top near <m>x = 2.2</m>.
+	      </p>
+	      <p>
+	        The four turning points are marked and labeled <m>(a, f(a))</m> for the first peak on the left, <m>(b, f(b))</m> for the first valley, <m>(c, f(c))</m> for the second peak, and <m>(d, f(d))</m> for the second valley.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_monotone_intervals">
+	      <xi:include href="prefigure/change/example_monotone_intervals.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </statement>
@@ -296,34 +291,27 @@
 	    <figure>
 	      <caption>The graph of <m>y = f(x)</m></caption>
 	      <image>
-		<latex-image>
-		  \begin{tikzpicture}
-		  \def\size{5}
-		  
-		  \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-		  \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-		  \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-		  \begin{scope}
-		  \clip (-\size,-\size) rectangle (\size,\size);
-		  \draw [thick,blue] plot[smooth,samples=500,domain=-3:3] (\x, \x^5 - 5*\x^3 + 4*\x);
-		  \end{scope}
-
-		  \node at (-1.644,3.631)  {$\bullet$};
-		  \node at (-1.644,3.631) [above] {$(a,f(a))$};
-
-		  \node at (-0.544,-1.419) {$\bullet$};
-		  \node at (-0.544,-1.419) [below] {$(b, f(b))$};
-		  
-		  \node at (0.544,1.419)   {$\bullet$};
-		  \node at (0.544,1.419)   [above] {$(c, f(c))$};
-		  
-		  \node at (1.644,-3.631)  {$\bullet$};
-		  \node at (1.644,-3.631)  [below] {$(d, f(d))$};
-		  
-		  \end{tikzpicture}
-		</latex-image>
+	        <shortdescription>A curve with two peaks and two valleys that rises to the top of the grid on the right and enters from the bottom on the left.</shortdescription>
+	        <description>
+	          <p>
+	            The graph is a smooth curve drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+	          </p>
+	          <p>
+	            It enters the grid at the bottom near <m>x = -2.2</m> and rises to a peak near <m>(-1.6, 3.6)</m>.
+	          </p>
+	          <p>
+	            It then falls through the point <m>(-1, 0)</m> to a valley near <m>(-0.5, -1.4)</m>, rises through the origin to a peak near <m>(0.5, 1.4)</m>, and falls through <m>(1,0)</m> to a valley near <m>(1.6, -3.6)</m>.
+	          </p>
+	          <p>
+	            Finally it rises through <m>(2, 0)</m> and leaves the grid at the top near <m>x = 2.2</m>.
+	          </p>
+	          <p>
+	            The four turning points are marked and labeled <m>(a, f(a))</m> for the first peak on the left, <m>(b, f(b))</m> for the first valley, <m>(c, f(c))</m> for the second peak, and <m>(d, f(d))</m> for the second valley.
+	          </p>
+	        </description>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-change-monotone_intervals_worksheet">
+	          <xi:include href="prefigure/change/example_monotone_intervals_worksheet.xml"/>
+	        </prefigure>
 	      </image>
 	    </figure>
 	  </statement>
@@ -409,9 +397,21 @@
 	<figure xml:id="fig-kinematic">
 	  <caption>The graph of <m>y = h(x)</m></caption>
 	  <image xml:id="img-kinematic">
-	    <latex-image label="tikz-kinematic">
-	      <xi:include parse="text" href="tex/kinematic.tex"/>
-	    </latex-image>
+	    <shortdescription>An arch-shaped curve that starts at the origin, peaks at (1,1), and returns to the horizontal axis at (2,0).</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = h(x)</m> is drawn for <m>x</m> between 0 and 2 on a grid whose horizontal and vertical axes both run from 0 to 2.
+	      </p>
+	      <p>
+	        The curve starts at the marked point <m>(0,0)</m>, rises to its highest marked point <m>(1,1)</m>, and falls back to the marked point <m>(2,0)</m>.
+	      </p>
+	      <p>
+	        The curve is symmetric about the vertical line <m>x = 1</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-kinematic">
+	      <xi:include href="prefigure/change/kinematic.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 
@@ -481,9 +481,21 @@
 	  <figure>
 	    <caption>The graph of <m>h(x)</m></caption>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/kinematic.tex"/>
-	      </latex-image>
+	      <shortdescription>An arch-shaped curve that starts at the origin, peaks at (1,1), and returns to the horizontal axis at (2,0).</shortdescription>
+	      <description>
+	        <p>
+	          The graph of <m>y = h(x)</m> is drawn for <m>x</m> between 0 and 2 on a grid whose horizontal and vertical axes both run from 0 to 2.
+	        </p>
+	        <p>
+	          The curve starts at the marked point <m>(0,0)</m>, rises to its highest marked point <m>(1,1)</m>, and falls back to the marked point <m>(2,0)</m>.
+	        </p>
+	        <p>
+	          The curve is symmetric about the vertical line <m>x = 1</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-change-kinematic_worksheet">
+	        <xi:include href="prefigure/change/kinematic.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
       </introduction>
@@ -554,30 +566,24 @@
 	<figure xml:id="fig-local_extrema">
 	  <caption>The graph of <m>f</m></caption>
 	  <image xml:id="img-local_extrema">
-	    <latex-image label="tikz-local_extrama">
-	      \begin{tikzpicture}[scale=0.2]
-	      \def\xmin{-20}
-	      \def\xmax{20}
-	      \def\ymin{-20}
-	      \def\ymax{20}
-	      
-	      \draw[very thin,color=gray,step=5] (\xmin,\ymin) grid (\xmax,\ymax);
-	      
-	      \draw[very thick,->] (\xmin -.2,0) -- (\xmax+.2,0) node[right] {$x$};
-	      \draw[very thick,->] (0,\ymin-.2) -- (0,\ymax+.2) node[above] {$y$};
-
-	      \begin{scope}
-	      \clip (\xmin,\ymin) rectangle (\xmax,\ymax);
-	      \draw [color=blue, thick] plot[smooth,samples=500,domain=-4:4] (\x,{2*(\x)^3 - 3*(\x)^2 - 12*\x + 5});
-	      \end{scope}
-
-	      \node at (-1,12) {$\bullet$};
-	      \node [above left] at (-1,12) {$(-1,12)$};
-
-	      \node at (2,-15) {$\bullet$};
-	      \node [below right] at (2,-15) {$(2,-15)$};
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A curve that rises to a peak at (-1,12), falls to a valley at (2,-15), and then rises again.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>f</m> is drawn on a grid with both axes running from <m>-20</m> to <m>20</m> and grid lines every 5 units.
+	      </p>
+	      <p>
+	        The curve enters the grid at the bottom near <m>x = -2.6</m>, crosses the <m>x</m>-axis near <m>x = -2</m>, and rises to the marked point <m>(-1,12)</m>, where it turns downward.
+	      </p>
+	      <p>
+	        It then passes through <m>(0,5)</m> on the <m>y</m>-axis, crosses the <m>x</m>-axis near <m>x = 0.4</m>, and reaches the marked point <m>(2,-15)</m>, where it turns upward.
+	      </p>
+	      <p>
+	        From there it rises, crossing the <m>x</m>-axis near <m>x = 3.2</m> and leaving the grid at the top near <m>x = 3.7</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-local_extrama">
+	      <xi:include href="prefigure/change/local_extrema.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </statement>

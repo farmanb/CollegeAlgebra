@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(605,605)" margins="5">
+  <definition>f(x)=2*x^3-3*x^2-12*x+5</definition>
+  <coordinates bbox="[-21.6,-21.6,21.6,21.6]">
+    <grid hspacing="(-20,5,20)" vspacing="(-20,5,20)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(-2.6173,3.6824)" N="300" stroke="blue" thickness="2"/>
+    <point p="(-1,12)" size="3" fill="black" stroke="black" alignment="nw">
+      <m>(-1,12)</m>
+    </point>
+    <point p="(2,-15)" size="3" fill="black" stroke="black" alignment="se">
+      <m>(2,-15)</m>
+    </point>
+  </coordinates>
+</diagram>

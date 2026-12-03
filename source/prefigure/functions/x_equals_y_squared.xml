@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(306,294)" margins="5">
+  <definition>f(x)=sqrt(x)</definition>
+  <definition>g(x)=-sqrt(x)</definition>
+  <coordinates bbox="[-0.4,-2.4,4.7,2.5]">
+    <grid hspacing="(0,1,4)" vspacing="(-2,1,2)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(0,4)" N="300" stroke="blue" thickness="2"/>
+    <graph function="g" domain="(0,4)" N="300" stroke="blue" thickness="2"/>
+  </coordinates>
+</diagram>

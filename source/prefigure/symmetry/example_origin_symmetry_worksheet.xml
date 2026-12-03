@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(318,318)" margins="5">
+  <definition>f(x)=x^3-4*x</definition>
+  <coordinates bbox="[-5.3,-5.3,5.3,5.3]">
+    <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(-2.4567,2.4567)" N="300" stroke="blue" thickness="2"/>
+  </coordinates>
+</diagram>
