@@ -71,46 +71,6 @@
       As the <m>y</m>-coordinate is fixed and the <m>x</m>-coordinate is allowed to vary, we can recognize this as the horizontal line <m>y = a</m>.
       This provides a geometric condition for invertibility that depends only on the graph of the original function <m>f</m>.
     </p>
-    <!-- Let us return to the example of the function <m>f \colon \R \to \R</m> defined by <m>f(x) = x^2</m>. -->
-    <!--   We have seen algebraically that this function does not have an inverse in <xref ref="example-parabola_not_invertible"/>. -->
-    <!--   The work we have done above allows us to understand this geometrically. -->
-    <!--   We can see from <xref ref="thm-vertical_line_test" text="title"/> that the reflection of the parabola across the line <m>y = x</m> is <em>not</em> the graph a function. -->
-    <!-- </p> -->
-    <!-- <figure> -->
-    <!--   <image> -->
-    <!-- 	<latex-image> -->
-    <!-- 	  \begin{tikzpicture} -->
-    <!-- 	  \draw[very thin,color=gray] (0,-4) grid (4,4); -->
-
-    <!-- 	  \draw[very thick,->] (0,0) -\- (4.2,0) node[right] {$x$}; -->
-    <!-- 	  \draw[very thick,->] (0,-4.2) -\- (0,4.2) node[above] {$y$}; -->
-
-    <!-- 	  \begin{scope} -->
-    <!-- 	  \clip(0,-4) rectangle (4,4); -->
-    <!-- 	  \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] ({(\x)^2},\x); -->
-    <!-- 	  \end{scope} -->
-    <!-- 	  \draw [thick,dashed] (1,4) -\- (1,-4); -->
-
-    <!-- 	  \node at (1,1) {$\bullet$}; -->
-    <!-- 	  \node at (1,-1) {$\bullet$}; -->
-
-    <!-- 	  \node at (0,0) {$\bullet$}; -->
-    <!-- 	  \node [below] at (0,0) {$(0,0)$}; -->
-    <!-- 	  \end{tikzpicture} -->
-    <!-- 	</latex-image> -->
-    <!--   </image> -->
-    <!--   <caption>The two points of intersection between the reflection of the parabola and a vertical line</caption> -->
-    <!-- </figure> -->
-    <!-- <p> -->
-    <!--   The graph of a vertical line <m>x = a</m>, where <m>a</m> is a constant, is the set of points -->
-    <!--   <md>\left\{(a,t) \;\middle\vert\; t \in \R\right\}.</md> -->
-    <!--   Reflecting this graph across the line <m>y = x</m> interchanges the two coordinates, so we can express the resulting graph as the set -->
-    <!--   <md>\left\{(t,a) \;\middle\vert\; t \in \R\right\}.</md> -->
-    <!--   As the <m>y</m>-coordinate is fixed and the <m>x</m>-coordinate is allowed to vary, we can recognize this as the horizontal line <m>y = a</m>. -->
-    <!-- </p> -->
-    <!-- <p> -->
-    <!--   This allows us to reduce algebraic questions about the existence of an inverse to geometric questions about the graph of <m>f</m>. -->
-    <!-- </p> -->
 
     <theorem xml:id="thm-horizontal_line_test">
       <title>The Horizontal Line Test</title>
