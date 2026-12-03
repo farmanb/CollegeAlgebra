@@ -247,7 +247,7 @@
   
   <xi:include href="worksheets/wksht-distance.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-the_distance_formula" component="web">
     <exercisegroup>
       <title>Distance Between Points</title>
       <introduction>

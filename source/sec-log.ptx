@@ -38,7 +38,7 @@
     </p>
   </introduction>
 
-  <subsection>
+  <subsection xml:id="subsec-properties_of_the_natural_logarithm">
     <title>Properties of the Natural Logarithm</title>
     <definition>
       <title>The Natural Logarithm</title>
@@ -136,7 +136,7 @@
     </theorem>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-the_graph_of_the_natural_logarithm">
     <title>The Graph of the Natural Logarithm</title>
     <p>
       As the composition inverse, the graph of <m>y = \ln(x)</m> is obtained by reflecting the graph of <m>y = \exp(x)</m> across the line <m>y = x</m>.
@@ -169,7 +169,7 @@
     </figure>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-solving_equations_with_transcendental_functions">
     <title>Solving Equations with Transcendental Functions</title>
     <p>
       Sometimes, equations arise that involve the exponential function or the natural logarithm.
@@ -280,7 +280,7 @@
 
   <xi:include href="worksheets/wksht-log.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-logarithms" component="web">
     <exercise>
       <statement>
 	<p>

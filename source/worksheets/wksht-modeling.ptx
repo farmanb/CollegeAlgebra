@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<worksheet component="notes">
+<worksheet xml:id="wksht-modeling" component="notes">
   <title>Modeling with Exponential Functions</title>
   <objectives>
     <ul>

@@ -319,7 +319,7 @@
 
   <xi:include href="worksheets/wksht-lines.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-lines" component="web">
     <exercise>
       <statement>
 	<p>

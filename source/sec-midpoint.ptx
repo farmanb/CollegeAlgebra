@@ -62,7 +62,7 @@
     </remark>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-midpoint_in_two_dimensions">
     <title>Midpoint in Two Dimensions</title>
     <p>
       Similar to the distance formula, we can find the midpoint of a line segment between the points <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> in the Cartesian plane using a triangle.
@@ -184,7 +184,7 @@
 
   <xi:include href="worksheets/wksht-midpoint.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-midpoint" component="web">
     <exercise xml:id="exercise-midpoint-1">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

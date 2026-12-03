@@ -10,7 +10,7 @@
     </p>
   </introduction>
 
-  <subsection>
+  <subsection xml:id="subsec-exponential_growth">
     <title>Exponential Growth</title>
     <example xml:id="example-exp_growth">
       <title>Population Growth</title>
@@ -237,7 +237,7 @@
     </example>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-exponential_decay">
     <title>Exponential Decay</title>
 
     <example xml:id="example-exp_decay">
@@ -350,7 +350,7 @@
 
   <xi:include href="./worksheets/wksht-modeling.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-modeling" component="web">
     <exercise>
       <statement>
 	<p>

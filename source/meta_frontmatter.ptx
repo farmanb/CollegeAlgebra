@@ -28,7 +28,7 @@
     <titlepage-items/>
   </titlepage>
 
-  <colophon>
+  <colophon xml:id="frontmatter-colophon">
     <colophon-items/>
   </colophon>
 </frontmatter>

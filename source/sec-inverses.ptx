@@ -436,7 +436,7 @@
 
   <xi:include href="./worksheets/wksht-inverses.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-inverses" component="web">
     <introduction>
       <p>
 	For each function below, determine a subset of the domain where the function is invertible.

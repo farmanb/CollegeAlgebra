@@ -14,7 +14,7 @@
     </p>
   </introduction>
   
-  <subsection>
+  <subsection xml:id="subsec-changing_the_base_of_the_logarithm">
     <title>Changing the Base of the Logarithm</title>
     <definition xml:id="def-log_base_a">
       <title>The Logarithm with Base <m>a</m></title>
@@ -175,7 +175,7 @@
 
   <xi:include href="worksheets/wksht-other_logarithms.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-other_logarithms" component="web">
     <exercisegroup>
       <title>Solving Equations with Exponential Functions</title>
       

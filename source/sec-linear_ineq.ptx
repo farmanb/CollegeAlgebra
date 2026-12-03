@@ -303,7 +303,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-absolute_value_and_inequality">
     <title>Absolute Value and Inequality</title>
 
     <definition xml:id="def-linear_absolute_value_inequality">
@@ -641,7 +641,7 @@
 
   <xi:include href="worksheets/wksht-linear_ineq.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-linear_ineq" component="web">
     <exercise>
       <statement>
 	<p>

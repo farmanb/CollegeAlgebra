@@ -213,7 +213,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-origin_symmetry">
     <title>Origin Symmetry</title>
     <p>
       The second type of symmetry we consider is slightly more subtle than <m>y</m>-axis symmetry.
@@ -541,7 +541,7 @@
 
   <xi:include href="worksheets/wksht-symmetry.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-symmetry" component="web">
     <introduction>
       <p>
 	Determine whether the following functions have <m>y</m>-axis symmetry, origin symmetry, or neither.

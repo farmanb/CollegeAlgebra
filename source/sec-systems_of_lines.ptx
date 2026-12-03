@@ -13,7 +13,7 @@
     </p>
   </introduction>
 
-  <subsection>
+  <subsection xml:id="subsec-systems_of_linear_equations_in_two_variables">
     <title>Systems of Linear Equations in Two Variables</title>
     <p>
       First we begin with a rigorous definition of a linear system.
@@ -152,7 +152,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-dependent_systems">
     <title>Dependent Systems</title>
     <p>
       A slightly stranger way for a linear system in the variables <m>x</m> and <m>y</m> to have a solution is when the lines are the same.
@@ -237,7 +237,7 @@
 
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-consistency">
     <title>Consistency</title>
     <p>
       In general, a system is not guaranteed to have <em>any</em> solutions.
@@ -320,7 +320,7 @@
     </example>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-characterizing_solutions">
     <title>Characterizing Solutions</title>
     <p>
       It is a surprising fact of linear algebra that this essentially characterizes the behavior of <em>every</em> linear system <mdash/> regardless of the number of variables and equations.
@@ -413,7 +413,7 @@
 
   <xi:include href="worksheets/wksht-systems_of_lines.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-sytems_of_lines" component="web">
     <introduction>
       <p>
 	For each system below, sketch a graph of the lines and determine whether the system is consistent or inconsistent.

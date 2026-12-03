@@ -195,7 +195,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-horizontal_lines">
     <title>Horizontal Lines</title>
     <p>
       The equation
@@ -299,7 +299,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-vertical_lines">
     <title>Vertical Lines</title>
     <p>
       The equation
@@ -403,7 +403,7 @@
 
   <xi:include href="worksheets/wksht-graphing_eqs.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-graphing_equations" component="web">
     <introduction>
       <p>
 	Consider the equation <m>2x - 3y = 6</m>.

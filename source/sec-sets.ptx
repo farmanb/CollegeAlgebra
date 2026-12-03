@@ -906,7 +906,7 @@
 
   <xi:include href="./worksheets/wksht-sets.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-sets" component="web">
     <exercise xml:id="exercise-sets-interval-notation">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

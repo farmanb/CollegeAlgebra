@@ -97,7 +97,7 @@
 
   <xi:include href="worksheets/wksht-circles.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-circles" component="web">
     <exercise xml:id="exercise-circles-equation_from_radius_and_center">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

@@ -320,7 +320,7 @@
   
   <xi:include href="worksheets/wksht-perp_parallel.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-perp_parallel" component="web">
     <exercise>
       <introduction>
 	<p>

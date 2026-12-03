@@ -179,7 +179,7 @@
 
   <xi:include href="./worksheets/wksht-piecewise.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-piecewise" component="web">
     <exercise>
       <introduction>
 	<p>

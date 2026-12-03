@@ -10,7 +10,7 @@
     </p>
   </introduction>
   
-  <subsection>
+  <subsection xml:id="subsec-vertex_form">
     <title>Vertex Form</title>
 
     <definition xml:id="def-quadratic_function">
@@ -577,7 +577,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-applications_to_circles">
     <title>Applications to Circles</title>
     <p>
       In <xref ref="sec-circles"/> we only encountered circles in standard form.
@@ -618,7 +618,7 @@
 
   <xi:include href="worksheets/wksht-quadratic_functions.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-quadratic_functions" component="web">
     <exercisegroup>
       <title>Quadratic Functions</title>
       

@@ -308,7 +308,7 @@
 
   <xi:include href="worksheets/wksht-division.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-division" component="web">
     <exercise>
       <introduction>
 	<p>

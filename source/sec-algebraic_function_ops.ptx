@@ -183,7 +183,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-products_and_ratios_of_functions">
     <title>Products and Ratios of Functions</title>
 
     <definition xml:id="def-product_functions">
@@ -364,7 +364,7 @@
 
   <xi:include href="worksheets/wksht-algebraic_function_ops.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-alg_comb_functions" component="web">
     <introduction>
       <p>
 	For each of the functions below, find an expression for the algebraic combination.

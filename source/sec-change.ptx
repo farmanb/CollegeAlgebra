@@ -11,7 +11,7 @@
     </p>
   </introduction>
 
-  <subsection>
+  <subsection xml:id="subsec-intervals_of_increase_and_decrease">
     <title>Intervals of Increase and Decrease</title>
 
     <p>
@@ -320,7 +320,7 @@
     </worksheet>
   </subsection>
   
-  <subsection>
+  <subsection xml:id="subsec-average_rate_of_change">
     <title>Average Rate of Change</title>
 
     <p>
@@ -527,7 +527,7 @@
 
   <xi:include href="worksheets/wksht-change.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-avg_roc" component="web">
     <introduction>
       <p>
 	Find the average rate of change for the given function over the given interval.
@@ -581,7 +581,7 @@
 	        From there it rises, crossing the <m>x</m>-axis near <m>x = 3.2</m> and leaving the grid at the top near <m>x = 3.7</m>.
 	      </p>
 	    </description>
-	    <prefigure xmlns="https://prefigure.org" label="tikz-local_extrama">
+	    <prefigure xmlns="https://prefigure.org" label="tikz-local_extrema">
 	      <xi:include href="prefigure/change/local_extrema.xml"/>
 	    </prefigure>
 	  </image>

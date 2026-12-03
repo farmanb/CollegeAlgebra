@@ -236,7 +236,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-comparing_functions">
     <title>Comparing Functions</title>
     
     <p>
@@ -321,7 +321,7 @@
     </worksheet>
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-graphing_functions">
     <title>Graphing Functions</title>
     <p>
       The ability to visualize a function often provides an immense amount of insight into how the function behaves.
@@ -539,7 +539,7 @@
 
   <xi:include href="worksheets/wksht-functions.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-functions" component="web">
     <exercisegroup xml:id="exercise-functions-domain_codomain_range">
       <title>Implied Domain, Codomain, and Range</title>
       <introduction>

@@ -318,7 +318,7 @@
 
   <xi:include href="./worksheets/wksht-inequalities.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-inequalities" component="web">
     <exercisegroup>
       <title>Solving Polynomial Inequalities Algebraically</title>
       <introduction>

@@ -15,7 +15,7 @@
     </p>
   </introduction>
 
-  <subsection>
+  <subsection xml:id="subsec-systems_of_linear_equations_in_three_variables">
     <title>Systems of Linear Equations in Three Variables</title>
     <p>
       The same terminology and intuition from linear systems in two variables apply to systems of linear equations in three variables.
@@ -110,7 +110,7 @@
     </definition>
   </subsection>
   
-  <subsection>
+  <subsection xml:id="subsec-solving_linear_systems_with_three_equations">
     <title>Solving Linear Systems with Three Equations</title>
     <p>
       Fortunately, the method of substitution also generalizes naturally.
@@ -225,7 +225,7 @@
 
   <xi:include href="worksheets/wksht-systems_of_planes.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-sytems_of_planes" component="web">
     <introduction>
       <p>
 	Solve each system below.

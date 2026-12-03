@@ -276,7 +276,7 @@
 
   <xi:include href="./worksheets/wksht-graphing_inverses.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-graphing_inverse_functions" component="web">
     <introduction>
       <p>
 	For each function below, graph the inverse.

@@ -12,7 +12,7 @@
     </p>
   </introduction>
   
-  <subsection>
+  <subsection xml:id="subsec-roots_of_polynomials">
     <title>Roots of Polynomials</title>
     <definition>
       <title>Polynomial Function</title>
@@ -351,7 +351,7 @@
 
   <xi:include href="worksheets/wksht-polynomials.ptx"/>
 
-  <exercises component="web">
+  <exercises xml:id="exercises-polynomial_functions" component="web">
     <introduction>
       <p>
 	Use the <xref ref="thm-rational_root" text="title"/> to find all rational roots of the following polynomials.
