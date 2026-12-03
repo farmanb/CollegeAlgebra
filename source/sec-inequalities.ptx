@@ -285,7 +285,7 @@
 	<figure xml:id="fig-example_polynomial_inequality">
 	  <caption>The graph of <m>y = x^2 + x - 6</m>.</caption>
 	  <image xml:id="img-example_polynomial_inequality">
-	    <latex-image xml:id="tikz-example_polynomial_inequality">
+	    <latex-image label="tikz-example_polynomial_inequality">
 	      \begin{tikzpicture}[scale=0.5]
 	      \def\size{7}
 	      
@@ -365,7 +365,7 @@
 	  Use the graph of the function below to answer the following questions
 	</p>
 	<image xml:id="img-poly_ineq_graph" width="50%">
-	  <latex-image xml:id="tikz-poly_ineq_graph">
+	  <latex-image label="tikz-poly_ineq_graph">
 	    \begin{tikzpicture}
 	    \def\size{5}
 	    

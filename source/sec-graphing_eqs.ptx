@@ -135,7 +135,7 @@
       <figure xml:id="fig-graph_2x_minus_2">
 	<caption>The graph of the equation <m>y = 2x - 2</m>.</caption>
 	<image xml:id="img-graph_2x_minus_2">
-	  <latex-image xml:id="tikz-graph_2x_minus_2">
+	  <latex-image label="tikz-graph_2x_minus_2">
 	    <xi:include parse="text" href="tex/y_2x-2-with_points.tex"/>
 	  </latex-image>
 	</image>
@@ -203,7 +203,7 @@
 	    The graph of <m>y = 0</m>
 	  </caption>
 	  <image xml:id="img-x_axis">
-	    <latex-image xml:id="tikz-x_axis">
+	    <latex-image label="tikz-x_axis">
 	      <xi:include parse="text" href="tex/x_axis.tex"/>
 	    </latex-image>
 	  </image>
@@ -225,7 +225,7 @@
 	<figure xml:id="fig-horiz_line">
 	  <caption>The graph of <m>y = \frac{7}{3}</m>.</caption>
 	  <image xml:id="img-horiz_line">
-	    <latex-image xml:id="tikz-horiz_line">
+	    <latex-image label="tikz-horiz_line">
 	      \begin{tikzpicture}
 	      \def\size{5}
 
@@ -303,7 +303,7 @@
 	<figure xml:id="fig-y_axis">
 	  <caption>The graph of <m>x = 0</m></caption>
 	  <image xml:id="img-y_axis">
-	    <latex-image xml:id="tikz-y_axis">
+	    <latex-image label="tikz-y_axis">
 	      <xi:include parse="text" href="tex/y_axis.tex"/>
 	    </latex-image>
 	  </image>
@@ -326,7 +326,7 @@
 	<figure xml:id="fig-vert_line">
 	  <caption>The graph of <m>x = \frac{2}{3}</m>.</caption>
 	  <image xml:id="img-vert_line">
-	    <latex-image xml:id="tikz-vert_line">
+	    <latex-image label="tikz-vert_line">
 	      \begin{tikzpicture}
 	      \def\size{5}
 
@@ -394,7 +394,7 @@
       <figure xml:id="fig-ex-graphing-setup">
 	<caption>Graph of <m>2x - 3y = 6</m>.</caption>
 	<image width="50%" xml:id="img-ex-graphing-setup">
-	  <latex-image xml:id="tikz-ex-graphing-setup">
+	  <latex-image label="tikz-ex-graphing-setup">
 	    \begin{tikzpicture}[domain=-5:5]
 	    \draw[very thin,color=gray] (-5,-5) grid (5,5);
 	    \draw[->,very thick] (0,-5) -- (0,5.1) node [above] {$y$};

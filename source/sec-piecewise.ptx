@@ -74,7 +74,7 @@
       <figure xml:id="fig-piecewise_invertible">
 	<caption>The graph of <m>f</m></caption>
 	<image xml:id="img-piecewise_invertible">
-	  <latex-image xml:id="tikz-piecewise_invertible">
+	  <latex-image label="tikz-piecewise_invertible">
 	    \begin{tikzpicture}
 	    \draw[very thin,color=gray] (-5,-5) grid (5,5);
 
@@ -129,7 +129,7 @@
       <figure xml:id="fig-piecewise_inverse">
 	<caption>The graph of <m>f</m></caption>
 	<image xml:id="img-piecewise_inverse">
-	  <latex-image xml:id="tikz-piecewise_inverse">
+	  <latex-image label="tikz-piecewise_inverse">
 	    \begin{tikzpicture}
 	    \draw[very thin,color=gray] (-5,-5) grid (5,5);
 

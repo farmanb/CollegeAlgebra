@@ -35,7 +35,7 @@
     <figure xml:id="fig-1_distance">
       <caption>The distance from <m>x</m> to <m>y</m> on the number line.</caption>
       <image xml:id="img-1_distance">
-	<latex-image xml:id="tikz-1_distance">
+	<latex-image label="tikz-1_distance">
 	  <xi:include parse="text" href="tex/1_distance.tex"/>
 	</latex-image>
       </image>
@@ -86,7 +86,7 @@
 	<figure xml:id="fig-line_segment">
 	  <caption>The line segment of length <m>\ell</m> connecting <m>(x_1,y_1)</m> and <m>(x_2, y_2)</m></caption>
 	  <image xml:id="img-line_segment">
-	    <latex-image xml:id="tikz-line_segment">
+	    <latex-image label="tikz-line_segment">
 	      \begin{tikzpicture}
 	      \def\xmin{0}
 	      \def\xmax{5}
@@ -133,7 +133,7 @@
     <figure xml:id="fig-2_distance">
       <caption>The triangle formed by adding in the point <m>(x_1, y_2)</m></caption>
       <image xml:id="img-2_distance">
-	<latex-image xml:id="tikz-2_distance">
+	<latex-image label="tikz-2_distance">
 	  <xi:include parse="text" href="tex/2_distance.tex"/>
 	</latex-image>
       </image>
@@ -158,7 +158,7 @@
 	<figure xml:id="fig-pythagorean">
 	  <caption>Right triangle with sides of length <m>a</m>, <m>b</m>, and <m>c</m>.</caption>
 	  <image xml:id="img-pythagorean" width="50%">
-	    <latex-image xml:id="tikz-pythagorean">
+	    <latex-image label="tikz-pythagorean">
 	      <xi:include parse="text" href="tex/pythagorean.tex"/>
 	    </latex-image>
 	  </image>
@@ -284,7 +284,7 @@
       <figure xml:id="fig-perimeter">
 	<caption>The triangle with vertices <m>(1,-1)</m>, <m>(4,-1)</m>, and <m>(1,4)</m></caption>
 	<image width="50%" xml:id="img-perimeter">
-	  <latex-image xml:id="tikz-perimeter">
+	  <latex-image label="tikz-perimeter">
 	    <xi:include parse="text" href="./tex/perimeter.tex"/>
 	  </latex-image>
 	</image>

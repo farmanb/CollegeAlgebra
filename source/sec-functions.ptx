@@ -396,7 +396,7 @@
 	    <caption>The graph <m>y = x + 2</m> and <m>y = a</m>.</caption>
 	    
 	    <image xml:id="img-verify_function">
-	      <latex-image xml:id="tikz-verify_function">
+	      <latex-image label="tikz-verify_function">
 		<xi:include parse="text" href="tex/vertical_line_test.tex"/>
 	      </latex-image>
 	    </image>
@@ -476,7 +476,7 @@
 	  <figure xml:id="fig-non_function">
 	    <caption>The graph of the equation <m>x = y^2</m> and the line <m>x = 1</m>.</caption>
 	    <image xml:id="img-non_function">
-	      <latex-image xml:id="tikz-non_function">
+	      <latex-image label="tikz-non_function">
 		<xi:include parse="text" href="tex/non_function.tex"/>
 	      </latex-image>
 	    </image>
@@ -595,7 +595,7 @@
       <exercise>
 	<statement>
 	  <image xml:id="img-vlt_wave">
-	    <latex-image xml:id="tikz-vlt_wave">
+	    <latex-image label="tikz-vlt_wave">
 	      <xi:include parse="text" href="./tex/wksht-functions_a.tex"/>
 	    </latex-image>
 	  </image>
@@ -605,7 +605,7 @@
       <exercise>
 	<statement>
 	  <image xml:id="img-vlt_circle">
-	    <latex-image xml:id="tikz-vlt_circle">
+	    <latex-image label="tikz-vlt_circle">
 	      <xi:include parse="text" href="./tex/wksht-functions_b.tex"/>
 	    </latex-image>
 	  </image>

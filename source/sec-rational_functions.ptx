@@ -433,7 +433,7 @@
 	<figure xml:id="fig-rational_example_case_1">
 	  <caption>Solutions to the inequality <m>-2x^2 + 11 \geq 0</m></caption>
 	  <image xml:id="img-rational_example_case_1">
-	    <latex-image xml:id="tikz-rational_example_case_1">
+	    <latex-image label="tikz-rational_example_case_1">
 	      \begin{tikzpicture}[scale=0.5]
 	      \def\size{12}
 	      
@@ -474,7 +474,7 @@
 	<figure xml:id="fig-rational_example_case_2">
 	  <caption>Solutions to the inequality <m>-2x^2 + 11 \leq 0</m></caption>
 	  <image xml:id="img-rational_example_case_2">
-	    <latex-image xml:id="tikz-rational_example_case_2">
+	    <latex-image label="tikz-rational_example_case_2">
 	      \begin{tikzpicture}[scale=0.5]
 	      \def\size{12}
 	      

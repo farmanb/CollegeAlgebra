@@ -25,7 +25,7 @@
 	<figure xml:id="fig-increasing">
 	  <caption>An increasing function</caption>
 	  <image xml:id="img-increasing">
-	    <latex-image xml:id="tikz-increasing">
+	    <latex-image label="tikz-increasing">
 	      \begin{tikzpicture}
 	      \def\size{5}
 	      
@@ -45,7 +45,7 @@
 	<figure xml:id="fig-decreasing">
 	  <caption>A decreasing function</caption>
 	  <image xml:id="img-decreasing">
-	    <latex-image xml:id="tikz-decreasing">
+	    <latex-image label="tikz-decreasing">
 	      \begin{tikzpicture}
 	      \def\size{5}
 	      
@@ -73,7 +73,7 @@
     <figure xml:id="fig-non_monotone">
       <caption>The graph of a function that is neither increasing nor decreasing</caption>
       <image xml:id="img-non_monotone">
-	<latex-image xml:id="tikz-non_monotone">
+	<latex-image label="tikz-non_monotone">
 	  \begin{tikzpicture}
 	  \def\size{5}
 	  
@@ -213,7 +213,7 @@
 	<figure xml:id="fig-example_monotone_intervals">
 	  <caption>The graph of <m>y = f(x)</m></caption>
 	  <image xml:id="img-example_monotone_intervals">
-	    <latex-image xml:id="tikz-example_monotone_intervals">
+	    <latex-image label="tikz-example_monotone_intervals">
 	      \begin{tikzpicture}
 	      \def\size{5}
 	      
@@ -409,7 +409,7 @@
 	<figure xml:id="fig-kinematic">
 	  <caption>The graph of <m>y = h(x)</m></caption>
 	  <image xml:id="img-kinematic">
-	    <latex-image xml:id="tikz-kinematic">
+	    <latex-image label="tikz-kinematic">
 	      <xi:include parse="text" href="tex/kinematic.tex"/>
 	    </latex-image>
 	  </image>
@@ -554,7 +554,7 @@
 	<figure xml:id="fig-local_extrema">
 	  <caption>The graph of <m>f</m></caption>
 	  <image xml:id="img-local_extrema">
-	    <latex-image xml:id="tikz-local_extrama">
+	    <latex-image label="tikz-local_extrama">
 	      \begin{tikzpicture}[scale=0.2]
 	      \def\xmin{-20}
 	      \def\xmax{20}

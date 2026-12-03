@@ -104,7 +104,7 @@
 	<figure xml:id="fig-system-geometry">
 	  <caption>The geometric interpretation of the solution to the system.</caption>
 	  <image xml:id="img-system-geometry">
-	    <latex-image xml:id="tikz-system-geometry">
+	    <latex-image label="tikz-system-geometry">
 	      \begin{tikzpicture}
 	      \def\size{5}
 	      
@@ -218,7 +218,7 @@
 	<figure xml:id="fig-intersection_of_lines">
 	  <caption>The solutions to the system</caption>
 	  <image xml:id="img-intersection_of_lines">
-	    <latex-image xml:id="tikz-intersection_of_lines">
+	    <latex-image label="tikz-intersection_of_lines">
 	      \begin{tikzpicture}
 	      \def\size{5}
 	      
@@ -327,7 +327,7 @@
 	<figure xml:id="fig-inconsistent_system">
 	  <caption>The graph of three lines with no common point of intersection</caption>
 	  <image xml:id="img-inconsistent_system">
-	    <latex-image xml:id="tikz-inconsistent_system">
+	    <latex-image label="tikz-inconsistent_system">
 	      \begin{tikzpicture}
 	      \def\size{5}
 	      

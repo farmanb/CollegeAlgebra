@@ -92,7 +92,7 @@
 	<figure xml:id="fig-2x_3y_lt_5">
 	  <caption>The graph of the linear inequality <m>2x + 3y \lt 5</m>.</caption>
 	  <image xml:id="img-2x_3y_lt_5">
-	    <latex-image xml:id="tikz-2x_3y_lt_5">
+	    <latex-image label="tikz-2x_3y_lt_5">
 	      <xi:include parse="text" href="tex/2x_3y_lt_5.tex"/>
 	    </latex-image>
 	  </image>
@@ -122,7 +122,7 @@
 	<figure xml:id="fig-2x_3y_leq_5">
 	  <caption>The graph of the linear inequality <m>2x + 3y \leq 5</m>.</caption>
 	  <image xml:id="img-2x_3y_leq_5">
-	    <latex-image xml:id="tikz-2x_3y_leq_5">
+	    <latex-image label="tikz-2x_3y_leq_5">
 	      <xi:include parse="text" href="tex/2x_3y_leq_5.tex"/>
 	    </latex-image>
 	  </image>
@@ -153,7 +153,7 @@
 	<figure xml:id="fig-2x_3y_gt_-5">
 	  <caption>The graph of the linear inequality <m>2x + 3y \gt -5</m>.</caption>
 	  <image xml:id="img-2x_3y_gt_-5">
-	    <latex-image xml:id="tikz-2x_3y_gt_-5">
+	    <latex-image label="tikz-2x_3y_gt_-5">
 	      <xi:include parse="text" href="tex/2x_3y_gt_-5.tex"/>
 	    </latex-image>
 	  </image>
@@ -294,7 +294,7 @@
     <figure xml:id="fig-abs_val_two_sol">
       <caption>The distance between <m>d</m> and the origin, and between <m>-d</m> and the origin.</caption>
       <image xml:id="img-abs_val_two_sol">
-	<latex-image xml:id="tikz-abs_val_two_sol">
+	<latex-image label="tikz-abs_val_two_sol">
 	  <xi:include parse="text" href="tex/abs_val_two_sol.tex"/>
 	</latex-image>
       </image>
@@ -359,7 +359,7 @@
 	<figure xml:id="fig-abs_2x_3y_lt_5">
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \lt 5</m>.</caption>
 	  <image xml:id="img-abs_2x_3y_lt_5">
-	    <latex-image xml:id="tikz-abs_2x_3y_lt_5">
+	    <latex-image label="tikz-abs_2x_3y_lt_5">
 	      <xi:include parse="text" href="tex/abs_2x_3y_lt_5.tex"/>
 	    </latex-image>
 	  </image>
@@ -419,7 +419,7 @@
 	<figure xml:id="fig-abs_2x_3y_gt_5">
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \gt 5</m>.</caption>
 	  <image xml:id="img-abs_2x_3y_gt_5">
-	    <latex-image xml:id="tikz-abs_2x_3y_gt_5">
+	    <latex-image label="tikz-abs_2x_3y_gt_5">
 	      <xi:include parse="text" href="tex/abs_2x_3y_gt_5.tex"/>
 	    </latex-image>
 	  </image>
@@ -447,7 +447,7 @@
 	<figure xml:id="fig-abs_2x_3y_geq_5">
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \geq 5</m>.</caption>
 	  <image xml:id="img-abs_2x_3y_geq_5">
-	    <latex-image xml:id="tikz-abs_2x_3y_geq_5">
+	    <latex-image label="tikz-abs_2x_3y_geq_5">
 	      <xi:include parse="text" href="tex/abs_2x_3y_geq_5.tex"/>
 	    </latex-image>
 	  </image>
@@ -565,19 +565,19 @@
 	<sbsgroup>
 	  <sidebyside>
 	    <image xml:id="img-lin_ineq-match_grid_e">
-	      <latex-image xml:id="tikz-lin_ineq-match_grid_e">
+	      <latex-image label="tikz-lin_ineq-match_grid_e">
 		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_e.tex"/>
 	      </latex-image>
 	    </image> 
 
 	    <image xml:id="img-lin_ineq-match_grid_a">
-	      <latex-image xml:id="tikz-lin_ineq-match_grid_a">
+	      <latex-image label="tikz-lin_ineq-match_grid_a">
 		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_a.tex"/>
 	      </latex-image>
 	    </image>
 
 	    <image xml:id="img-lin_ineq-match_grid_d">
-	      <latex-image xml:id="tikz-lin_ineq-match_grid_d">
+	      <latex-image label="tikz-lin_ineq-match_grid_d">
 		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_d.tex"/>
 	      </latex-image>
 	    </image>
@@ -585,19 +585,19 @@
 
 	  <sidebyside>
 	    <image xml:id="img-lin_ineq-match_grid_f">
-	      <latex-image xml:id="tikz-lin_ineq-match_grid_f">
+	      <latex-image label="tikz-lin_ineq-match_grid_f">
 		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_f.tex"/>
 	      </latex-image>
 	    </image>
 
 	    <image xml:id="img-lin_ineq-match_grid_b">
-	      <latex-image xml:id="tikz-lin_ineq-match_grid_b">
+	      <latex-image label="tikz-lin_ineq-match_grid_b">
 		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_b.tex"/>
 	      </latex-image>
 	    </image>
 	    
 	    <image xml:id="img-lin_ineq-match_grid_c">
-	      <latex-image xml:id="tikz-lin_ineq-match_grid_c">x
+	      <latex-image label="tikz-lin_ineq-match_grid_c">x
 	      <xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_c.tex"/>
 	      </latex-image>
 	    </image>

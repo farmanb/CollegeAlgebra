@@ -42,7 +42,7 @@
     <figure xml:id="fig-cartesian_plane">
       <caption>The Cartesian Plane</caption>
       <image xml:id="img-cartesian_plane">
-	<latex-image xml:id="tikz-cartesian_plane">
+	<latex-image label="tikz-cartesian_plane">
 	  <xi:include parse="text" href="tex/quadrants.tex"/>
 	</latex-image>
       </image>
@@ -87,7 +87,7 @@
     <figure xml:id="fig-location_point">
       <caption>The <m>x</m>- and <m>y</m>-Coordinates of several points in the plane.</caption>
       <image xml:id="img-location_point">
-	<latex-image xml:id="tikz-location_point">
+	<latex-image label="tikz-location_point">
 	  <xi:include parse="text" href="tex/location_point.tex"/>
 	</latex-image>
       </image>

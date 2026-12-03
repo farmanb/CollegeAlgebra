@@ -29,7 +29,7 @@
     <figure xml:id="fig-parallel_lines">
       <caption>Parallel lines.</caption>
       <image xml:id="img-parallel_lines">
-	<latex-image xml:id="tikz-parallel_lines">
+	<latex-image label="tikz-parallel_lines">
 	  <xi:include parse="text" href="tex/parallel.tex"/>
 	</latex-image>
       </image>
@@ -171,7 +171,7 @@
     <figure xml:id="fig-perpendicular_lines">
       <caption>Perpendicular lines.</caption>
       <image xml:id="img-perpendicular_lines">
-	<latex-image xml:id="tikz-perpendicular_lines">
+	<latex-image label="tikz-perpendicular_lines">
 	  <xi:include parse="text" href="tex/perpendicular.tex"/>
 	</latex-image>
       </image>

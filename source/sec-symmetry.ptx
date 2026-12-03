@@ -39,7 +39,7 @@
     <figure xml:id="fig-halved_parabola">
       <caption>The graph of <m>y = x^2</m> cut in half at <m>(0,0)</m>.</caption>
       <image xml:id="img-halved_parabola">
-	<latex-image xml:id="tikz-halved_parabola">
+	<latex-image label="tikz-halved_parabola">
 	  \begin{tikzpicture}
 	  \path [draw, help lines, opacity=.5]  (-4,0) grid (4,4);
 
@@ -65,7 +65,7 @@
     <figure xml:id="fig-reflected_parabola">
       <caption>The reflection of <m>y = x^2</m> across the <m>y</m>-axis.</caption>  
       <image xml:id="img-reflected_parabola">
-	<latex-image xml:id="tikz-reflected_parabola">
+	<latex-image label="tikz-reflected_parabola">
 	  \begin{tikzpicture}
 	  \path [draw, help lines, opacity=.5]  (-4,0) grid (4,4);
 
@@ -147,7 +147,7 @@
 	<figure xml:id="fig-example_even">
 	  <caption>The graph of <m>y = x^4 - 5x^2 + 4</m></caption>
 	  <image xml:id="img-example_even">
-	    <latex-image xml:id="tikz-example_even">
+	    <latex-image label="tikz-example_even">
 	      \begin{tikzpicture}
 	      \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
 
@@ -239,7 +239,7 @@
     <figure xml:id="fig-example_odd">
       <caption>The graph of <m>y = x^3</m></caption>
       <image xml:id="img-example_odd">
-	<latex-image xml:id="tikz-example_odd">
+	<latex-image label="tikz-example_odd">
 	  \begin{tikzpicture}
 
 	  \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
@@ -348,7 +348,7 @@
     <figure xml:id="fig-rotation_cubic">
       <caption>The graph of <m>y=x^3</m> with a marked point and the rotation of that point by <m>180^\circ</m></caption>
       <image xml:id="img-rotation_cubic">
-	<latex-image xml:id="tikz-rotation_cubic">
+	<latex-image label="tikz-rotation_cubic">
 	  \begin{tikzpicture}
 
 	  \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
@@ -424,7 +424,7 @@
 	<figure xml:id="fig-example_origin_symmetry">
 	  <caption>The graph of <m>y = x^3 - 4x</m></caption>
 	  <image xml:id="img-example_origin_symmetry">
-	    <latex-image xml:id="tikz-example_origin_symmetry">
+	    <latex-image label="tikz-example_origin_symmetry">
 	      \begin{tikzpicture}
 	      \path [draw, help lines, opacity=.5]  (-4,-4) grid (4,4);
 

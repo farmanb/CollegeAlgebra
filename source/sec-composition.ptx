@@ -129,7 +129,7 @@
       <figure xml:id="fig-secant_line_parabola">
 	<caption>The secant line through <m>\left(x, x^2\right)</m> and <m>\left(x + h, (x+h)^2\right)</m></caption>
 	<image xml:id="img-secant_line_parabola">
-	  <latex-image xml:id="tikz-secant_line_parabola">
+	  <latex-image label="tikz-secant_line_parabola">
 	    \begin{tikzpicture}
 	    \draw[very thin,color=gray] (-5,0) grid (5,5);
 

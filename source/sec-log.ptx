@@ -9,7 +9,7 @@
     <figure xml:id="fig-horizontal_line_test_exp">
       <caption>The horizontal line test for <m>\exp \colon \R \to (0,\infty)</m></caption>
       <image xml:id="img-horizontal_line_test_exp">
-	<latex-image xml:id="tikz-horizontal_line_test_exp">
+	<latex-image label="tikz-horizontal_line_test_exp">
 	  \begin{tikzpicture}
 
 	  \draw[very thin,color=gray] (-5,0) grid (5,5);
@@ -153,7 +153,7 @@
 	The graph of <m>y = \ln(x)</m>
       </caption>
       <image xml:id="img-graph_log">
-	<latex-image xml:id="tikz-graph_log">
+	<latex-image label="tikz-graph_log">
 	  \begin{tikzpicture}
 	  \draw[very thin,color=gray] (-5,-5) grid (5,5);
 
