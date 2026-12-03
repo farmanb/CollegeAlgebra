@@ -12,13 +12,17 @@
     </ul>
   </objectives>
   <page>
-    <title>Solving Equations with Exponential Functions</title>
+    <paragraphs>
+      <title>Solving Equations with Exponential Functions</title>
+      <p>
+	Use the properties of the exponential function and the natural logarithm to solve the following equations for <m>x</m>.
+      </p>
+    </paragraphs>
+
     <exercise workspace="2in">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>\exp(2x + 1) = \exp(2)</md>
-	  for <m>x</m>.
+	  <m>\exp(2x + 1) = \exp(2)</m>
 	</p>
       </statement>
     </exercise>
@@ -26,9 +30,7 @@
     <exercise workspace="2in">
       <statement>
 	<p>
-	  Solve the equation 
-	  <md>\exp(-4x) = \exp(4)\exp\left(x^2\right)</md>
-	  for <m>x</m>.
+	  <m>\exp(-4x) = \exp(4)\exp\left(x^2\right)</m>
 	</p>
       </statement>
     </exercise>
@@ -36,39 +38,37 @@
     <exercise workspace="2in">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>\exp(x^2) = \exp(−2x−1)</md>
-	  for <m>x</m>
+	  <m>\exp(x^2) = \exp(-2x-1)</m>
 	</p>
       </statement>
     </exercise>
   </page>
   <page>
-    <title>Solving Equations with Logarithms</title>
+    <paragraphs>
+      <title>Solving Equations with Logarithms</title>
+      <p>
+	Use the properties of the natural logarithm and the exponential function to solve the following equations for <m>x</m>.
+      </p>
+    </paragraphs>
+
     <exercise workspace="2in">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>\ln(x + 3) + \ln(x − 3) = \ln(16)</md>
-	  for <m>x</m>.
+	  <m>\ln(x + 3) + \ln(x - 3) = \ln(16)</m>
 	</p>
       </statement>
     </exercise>
     <exercise workspace="2in">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>\ln(x - 5) - 2\ln\left(\frac{1}{\sqrt{x}}\right) = \ln(6).</md>
-	  for <m>x</m>.
+	  <m>\ln(x - 5) - 2\ln\left(\frac{1}{\sqrt{x}}\right) = \ln(6)</m>
 	</p>
       </statement>
     </exercise>
     <exercise  workspace="2in">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>-\ln\left(\frac{1}{5-x}\right)+2\ln\left(\sqrt{x+1}\right)=\ln\left(4\right)</md>
-	  for <m>x</m>.
+	  <m>-\ln\left(\frac{1}{5-x}\right)+2\ln\left(\sqrt{x+1}\right)=\ln\left(4\right)</m>
 	</p>
       </statement>
     </exercise>

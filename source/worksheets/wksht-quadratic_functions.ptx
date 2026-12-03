@@ -13,16 +13,14 @@
   </objectives>
 
   <page>
-    <exercisegroup>
+    <paragraphs>
       <title>Quadratic Functions</title>
-      
-      <introduction>
 	<p>
 	  Place each of the quadratic functions below in vertex form.
 	  Use graph transformations to sketch a graph of the function.
 	  Label the vertex of the parabola.
 	</p>
-      </introduction>
+    </paragraphs>
 
       <exercise workspace="3in">
 	<statement>
@@ -39,15 +37,13 @@
 	  </p>
 	</statement>
       </exercise>
-    </exercisegroup>
   </page>
 
   <page>
-    <exercisegroup>
+    <paragraphs>
       <title>Degree 2 Equations in 2 Variables</title>
-      <introduction>
 	<p>Graph the following equations.</p>
-      </introduction>
+    </paragraphs>
 
       <exercise workspace="4in">
 	<statement>
@@ -64,6 +60,5 @@
 	  </p>
 	</statement>
       </exercise>
-    </exercisegroup>
   </page>
 </worksheet>

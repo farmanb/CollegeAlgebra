@@ -23,7 +23,7 @@
     <exercise workspace="1in">
       <statement>
 	<p>
-	  <m>\exp(x^2) = \exp(−2x−1)</m>	    
+	  <m>\exp(x^2) = \exp(-2x-1)</m>	    
 	</p>
       </statement>
     </exercise>

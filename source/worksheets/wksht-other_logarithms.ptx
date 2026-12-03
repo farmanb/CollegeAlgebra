@@ -12,21 +12,17 @@
     </ul>
   </objectives>
   <page>
-    <exercisegroup>
+    <paragraphs>
       <title>Solving Equations with Exponential Functions</title>
-
-      <introduction>
 	<p>
 	  Use the properties of exponentials and the appropriate logarithmic function to solve the following equations for <m>x</m>.
 	</p>
-      </introduction>
+    </paragraphs>
       
       <exercise workspace="2in">
 	<statement>
 	  <p>
-	    Solve the equation
-	    <md>\Exp{7}(2x + 1) = 49</md>
-	    for <m>x</m>.
+	    <m>\Exp{7}(2x + 1) = 49</m>
 	  </p>
 	</statement>
       </exercise>
@@ -34,9 +30,7 @@
       <exercise workspace="2in">
 	<statement>
 	  <p>
-	    Solve the equation 
-	    <md>\Exp{2}(-4x) = 16 \Exp{2}\left({x^2}\right)</md>
-	    for <m>x</m>.
+	    <m>\Exp{2}(-4x) = 16 \Exp{2}\left({x^2}\right)</m>
 	  </p>
 	</statement>
       </exercise>
@@ -44,51 +38,39 @@
       <exercise workspace="2in">
 	<statement>
 	  <p>
-	    Solve the equation
-	    <md>\Exp{\frac{1}{2}}(x^2) = \Exp{\frac{1}{2}}(−2x−1)</md>
-	    for <m>x</m>
+	    <m>\Exp{\frac{1}{2}}(x^2) = \Exp{\frac{1}{2}}(-2x-1)</m>
 	  </p>
 	</statement>
       </exercise>
-    </exercisegroup>
   </page>
   <page>
-    <exercisegroup>
+    <paragraphs>
       <title>Solving Equations with Logarithms</title>
-
-      <introduction>
 	<p>
 	  Use the properties of logarithms and the appropriate exponential function to solve the following equations for <m>x</m>.
 	</p>
-      </introduction>
+    </paragraphs>
       
       <exercise workspace="2in">
 	<statement>
 	  <p>
-	    Solve the equation
-	    <md>\log_4(x + 3) + \log_4(x − 3) = 2</md>
-	    for <m>x</m>.
+	    <m>\log_4(x + 3) + \log_4(x - 3) = 2</m>
 	  </p>
 	</statement>
       </exercise>
       <exercise workspace="2in">
 	<statement>
 	  <p>
-	    Solve the equation
-	    <md>\log_6(x - 5) - 2\log_6\left(\frac{1}{\sqrt{x}}\right) = 1.</md>
-	    for <m>x</m>.
+	    <m>\log_6(x - 5) - 2\log_6\left(\frac{1}{\sqrt{x}}\right) = 1</m>
 	  </p>
 	</statement>
       </exercise>
       <exercise workspace="2in">
 	<statement>
 	  <p>
-	    Solve the equation
-	    <md>-\log_2\left(\frac{1}{5-x}\right)+2\log_2\left(\sqrt{x+1}\right)=2</md>
-	    for <m>x</m>.
+	    <m>-\log_2\left(\frac{1}{5-x}\right)+2\log_2\left(\sqrt{x+1}\right)=2</m>
 	  </p>
 	</statement>
       </exercise>
-    </exercisegroup>
   </page>
 </worksheet>

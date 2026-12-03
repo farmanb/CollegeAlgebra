@@ -11,13 +11,12 @@
     </ul>
   </objectives>
   <page>
-    <exercisegroup>
+    <paragraphs>
       <title>Solving Polynomial Inequalities Algebraically</title>
-      <introduction>
 	<p>
 	  Use <xref ref="alg-poly_ineq"/> to find all values of <m>x</m> that satisfy the following inequalities.
 	</p>
-      </introduction>
+    </paragraphs>
       <exercise workspace="1in">
 	<statement>
 	  <p>
@@ -34,13 +33,11 @@
 	</statement>
       </exercise>
       
-    </exercisegroup>
   </page>
   
   <page>
-    <exercisegroup>
+    <paragraphs>
       <title>Solving Polynomial Inequalities Graphically</title>
-      <introduction>
 	<p>
 	    Use the graph of the function below to answer the following questions
 	</p>
@@ -86,7 +83,7 @@
 	      \end{tikzpicture}
 	    </latex-image>
 	</image>
-      </introduction>
+    </paragraphs>
 
       <exercise workspace="1in">
 	<statement>
@@ -119,7 +116,6 @@
 	  </p>
 	</statement>
       </exercise>
-    </exercisegroup>
   </page>
 
 </worksheet>

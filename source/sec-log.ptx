@@ -182,9 +182,7 @@
     <example component="web">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>\exp\left(x^2\right)\exp(5)=\exp(6x)</md>
-	  for <m>x</m>.
+	  Solve the equation <m>\exp\left(x^2\right)\exp(5)=\exp(6x)</m> for <m>x</m>.
 	</p>
       </statement>
       <solution>
@@ -222,9 +220,7 @@
     <example component="web">
       <statement>
 	<p>
-	  Solve the equation
-	  <md>2\ln\left(x-1\right) = \ln(1)</md>
-	  for <m>x</m>
+	  Solve the equation <m>2\ln\left(x-1\right) = \ln(1)</m> for <m>x</m>.
 	</p>
       </statement>
       <solution>
@@ -257,9 +253,7 @@
 	  <task workspace="4in">
 	    <statement>
 	      <p>
-		Solve the equation
-		<md>\exp\left(x^2\right)\exp(5)=\exp(6x)</md>
-		for <m>x</m>.
+		Solve the equation <m>\exp\left(x^2\right)\exp(5)=\exp(6x)</m> for <m>x</m>.
 	      </p>
 	    </statement>
 	  </task>
@@ -267,9 +261,7 @@
 	  <task>
 	    <statement>
 	      <p>
-		Solve the equation
-		<md>2\ln\left(x-1\right) = \ln(1)</md>
-		for <m>x</m>
+		Solve the equation <m>2\ln\left(x-1\right) = \ln(1)</m> for <m>x</m>.
 	      </p>
 	    </statement>
 	  </task>
@@ -281,64 +273,68 @@
   <xi:include href="worksheets/wksht-log.ptx"/>
 
   <exercises xml:id="exercises-logarithms" component="web">
-    <exercise>
-      <statement>
-	<p>
-	  Solve the equation
-	  <md>\exp(2x + 1) = \exp(2)</md>
-	  for <m>x</m>.
-	</p>
-      </statement>
-    </exercise>
-    
-    <exercise>
-      <statement>
-	<p>
-	  Solve the equation 
-	  <md>\exp(-4x) = \exp(4)\exp\left(x^2\right)</md>
-	  for <m>x</m>.
-	</p>
-      </statement>
-    </exercise>
+    <exercisegroup>
+      <title>Solving Equations with Exponential Functions</title>
 
-    <exercise>
-      <statement>
+      <introduction>
 	<p>
-	  Solve the equation
-	  <md>\exp(x^2) = \exp(−2x−1)</md>
-	  for <m>x</m>
+	  Use the properties of the exponential function and the natural logarithm to solve the following equations for <m>x</m>.
 	</p>
-      </statement>
-    </exercise>
+      </introduction>
 
-    <exercise>
-      <statement>
-	<p>
-	  Solve the equation
-	  <md>\ln(x + 3) + \ln(x − 3) = \ln(16)</md>
-	  for <m>x</m>.
-	</p>
-      </statement>
-    </exercise>
+      <exercise>
+        <statement>
+  	<p>
+  	  <m>\exp(2x + 1) = \exp(2)</m>
+  	</p>
+        </statement>
+      </exercise>
+      <exercise>
+        <statement>
+  	<p>
+  	  <m>\exp(-4x) = \exp(4)\exp\left(x^2\right)</m>
+  	</p>
+        </statement>
+      </exercise>
+      <exercise>
+        <statement>
+  	<p>
+  	  <m>\exp(x^2) = \exp(-2x-1)</m>
+  	</p>
+        </statement>
+      </exercise>
+    </exercisegroup>
 
-    <exercise>
-      <statement>
-	<p>
-	  Solve the equation
-	  <md>\ln(x - 5) - 2\ln\left(\frac{1}{\sqrt{x}}\right) = \ln(6).</md>
-	  for <m>x</m>.
-	</p>
-      </statement>
-    </exercise>
+    <exercisegroup>
+      <title>Solving Equations with Logarithms</title>
 
-    <exercise>
-      <statement>
+      <introduction>
 	<p>
-	  Solve the equation
-	  <md>-\ln\left(\frac{1}{5-x}\right)+2\ln\left(\sqrt{x+1}\right)=\ln\left(4\right)</md>
-	  for <m>x</m>.
+	  Use the properties of the natural logarithm and the exponential function to solve the following equations for <m>x</m>.
 	</p>
-      </statement>
-    </exercise>
+      </introduction>
+
+      <exercise>
+        <statement>
+  	<p>
+  	  <m>\ln(x + 3) + \ln(x - 3) = \ln(16)</m>
+  	</p>
+        </statement>
+      </exercise>
+      <exercise>
+        <statement>
+  	<p>
+  	  <m>\ln(x - 5) - 2\ln\left(\frac{1}{\sqrt{x}}\right) = \ln(6)</m>
+  	</p>
+        </statement>
+      </exercise>
+      <exercise>
+        <statement>
+  	<p>
+  	  <m>-\ln\left(\frac{1}{5-x}\right)+2\ln\left(\sqrt{x+1}\right)=\ln\left(4\right)</m>
+  	</p>
+        </statement>
+      </exercise>
+    </exercisegroup>
   </exercises>
 </section>
