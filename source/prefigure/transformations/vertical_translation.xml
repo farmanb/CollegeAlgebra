@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(240,400)" margins="5">
+  <definition>f(x)=x^2</definition>
+  <definition>g(x)=x^2+2</definition>
+  <definition>h(x)=x^2-3</definition>
+  <coordinates bbox="[-2.4,-3.5,3.6,6.5]">
+    <grid hspacing="(-2,1,2)" vspacing="(-3,1,6)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(-2,2)" N="200" stroke="blue" thickness="2"/>
+    <graph function="g" domain="(-2,2)" N="200" stroke="red" thickness="2"/>
+    <graph function="h" domain="(-2,2)" N="200" stroke="green" thickness="2"/>
+    <label anchor="(2,4)" alignment="ne" offset="(4,4)" color="blue"><m>y = f(x)</m></label>
+    <label anchor="(2,6)" alignment="ne" offset="(4,4)" color="red"><m>y = g(x)</m></label>
+    <label anchor="(2,1)" alignment="ne" offset="(4,4)" color="green"><m>y = h(x)</m></label>
+    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se"><m>(0,0)</m></point>
+    <point p="(0,2)" size="3" fill="black" stroke="black" alignment="se"><m>(0,2)</m></point>
+    <point p="(0,-3)" size="3" fill="black" stroke="black" alignment="se"><m>(0,-3)</m></point>
+  </coordinates>
+</diagram>

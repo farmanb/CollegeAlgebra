@@ -38,9 +38,21 @@
       <figure>
 	<caption>The graph of <m>y = x^3</m></caption>
 	<image width="50%">
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/basic_functions/cubic.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve that rises from left to right, flattening at the origin.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = x^3</m> passes through the origin <m>(0, 0)</m>, where it flattens briefly before continuing.
+	    </p>
+	    <p>
+	      It lies below the <m>x</m>-axis for negative <m>x</m> and above the <m>x</m>-axis for positive <m>x</m>.
+	    </p>
+	    <p>
+	      The curve passes through <m>(-1, -1)</m> and <m>(1, 1)</m>, and it rises steeply, falling without bound to the left and rising without bound to the right.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-cubic-1">
+	    <xi:include href="../prefigure/basic_functions/cubic.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </page>
@@ -54,27 +66,31 @@
 	  <sbsgroup>
 	    <sidebyside>
 	      <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	      </latex-image>
-	    </image>
+	        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-1">
+	          <xi:include href="../prefigure/10_10_grid.xml"/>
+	        </prefigure>
+	      </image>
 
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-2">
+	        <xi:include href="../prefigure/10_10_grid.xml"/>
+	      </prefigure>
 	    </image>
 	    </sidebyside>
 	    <sidebyside>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-3">
+	          <xi:include href="../prefigure/10_10_grid.xml"/>
+	        </prefigure>
 	      </image>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-4">
+	          <xi:include href="../prefigure/10_10_grid.xml"/>
+	        </prefigure>
 	      </image>
 	    </sidebyside>
 	  </sbsgroup>
@@ -85,9 +101,24 @@
       <figure>
 	<caption>The graph of <m>y = 1/x</m></caption>
 	<image width="50%">
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/basic_functions/1_x.tex"/>
-	  </latex-image>
+	  <shortdescription>Two curves, one in the first quadrant and one in the third, approaching both axes.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \frac{1}{x}</m> has two separate pieces, one in the first quadrant and one in the third quadrant.
+	    </p>
+	    <p>
+	      It passes through <m>(1, 1)</m> and <m>(-1, -1)</m>, and it has no <m>x</m>-intercept or <m>y</m>-intercept.
+	    </p>
+	    <p>
+	      The <m>y</m>-axis (the line <m>x = 0</m>) is a vertical asymptote and the <m>x</m>-axis (the line <m>y = 0</m>) is a horizontal asymptote.
+	    </p>
+	    <p>
+	      The right piece decreases from very large values near <m>x = 0</m> toward 0 as <m>x</m> grows, and the left piece falls from near 0 toward very negative values as <m>x</m> approaches 0 from the left.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-1_x-1">
+	    <xi:include href="../prefigure/basic_functions/1_x.xml"/>
+	  </prefigure>
 	</image>
       </figure>
       <exercise>
@@ -111,27 +142,31 @@
 	  <sbsgroup>
 	    <sidebyside>
 	      <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	      </latex-image>
-	    </image>
+	        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-5">
+	          <xi:include href="../prefigure/10_10_grid.xml"/>
+	        </prefigure>
+	      </image>
 
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-6">
+	        <xi:include href="../prefigure/10_10_grid.xml"/>
+	      </prefigure>
 	    </image>
 	    </sidebyside>
 	    <sidebyside>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-7">
+	          <xi:include href="../prefigure/10_10_grid.xml"/>
+	        </prefigure>
 	      </image>
 	      <image width="50%">
-		<latex-image>
-		  <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-		</latex-image>
+	        <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	        <prefigure xmlns="https://prefigure.org" label="prefig-wksht-transformations-10_10_grid-8">
+	          <xi:include href="../prefigure/10_10_grid.xml"/>
+	        </prefigure>
 	      </image>
 	    </sidebyside>
 	  </sbsgroup>

@@ -55,9 +55,24 @@
 	<figure xml:id="fig-example_vert_translate">
 	  <caption>Vertical translations of <m>y = f(x)</m> up by <m>2</m> and down by <m>3</m>.</caption>
 	  <image xml:id="img-example_vert_translate">
-	    <latex-image label="tikz-example_vert_translate">
-	      <xi:include parse="text" href="tex/transformations/vertical_translation.tex"/>
-	    </latex-image>
+	    <shortdescription>Three parabolas of the same shape, one shifted up 2 units and one shifted down 3 units from the graph of y = x squared.</shortdescription>
+	    <description>
+	      <p>
+	        The blue parabola is the graph of <m>y = f(x) = x^2</m>, which opens upward with its vertex at the origin <m>(0,0)</m>.
+	      </p>
+	      <p>
+	        The red parabola is the graph of <m>y = g(x)</m>, which has the same shape and its vertex at the labelled point <m>(0,2)</m>.
+	      </p>
+	      <p>
+	        The green parabola is the graph of <m>y = h(x)</m>, which has the same shape and its vertex at the labelled point <m>(0,-3)</m>.
+	      </p>
+	      <p>
+	        Each curve is drawn for <m>x</m> from <m>-2</m> to <m>2</m>, so the blue curve ends at <m>(\pm 2, 4)</m>, the red curve ends at <m>(\pm 2, 6)</m>, and the green curve ends at <m>(\pm 2, 1)</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_vert_translate">
+	      <xi:include href="prefigure/transformations/vertical_translation.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -69,9 +84,21 @@
 	<figure>
 	  <caption>The graph of <m>y = x^2</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	    </latex-image>
+	    <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>.
+	      </p>
+	      <p>
+	        The curve is symmetric about the <m>y</m>-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+	      </p>
+	      <p>
+	        All <m>y</m>-values are nonnegative, and the curve rises without bound as <m>x</m> moves away from 0 in either direction.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-transformations-parabola-1">
+	      <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -80,9 +107,10 @@
 	      Use the graph of <m>y = x^2</m> to graph the functions <m>g(x) = x^2 + 2</m> and <m>h(x) = x^2 - 3</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-transformations-5_5_grid-1">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -134,9 +162,24 @@
 	<figure xml:id="fig-example_horiz_translate">
 	  <caption>Horizontal translation of <m>y = f(x)</m> to the left by <m>2</m> and to the right by <m>3</m></caption>
 	  <image xml:id="img-example_horiz_translate">
-	    <latex-image label="tikz-example_horiz_translate">
-	      <xi:include parse="text" href="tex/transformations/horizontal_translation.tex"/>
-	    </latex-image>
+	    <shortdescription>Three parabolas of the same shape, one shifted left 2 units and one shifted right 3 units from the graph of y = x squared.</shortdescription>
+	    <description>
+	      <p>
+	        The blue parabola is the graph of <m>y = f(x) = x^2</m>, which opens upward with its vertex at the origin <m>(0,0)</m>, and it is drawn for <m>x</m> from <m>-2</m> to <m>2</m>.
+	      </p>
+	      <p>
+	        The red parabola is the graph of <m>y = g(x)</m>, which has the same shape and its vertex at the labelled point <m>(-2,0)</m>, and it is drawn for <m>x</m> from <m>-4</m> to <m>0</m>.
+	      </p>
+	      <p>
+	        The green parabola is the graph of <m>y = h(x)</m>, which has the same shape and its vertex at the labelled point <m>(3,0)</m>, and it is drawn for <m>x</m> from <m>1</m> to <m>5</m>.
+	      </p>
+	      <p>
+	        All three curves are cut off at height <m>y = 4</m>, which is the top of the grid.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_horiz_translate">
+	      <xi:include href="prefigure/transformations/horizontal_translation.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -148,9 +191,21 @@
 	<figure>
 	  <caption>The graph of <m>y = x^2</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	    </latex-image>
+	    <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>.
+	      </p>
+	      <p>
+	        The curve is symmetric about the <m>y</m>-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+	      </p>
+	      <p>
+	        All <m>y</m>-values are nonnegative, and the curve rises without bound as <m>x</m> moves away from 0 in either direction.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-transformations-parabola-2">
+	      <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -159,9 +214,10 @@
 	      Use the graph of <m>y = x^2</m> to graph the functions <m>g(x) = (x+2)^2</m> and <m>h(x) = (x-3)^2</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-transformations-5_5_grid-2">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -213,9 +269,21 @@
 	<figure xml:id="fig-example_vertical_stretch">
 	  <caption>Vertical scaling of <m>y = f(x)</m> by <m>2</m> and <m>2/3</m></caption>
 	  <image xml:id="img-example_vertical_stretch">
-	    <latex-image label="tikz-example_vertical_stretch">
-	      <xi:include parse="text" href="tex/transformations/vertical_scaling.tex"/>
-	    </latex-image>
+	    <shortdescription>Three parabolas with vertex at the origin, one narrower and one wider than the graph of y = x squared.</shortdescription>
+	    <description>
+	      <p>
+	        The blue parabola is the graph of <m>y = f(x) = x^2</m>, which opens upward with its vertex at the origin <m>(0,0)</m>, and it passes through <m>(\pm 2, 4)</m>.
+	      </p>
+	      <p>
+	        The red parabola is the graph of <m>y = g(x)</m>, which also has its vertex at the origin but is narrower than the blue parabola, and it reaches height <m>4</m> at <m>x = \pm\sqrt{2}</m>.
+	      </p>
+	      <p>
+	        The green parabola is the graph of <m>y = h(x)</m>, which also has its vertex at the origin but is wider than the blue parabola, and it reaches height <m>\frac{8}{3}</m> at <m>x = \pm 2</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_vertical_stretch">
+	      <xi:include href="prefigure/transformations/vertical_scaling.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -227,9 +295,21 @@
 	<figure>
 	  <caption>The graph of <m>y = x^2</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	    </latex-image>
+	    <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>.
+	      </p>
+	      <p>
+	        The curve is symmetric about the <m>y</m>-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+	      </p>
+	      <p>
+	        All <m>y</m>-values are nonnegative, and the curve rises without bound as <m>x</m> moves away from 0 in either direction.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-transformations-parabola-3">
+	      <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -238,9 +318,10 @@
 	      Use the graph of <m>y=x^2</m> to graph the functions <m>g(x) = 2x^2</m> and <m>h(x) = \frac{2}{3}x^2</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-transformations-5_5_grid-3">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -291,9 +372,21 @@
 	<figure xml:id="fig-example_reflection">
 	  <caption>Reflection of <m>y = f(x)</m> across the <m>x</m>-axis and <m>y</m>-axis.</caption>
 	  <image xml:id="img-example_reflection">
-	    <latex-image label="tikz-example_reflection">
-	      <xi:include parse="text" href="tex/transformations/reflections.tex"/>
-	    </latex-image>
+	    <shortdescription>A square root curve with its reflections across the x-axis and across the y-axis.</shortdescription>
+	    <description>
+	      <p>
+	        The blue curve is the graph of <m>y = f(x) = \sqrt{x}</m>, which starts at the origin <m>(0,0)</m> and rises to the right, ending at <m>(4,2)</m>.
+	      </p>
+	      <p>
+	        The red curve is the graph of <m>y = g(x) = -\sqrt{x}</m>, which is the reflection of the blue curve across the <m>x</m>-axis, so it starts at the origin and falls to the right, ending at <m>(4,-2)</m>.
+	      </p>
+	      <p>
+	        The green curve is the graph of <m>y = h(x) = \sqrt{-x}</m>, which is the reflection of the blue curve across the <m>y</m>-axis, so it starts at the origin and rises to the left, ending at <m>(-4,2)</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_reflection">
+	      <xi:include href="prefigure/transformations/reflections.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -305,9 +398,21 @@
 	<figure>
 	  <caption>The graph of <m>y = \sqrt{x}</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/basic_functions/sq_root.tex"/>
-	    </latex-image>
+	    <shortdescription>A curve starting at the origin and rising slowly to the right.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = \sqrt{x}</m> starts at the origin <m>(0, 0)</m> and is defined only for <m>x</m> greater than or equal to 0.
+	      </p>
+	      <p>
+	        It rises to the right, passing through <m>(1, 1)</m> and <m>(4, 2)</m>, and it becomes less steep as <m>x</m> increases.
+	      </p>
+	      <p>
+	        The curve is vertical at the origin and rises without bound, though slowly.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-transformations-sq_root-1">
+	      <xi:include href="prefigure/basic_functions/sq_root.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -316,9 +421,10 @@
 	      Use the graph of <m>y = \sqrt{x}</m> to graph the functions <m>g(x) = -\sqrt{x}</m> and <m>h(x) = \sqrt{-x}</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-transformations-5_5_grid-4">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -370,9 +476,21 @@
 	<figure xml:id="fig-example_horizontal_scaling">
 	  <caption>Horizontal scaling of <m>y = f(x)</m> by <m>2</m> and <m>2/3</m></caption>
 	  <image xml:id="img-example_horizontal_scaling">
-	    <latex-image label="tikz-example_horizontal_scaling">
-	      <xi:include parse="text" href="tex/transformations/horizontal_scaling.tex"/>
-	    </latex-image>
+	    <shortdescription>Three parabolas with vertex at the origin, one narrower and one wider than the graph of y = x squared.</shortdescription>
+	    <description>
+	      <p>
+	        The blue parabola is the graph of <m>y = f(x) = x^2</m>, which opens upward with its vertex at the origin <m>(0,0)</m>, and it passes through <m>(\pm 2, 4)</m>.
+	      </p>
+	      <p>
+	        The red parabola is the graph of <m>y = g(x)</m>, which also has its vertex at the origin but is narrower than the blue parabola, and it reaches height <m>4</m> at <m>x = \pm 1</m>.
+	      </p>
+	      <p>
+	        The green parabola is the graph of <m>y = h(x)</m>, which also has its vertex at the origin but is wider than the blue parabola, and it reaches height <m>\frac{16}{9}</m> at <m>x = \pm 2</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_horizontal_scaling">
+	      <xi:include href="prefigure/transformations/horizontal_scaling.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -384,9 +502,21 @@
 	<figure>
 	  <caption>The graph of <m>y = x^2</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	    </latex-image>
+	    <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>.
+	      </p>
+	      <p>
+	        The curve is symmetric about the <m>y</m>-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+	      </p>
+	      <p>
+	        All <m>y</m>-values are nonnegative, and the curve rises without bound as <m>x</m> moves away from 0 in either direction.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-transformations-parabola-4">
+	      <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -439,9 +569,27 @@
 	<figure xml:id="fig-example_graph_from_transformations">
 	  <caption>The sequence of transformations to obtain the graph of <m>y = g(x)</m> from <m>y=x^2</m></caption>
 	  <image xml:id="img-example_graph_from_transformations">
-	    <latex-image label="tikz-example_graph_from_transformations">
-	      <xi:include parse="text" href="tex/transformations/combined.tex"/>
-	    </latex-image>
+	    <shortdescription>Four parabolas showing y = x squared shifted left 3, stretched vertically by 2, and shifted down 2.</shortdescription>
+	    <description>
+	      <p>
+	        The blue parabola is the graph of <m>y = f(x) = x^2</m>, which opens upward with its vertex at the origin <m>(0,0)</m>.
+	      </p>
+	      <p>
+	        The green parabola is the graph of <m>y = (x+3)^2</m>, which has the same shape and its vertex at the labelled point <m>(-3,0)</m>.
+	      </p>
+	      <p>
+	        The red parabola is the graph of <m>y = 2(x+3)^2</m>, which has the same vertex <m>(-3,0)</m> but is narrower than the green parabola.
+	      </p>
+	      <p>
+	        The orange parabola is the graph of <m>y = g(x) = 2(x+3)^2 - 2</m>, which has the same shape as the red parabola and its vertex at the labelled point <m>(-3,-2)</m>.
+	      </p>
+	      <p>
+	        The curves are drawn between the horizontal grid lines <m>y = -4</m> and <m>y = 4</m>, and a legend at the lower right gives the equation for each colour.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-example_graph_from_transformations">
+	      <xi:include href="prefigure/transformations/combined.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -453,9 +601,21 @@
 	<figure>
 	  <caption>The graph of <m>y = x^2</m></caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	    </latex-image>
+	    <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>.
+	      </p>
+	      <p>
+	        The curve is symmetric about the <m>y</m>-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+	      </p>
+	      <p>
+	        All <m>y</m>-values are nonnegative, and the curve rises without bound as <m>x</m> moves away from 0 in either direction.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-transformations-parabola-5">
+	      <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<example>
@@ -464,9 +624,10 @@
 	      Use the graph of <m>y = x^2</m> to graph the function <m>g(x) = 2(x + 3)^2 - 2</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-transformations-5_5_grid-5">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
