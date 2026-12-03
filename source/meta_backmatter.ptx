@@ -24,7 +24,7 @@
   <appendix>
     <title>Graphs of Basic Functions</title>
 
-    <subsection>
+    <section>
       <title>Polynomials</title>
 
       <figure xml:id="fig-line">
@@ -79,9 +79,9 @@
 	</image>
 	
       </figure>
-    </subsection>
+    </section>
 
-    <subsection>
+    <section>
       <title>Roots</title>
 
       <figure xml:id="fig-sq_root">
@@ -122,9 +122,9 @@
 	  </latex-image>
 	</image>
       </figure>
-    </subsection>
+    </section>
 
-    <subsection>
+    <section>
       <title>Rational Functions</title>
 
       <figure xml:id="fig-1_x">
@@ -176,9 +176,9 @@
 	  </latex-image>
 	</image>
       </figure>
-    </subsection>
+    </section>
     
-    <subsection>
+    <section>
       <title>Miscellaneous Functions</title>
 
       <figure xml:id="fig-abs_val">
@@ -190,15 +190,12 @@
 	  </latex-image>
 	</image>
       </figure>
-    </subsection>
+    </section>
   </appendix>
 
   <references>
     <xi:include href="./meta_references.ptx"/>
   </references>
-  
-  <glossary>
-  </glossary>
   
   <index>
     <title>Index</title>

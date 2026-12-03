@@ -23,11 +23,9 @@
   </objectives>
   
   <page>
-    <introduction>
       <p>
 	Use the properties of exponential functions to rewrite each equation so there is only <alert>one</alert> exponential term.
       </p>
-    </introduction>
     <exercise workspace="1in">
       <statement>
 	<p>
@@ -59,6 +57,7 @@
 	<p>
 	  Match each function with its graph.
 	</p>
+	<p>
 	<ol cols="2">
 	  <li>
 	    <m>y = \Exp{2}(-x)</m>
@@ -73,6 +72,7 @@
 	    <m>y = \Exp{2}(x - 2)</m>
 	  </li>
 	</ol>
+	</p>
 	<sbsgroup>
 	  <sidebyside>
 	    <image width="50%">

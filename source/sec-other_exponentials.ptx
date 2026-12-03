@@ -276,6 +276,7 @@
 	<p>
 	  Match each function with its graph.
 	</p>
+	<p>
 	<ol cols="2">
 	  <li>
 	    <m>y = \Exp{2}(-x)</m>
@@ -290,6 +291,7 @@
 	    <m>y = \Exp{2}(x - 2)</m>
 	  </li>
 	</ol>
+	</p>
 	<sbsgroup>
 	  <sidebyside>
 	    <image width="50%" xml:id="img-exp_2_x_minus_2">

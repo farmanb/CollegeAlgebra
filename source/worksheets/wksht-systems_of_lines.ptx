@@ -2,9 +2,11 @@
 <worksheet component="notes" xml:id="wksht-systems_of_lines">
   <title>Worksheet: Systems of Linear Equations in Two Variables</title>
   <objectives>
-    <li>
-      <p>Solve systems of two linear equations in two variables</p>
-    </li>
+    <ul>
+      <li>
+	<p>Solve systems of two linear equations in two variables</p>
+      </li>
+    </ul>
   </objectives>
 
   <introduction>

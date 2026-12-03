@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <worksheet component="notes" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Worksheet: Piecewise Functions</title>
-  <objective>
+  <objectives>
     <ul>
       <li>
 	<p>Evaluate piecewise functions,</p>
@@ -10,7 +10,7 @@
 	<p>Graph piecewise functions</p>
       </li>
     </ul>
-  </objective>
+  </objectives>
   <page>
     <exercise>
       <introduction>

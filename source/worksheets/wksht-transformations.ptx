@@ -5,28 +5,28 @@
       <introduction>
 	<p>
 	  Use graphs of basic functions and graph transformations to graph general functions:
-	  <ul cols="3">
-	    <li>
-	      Vertical Translation
-	    </li>
-	    <li>
-	      Horizontal Translation
-	    </li>
-	    <li>
-	      Vertical Scaling,
-	    </li>
-	    <li>
-	      Horizontal Scaling, and
-	    </li>
-	    <li>
-	      Reflection.
-	    </li>
-	  </ul>
 	</p>
       </introduction>
+      <ul cols="3">
+        <li>
+          Vertical Translation
+        </li>
+        <li>
+          Horizontal Translation
+        </li>
+        <li>
+          Vertical Scaling,
+        </li>
+        <li>
+          Horizontal Scaling, and
+        </li>
+        <li>
+          Reflection.
+        </li>
+      </ul>
     </objectives>
     <page>
-      <exercise xml:id="ex-transformations_cubic">
+      <exercise xml:id="wksht-ex-transformations_cubic">
 	<statement>
 	  <p>
 	      Write down the graph transformations, in order, needed to graph the function <m>y = -3(x + 2)^3 - 1</m> using the graph of <m>y = x^3</m>.

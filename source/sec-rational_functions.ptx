@@ -266,7 +266,6 @@
     <worksheet component="notes">
       <title/>
       <page>
-	<introduction>
 	  <p>
 	    Consider the rational functions
 	    <md>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
@@ -277,7 +276,6 @@
 	    \quad\text{and}\quad
 	    g(x) = \frac{x - 4}{x(x-2)}.</md>	
 	  </p>
-	</introduction>
 	<example>
 	  <task workspace="4in">
 	    <statement>

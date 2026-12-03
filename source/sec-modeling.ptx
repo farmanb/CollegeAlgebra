@@ -348,7 +348,7 @@
     </example>
   </subsection>
 
-  <xml:include href="./worksheets/wksht-modeling.ptx"/>
+  <xi:include href="./worksheets/wksht-modeling.ptx"/>
 
   <exercises component="web">
     <exercise>

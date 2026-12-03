@@ -10,6 +10,9 @@
     </p>
   </introduction>
 
+  <subsection>
+    <title>Composition of Functions</title>
+
   <definition xml:id="def-function_comp">
     <title>Composition of Functions</title>
     <statement>
@@ -237,6 +240,7 @@
       </example>
     </page>
   </worksheet>
+  </subsection>
 
   <xi:include href="worksheets/wksht-composition.ptx"/>
 

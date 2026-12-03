@@ -10,7 +10,7 @@
   </objectives>
   <introduction>
     <p>
-      Use <xref ref="def-2_distance" text="title"/> to answer the following questions.
+      Use <xref ref="def-2_distance"/> to answer the following questions.
     </p>
   </introduction>
   <page>
@@ -52,13 +52,11 @@
       <p>
 	Find the perimeter of the triangle below.
       </p>
-      <figure>
 	<image width="50%">
 	  <latex-image>
 	    <xi:include parse="text" href="../tex/perimeter.tex"/>
 	  </latex-image>
 	</image>
-      </figure>
     </exercise>
   </page>
 </worksheet>

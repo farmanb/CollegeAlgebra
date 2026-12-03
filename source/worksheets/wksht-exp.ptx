@@ -16,11 +16,9 @@
     </ul>
   </objectives>
   <page>
-    <introduction>
       <p>
 	Use the <xref ref="thm-properties_exp" text="title"/> to rewrite each equation so there is only <alert>one</alert> exponential term.
       </p>
-    </introduction>
 
     <exercise workspace="1in">
       <statement>
@@ -52,6 +50,7 @@
 	<p>
 	  Match each function with its graph.
 	</p>
+	<p>
 	<ol cols="2">
 	  <li>
 	    <m>y = \exp(-x)</m>
@@ -66,6 +65,7 @@
 	    <m>y = \exp(x - 2)</m>
 	  </li>
 	</ol>
+	</p>
 	<sbsgroup>
 	  <sidebyside>
 	    <image width="50%">

@@ -473,6 +473,7 @@
 	  <md>1 = 1^2 \quad\text{and}\quad 1 = (-1)^2.</md>
 	  Since the definition a <xref ref="def-function" text="title"/> requires that each element of the domain corresponds to <alert>exactly</alert> one element of the codomain, we see this cannot be a function.
 	  That is, equation <m>x = y^2</m> fails the <xref ref="thm-vertical_line_test" text="title"/>.
+	</p>
 	  <figure xml:id="fig-non_function">
 	    <caption>The graph of the equation <m>x = y^2</m> and the line <m>x = 1</m>.</caption>
 	    <image xml:id="img-non_function">
@@ -481,7 +482,6 @@
 	      </latex-image>
 	    </image>
 	  </figure>
-	</p>
       </solution>
     </example>
 
@@ -489,6 +489,7 @@
       <title/>
       <page>
 	<figure>
+	  <caption>The graph of the equation <m>x = y^2</m>.</caption>
 	  <image width="50%">
 	    <latex-image>
 	      \begin{tikzpicture}[domain=0:4]
@@ -502,7 +503,6 @@
 	      \end{tikzpicture}
 	    </latex-image>
 	  </image>
-	  <caption>The graph of the equation <m>x = y^2</m>.</caption>
 	</figure>
 	<example>
 	  <statement>

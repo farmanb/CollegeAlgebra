@@ -207,6 +207,7 @@
       <page>
 	<p>
 	  Unlike linear systems with two equations, it is possible for to obtain a dependent system even when the equations are not the same.
+	</p>
 	  <example>
 	    <statement>
 	      <p>
@@ -218,7 +219,6 @@
 	      </p>
 	    </statement>
 	  </example>
-	</p>
       </page>
     </worksheet>
   </subsection>

@@ -214,14 +214,14 @@
 	  to answer the following questions.
 	</p>
       </introduction>
-      <task workspace="1in">
+      <task>
 	<statement>
 	  <p>
 	    What is the domain of <m>f?</m>
 	  </p>
 	</statement>
       </task>
-      <task workspace="1in">
+      <task>
 	<statement>
 	  <p>What is the range of <m>f?</m></p>
 	</statement>

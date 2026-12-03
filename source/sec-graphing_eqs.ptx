@@ -367,7 +367,7 @@
       </page>
       <page>
 	<example>
-	  <statemnt>
+	  <statement>
 	    <p>
 	      Graph the equation <m>3x = 2</m>.
 	    </p>
@@ -376,7 +376,7 @@
 		<xi:include parse="text" href="tex/5_5_grid.tex"/>
 	      </latex-image>
 	    </image>
-	  </statemnt>
+	  </statement>
 	</example>
       </page>
     </worksheet>
