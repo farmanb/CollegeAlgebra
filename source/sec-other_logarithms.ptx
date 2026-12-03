@@ -6,11 +6,11 @@
     <p>
       Just as there is essentially only one exponential function, it should come as no surprise that there is essentially only one logarithm.
       We can regard the exponential function with base <m>a \neq 1</m> as the composition
-      <me>\Exp{a}(x) = \exp\left(\ln(a)x\right) = \exp \circ \mul{\ln(a)}(x).</me>
+      <md>\Exp{a}(x) = \exp\left(\ln(a)x\right) = \exp \circ \mul{\ln(a)}(x).</md>
       The condition <m>a \neq 1</m> guarantees that <m>\ln(a) \neq 0</m> and thus we may invert <m>\mul{\ln(a)}</m> using the division by <m>\ln(a)</m> function
-      <me>\mul{\ln(a)}^{-1}(x) = \frac{x}{\ln(a)}.</me>
+      <md>\mul{\ln(a)}^{-1}(x) = \frac{x}{\ln(a)}.</md>
       By <xref ref="formula-inverse_of_composition"/>, the inverse of the exponential with base <m>a</m> is the function defined by
-      <me>\mul{\ln(a)}^{-1} \circ \exp^{-1}(x) = \mul{\frac{1}{\ln(a)}} \circ \ln(x) = \frac{\ln(x)}{\ln(a)}.</me>
+      <md>\mul{\ln(a)}^{-1} \circ \exp^{-1}(x) = \mul{\frac{1}{\ln(a)}} \circ \ln(x) = \frac{\ln(x)}{\ln(a)}.</md>
     </p>
   </introduction>
   
@@ -33,13 +33,13 @@
 	    <description>The logarithm with base <m>a</m></description>
 	  </notation>
 	  defined by
-	  <me>\log_a(x) = \frac{\ln(x)}{\ln(a)}.</me>
+	  <md>\log_a(x) = \frac{\ln(x)}{\ln(a)}.</md>
 	</p>
 	<p>
 	  In particular, for every real number <m>x</m> and every positive real number <m>y</m>,
-	  <me>\log_a \circ \Exp{a}(x) = \log_a(a^x) = x
+	  <md>\log_a \circ \Exp{a}(x) = \log_a(a^x) = x
 	  \quad\text{and}\quad
-	  \Exp{a} \circ \log_a(y) = a^{\log_a(y)} = y.</me>
+	  \Exp{a} \circ \log_a(y) = a^{\log_a(y)} = y.</md>
 	</p>
       </statement>
     </definition>
@@ -48,7 +48,7 @@
       Our understanding of the natural logarithm and graph transformations allows us to very quickly visualize the logarithm with base <m>a</m>.
       Just as for exponentials, there are two cases: <m>a \lt 1</m> and <m>1 \lt a</m>.
       When <m>a > 1</m>, <m>\ln(a) > 0</m> and so the graph of 
-      <me>y = \log_a(x) = \frac{\ln(x)}{\ln(a)}</me>
+      <md>y = \log_a(x) = \frac{\ln(x)}{\ln(a)}</md>
       is obtained as a vertical scaling of <m>\ln(x)</m> by <m>1/\ln(a)</m>.
       We have plotted the logarithm for several bases in <xref ref="fig-refl_exponential_growth"/>.
     </p>
@@ -96,7 +96,7 @@
     </figure>
     <p>
       When <m>a \lt 1</m>, <m>\ln(a) \lt 0</m>, and so the graph of 
-      <me>y = \log_a(x) = \frac{\ln(x)}{\ln(a)}</me>
+      <md>y = \log_a(x) = \frac{\ln(x)}{\ln(a)}</md>
       is obtained by vertically scaling <m>y = \ln(x)</m> by <m>1/\ln(a)</m> and reflecting across the <m>x</m>-axis.
       We have plotted the logarithm for several bases in <xref ref="fig-refl_exponential_decay"/>.
     </p>
@@ -146,13 +146,13 @@
       Explicitly defining the logarithm with base <m>a</m> in terms of the natural logarithm also allows us a simple way to convert between logarithms with different bases.
       Assume <m>a \neq 1</m> and <m>b \neq 1</m> are both positive numbers.
       Multiplying both sides of the equation 
-      <me>\log_b(y) = \frac{\ln(y)}{\ln(b)}</me>
+      <md>\log_b(y) = \frac{\ln(y)}{\ln(b)}</md>
       by the number <m>\ln(b)</m> allows us to write
-      <me>\ln(y) = \ln(b)\log_b(y).</me>
+      <md>\ln(y) = \ln(b)\log_b(y).</md>
       We can substitute this for <m>\ln(y)</m> in the definition of the logarithm base <m>a</m> to produce
-      <me>\log_a(y) = \frac{\ln(y)}{\ln(a)} = \frac{\ln(b)\log_b(y)}{\ln(a)}.</me>
+      <md>\log_a(y) = \frac{\ln(y)}{\ln(a)} = \frac{\ln(b)\log_b(y)}{\ln(a)}.</md>
       It is often convenient to involve only two bases in this expression, so we rewrite 
-      <me>\frac{\ln(b)}{\ln(a)} = \frac{1}{\frac{\ln(a)}{\ln(b)}} = \frac{1}{\log_b(a)}.</me>
+      <md>\frac{\ln(b)}{\ln(a)} = \frac{1}{\frac{\ln(a)}{\ln(b)}} = \frac{1}{\log_b(a)}.</md>
     </p>
     
     <claim xml:id="formula-base_change">
@@ -161,7 +161,7 @@
 	<p>
 	  Assume <m>a \neq 1</m> and <m>b \neq 1</m> are positive real numbers.
 	  For all positive real numbers <m>y</m>,
-	  <me>\log_a(y) = \frac{\log_b(y)}{\log_b(a)}.</me>
+	  <md>\log_a(y) = \frac{\log_b(y)}{\log_b(a)}.</md>
 	</p>
       </statement>
     </claim>
@@ -195,7 +195,7 @@
 	      This is because scientists and engineers most frequently work with numbers and numerical data expressed in the usual <em>base 10</em> or <em>decimal</em> number system.
 	      In contrast to base <m>2</m>, the base 10 number system consists of strings of digits that are allowed to be one of <m>0</m>, <m>1</m>, <m>2</m>, <m>3</m>, <m>4</m>, <m>5</m>, <m>6</m>, <m>7</m>, <m>8</m>, or <m>9</m>.
 	      For example, in base <m>10</m> the string <m>1234</m> stands for
-	      <me>1 \cdot 10^3 + 2 \cdot 10^2 + 3 \cdot 10^1 + 4 \cdot 10^0 = 1000 + 200 + 30 + 4.</me>
+	      <md>1 \cdot 10^3 + 2 \cdot 10^2 + 3 \cdot 10^1 + 4 \cdot 10^0 = 1000 + 200 + 30 + 4.</md>
 	    </p>
 	  </li>
 	</ul>
@@ -219,7 +219,7 @@
 	<statement>
 	  <p>
 	    Solve the equation
-	    <me>\Exp{7}(2x + 1) = 49</me>
+	    <md>\Exp{7}(2x + 1) = 49</md>
 	    for <m>x</m>.
 	  </p>
 	</statement>
@@ -229,7 +229,7 @@
 	<statement>
 	  <p>
 	    Solve the equation 
-	    <me>\Exp{2}(-4x) = 16 \Exp{2}\left({x^2}\right)</me>
+	    <md>\Exp{2}(-4x) = 16 \Exp{2}\left({x^2}\right)</md>
 	    for <m>x</m>.
 	  </p>
 	</statement>
@@ -239,7 +239,7 @@
 	<statement>
 	  <p>
 	    Solve the equation
-	    <me>\Exp{\frac{1}{2}}(x^2) = \Exp{\frac{1}{2}}(−2x−1)</me>
+	    <md>\Exp{\frac{1}{2}}(x^2) = \Exp{\frac{1}{2}}(−2x−1)</md>
 	    for <m>x</m>
 	  </p>
 	</statement>
@@ -259,7 +259,7 @@
 	<statement>
 	  <p>
 	    Solve the equation
-	    <me>\log_4(x + 3) + \log_4(x − 3) = 2</me>
+	    <md>\log_4(x + 3) + \log_4(x − 3) = 2</md>
 	    for <m>x</m>.
 	  </p>
 	</statement>
@@ -269,7 +269,7 @@
 	<statement>
 	  <p>
 	    Solve the equation
-	    <me>\log_6(x - 5) - 2\log_6\left(\frac{1}{\sqrt{x}}\right) = 1.</me>
+	    <md>\log_6(x - 5) - 2\log_6\left(\frac{1}{\sqrt{x}}\right) = 1.</md>
 	    for <m>x</m>.
 	  </p>
 	</statement>
@@ -279,7 +279,7 @@
 	<statement>
 	  <p>
 	    Solve the equation
-	    <me>-\log_2\left(\frac{1}{5-x}\right)+2\log_2\left(\sqrt{x+1}\right)=2</me>
+	    <md>-\log_2\left(\frac{1}{5-x}\right)+2\log_2\left(\sqrt{x+1}\right)=2</md>
 	    for <m>x</m>.
 	  </p>
 	</statement>

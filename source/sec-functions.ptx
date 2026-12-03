@@ -67,7 +67,7 @@
 		  <h>Range</h>
 		</idx>
 		of <m>f</m> is the set of all possible output values
-		<me>f(A) = \left\{f(x) \;\middle\vert\; x \in A\right\}.</me>
+		<md>f(A) = \left\{f(x) \;\middle\vert\; x \in A\right\}.</md>
 		<notation>
 		  <usage><m>f(A)</m></usage>
 		  <description>Range of <m>f</m></description>
@@ -115,7 +115,7 @@
     </p>
     <p>
       When we write down an equation like 
-      <me>y = \frac{1}{x}</me>
+      <md>y = \frac{1}{x}</md>
       we are defining a function <term>implicitly</term>.
       <idx>
 	<h>Function</h>
@@ -139,14 +139,14 @@
       <solution>
 	<p>
 	  Since the ratio <m>1/x</m> makes sense for all numbers except <m>0</m>, the implied domain is the set
-	  <me>\left\{x \in \R \;\middle\vert\; x \neq 0\right\}.</me>
+	  <md>\left\{x \in \R \;\middle\vert\; x \neq 0\right\}.</md>
 	</p>
 	<p>
 	  The range of this function is the set of real numbers <m>y</m> that can be written as <m>1/x</m> for some non-zero real number <m>x</m>.
 	  If <m>y</m> is any non-zero real number, then we can write
-	  <me>y = \frac{1}{\frac{1}{y}}.</me>
+	  <md>y = \frac{1}{\frac{1}{y}}.</md>
 	  Therefore the range of the implicit function <m>y = 1/x</m> is the set of all non-zero real numbers
-	  <me>\left\{y \in \R \;\middle\vert\; y \neq 0\right\}.</me>
+	  <md>\left\{y \in \R \;\middle\vert\; y \neq 0\right\}.</md>
 	</p>
       </solution>
     </example>
@@ -163,7 +163,7 @@
 	  The domain of <m>f</m> is <m>\R</m> because for any real number <m>x</m>, <m>3x + 7</m> is always well-defined.
 	  The codomain of this function is also <m>\R</m> because for any real number <m>x</m>, <m>3x + 7</m> will also be a real number.
 	  To find the range, we want to describe the set
-	  <me>\left\{3x + 7 \;\middle\vert\; x \in \R\right\}.</me>
+	  <md>\left\{3x + 7 \;\middle\vert\; x \in \R\right\}.</md>
 	</p>
 	<p>
 	  We can show this is <m>\R</m> by showing that for every real number <m>y</m>, we can find a number <m>x</m> such that <m>3x + 7 = y</m>.
@@ -174,7 +174,7 @@
 	    <mrow>x \amp = \frac{y - 7}{3}.</mrow>
 	  </md>
 	  For example, if <m>y = 10</m>, then this formula tells us this corresponds to the input
-	  <me>x = \frac{10 - 7}{3} = \frac{3}{3} = 1.</me>
+	  <md>x = \frac{10 - 7}{3} = \frac{3}{3} = 1.</md>
 	</p>
       </solution>
     </example>
@@ -190,7 +190,7 @@
 	  The domain of <m>f</m> is <m>\R</m> because for any real number <m>x</m>, <m>x^2 = x \times x</m> is always well-defined.
 	  The codomain of this function is also <m>\R</m> because for any real number <m>x</m>, <m>x^2</m> is a real number.
 	  To find the range, we want to describe the set
-	  <me>\left\{x^2 \;\middle\vert\; x \in \R\right\}.</me>
+	  <md>\left\{x^2 \;\middle\vert\; x \in \R\right\}.</md>
 	</p>
 	<p>
 	  Given a real number <m>y</m>, we want to determine whether the equation <m>y = x^2</m> can be solved for <m>y</m>.
@@ -278,9 +278,9 @@
 	<p>
 	  The functions <m>f</m> and <m>g</m> have the same domain and codomain, so it makes sense to compare these functions.
           For every real number <m>x \geq 0</m>
-	  <me>f(x) = \sqrt{x^2} = x = \abs{x} = g(x),</me>
+	  <md>f(x) = \sqrt{x^2} = x = \abs{x} = g(x),</md>
 	  and
-	  <me>f(-x) = \sqrt{(-x)^2} = \sqrt{x^2} = x = \abs{-x} = g(-x).</me>
+	  <md>f(-x) = \sqrt{(-x)^2} = \sqrt{x^2} = x = \abs{-x} = g(-x).</md>
 	</p>
       </solution>
     </example>
@@ -295,9 +295,9 @@
 	<p>
 	  It suffices to find <em>any</em> element of the domain where the function values are not the same.
 	  The value of <m>f</m> at <m>x = -1</m> is
-	  <me>f(-1) = \sqrt{(-1)^2} = \sqrt{1} = 1,</me>
+	  <md>f(-1) = \sqrt{(-1)^2} = \sqrt{1} = 1,</md>
 	  but the value of <m>g</m> at <m>x = 1</m> is
-	  <me>g(x) = -1.</me>
+	  <md>g(x) = -1.</md>
 	  Since these are not the same, we conclude <m>f \neq g</m>.
 	</p>
       </solution>
@@ -334,7 +334,7 @@
 	<p>
 	  Assume <m>A \subseteq \R</m>.
 	  The <term>graph</term> of a function <m>f \colon A \to \R</m> is the set of points
-	  <me>\left\{(x, f(x))\;\middle\vert\; x \in A\right\} \subseteq \R^2</me>
+	  <md>\left\{(x, f(x))\;\middle\vert\; x \in A\right\} \subseteq \R^2</md>
 	</p>
       </statement>
     </definition>
@@ -369,14 +369,14 @@
 	  <p>
 	    We interpret the <xref ref="thm-vertical_line_test" text="title"/> algebraically as follows.
 	    From the <xref ref="def-graph" text="title"/>, the graph of the vertical line <m>x = a</m> is the set
-	    <me>\left\{(a,y) \;\middle\vert\; y \in \R\right\},</me>
+	    <md>\left\{(a,y) \;\middle\vert\; y \in \R\right\},</md>
 	    and the graph of <m>f</m> is the set
-	    <me>\left\{(x, x + 2) \;\middle\vert\; x \in R \right\}.</me>
+	    <md>\left\{(x, x + 2) \;\middle\vert\; x \in R \right\}.</md>
 	  </p>
 	  <p>
 	    To say these graphs intersect is to say there is a point <m>(x,y)</m> in the intersection of these two sets.
 	    The condition for membership on the graph of <m>x = a</m> determines the <m>x</m> value of such a point and the definition of the graph of <m>f</m> determines the <m>y</m>-coordinate:
-	    <me>y = x + 2 = a + 2</me>.
+	    <md>y = x + 2 = a + 2</md>.
 	    This tells us the line <m>x = a</m> intersects the graph of <m>f</m> at the single point <m>(a,a+2)</m>.
 	  </p>
 	</solution>
@@ -470,7 +470,7 @@
 	  Recall that for every positive number <m>x</m>, there are always two square roots: <m>\sqrt{x}</m> and <m>-\sqrt{x}</m>.
 	  This tells us the ordered pairs <m>(x, \sqrt{x})</m> and <m>(x, -\sqrt{x})</m> both satisfy the equation <m>x = y^2</m>
 	  For example, the ordered pairs <m>(1,1)</m> and <m>(1,-1)</m> satisfy
-	  <me>1 = 1^2 \quad\text{and}\quad 1 = (-1)^2.</me>
+	  <md>1 = 1^2 \quad\text{and}\quad 1 = (-1)^2.</md>
 	  Since the definition a <xref ref="def-function" text="title"/> requires that each element of the domain corresponds to <alert>exactly</alert> one element of the codomain, we see this cannot be a function.
 	  That is, equation <m>x = y^2</m> fails the <xref ref="thm-vertical_line_test" text="title"/>.
 	  <figure xml:id="fig-non_function">

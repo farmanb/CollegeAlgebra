@@ -27,14 +27,14 @@
 	    <h>Two Variables</h>
 	  </idx>
 	  is a collection of <m>m</m> equations
-	  <me>
+	  <md>
 	    \begin{array}{ccccc}
 	    a_1x \amp + \amp b_1y \amp=\amp c_1\\
 	    a_2x \amp + \amp b_2y \amp=\amp c_2\\
 	    \vdots \amp \amp \vdots \amp \amp\vdots\\
 	    a_mx \amp + \amp b_my \amp=\amp c_m
 	    \end{array}
-	  </me>
+	  </md>
 	</p>
 	<p>
 	  A <term>solution</term>
@@ -73,9 +73,9 @@
 	<p>
 	  We must verify that <m>(1,2)</m> is a solution for <em>both</em> equations.
 	  For the first equation,
-	  <me>-3(1) + 2 = -3 + 2 = -1</me>
+	  <md>-3(1) + 2 = -3 + 2 = -1</md>
 	  and for the second equation
-	  <me>-(1) + 2 = -1 + 2 = 1.</me>
+	  <md>-(1) + 2 = -1 + 2 = 1.</md>
 	</p>
       </solution>
     </example>
@@ -434,7 +434,7 @@
 	  The simplest equation to solve for one variable is the second.
 	  We simply add <m>x</m> to both sides of the equation to find <m>y = x</m>.
 	  When we substitute this into the other equation to obtain
-	  <me>y + y = 2y = 2.</me>
+	  <md>y + y = 2y = 2.</md>
 	  Divide both side by <m>2</m> to see that <m>y = 1</m>.
 	  Therefore the system has exactly one solution, <m>(1,1)</m>.
 	</p>

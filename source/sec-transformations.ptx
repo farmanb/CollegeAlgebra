@@ -499,7 +499,7 @@
       <statement>
 	<p>
 	  Write down the graph transformations, in order, needed to graph the function
-	  <me>y = \frac{-2}{x - 3} + 1</me>
+	  <md>y = \frac{-2}{x - 3} + 1</md>
 	  using the graph of <m>y = 1/x</m>.
 	  For each transformation, indicate the intermediate function.
 	</p>
@@ -510,7 +510,7 @@
       <statement>
 	<p>
 	  Use the graph of <m>y = 1/x</m> and your list above to graph the function
-	  <me>y = \frac{-2}{x - 3} + 1.</me>
+	  <md>y = \frac{-2}{x - 3} + 1.</md>
 	</p>
       </statement>
     </exercise>

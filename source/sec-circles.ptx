@@ -32,9 +32,9 @@
   <p>
     To find the equation of the circle with radius <m>r</m> and center <m>(h,k)</m> we use <xref ref="formula-2_distance" text="title"/>.
     A point <m>(x,y)</m> is on this circle if the distance between <m>(x,y)</m> and <m>(h,k)</m> is exactly <m>r</m>:
-    <me>
+    <md>
       r = \sqrt{(x - h)^2 + (y - k)^2}.
-    </me>
+    </md>
     To make this simpler, we square each side of the equation.
   </p>
 
@@ -49,9 +49,9 @@
 	  <h>Standard Form</h>
 	</idx>
 	with radius <m>r</m> and center <m>(h,k)</m> is
-	<me>
+	<md>
 	  (x - h)^2 + (y - k)^2 = r^2.
-	</me>
+	</md>
       </p>
     </statement>
   </definition>
@@ -91,7 +91,7 @@
     <exercise xml:id="exercise-circles-radius_and_center_from_equation">
       <p>
 	Find the center and radius of the circle
-	<me>(x - 3)^2 + (y - 17)^2  = 1225.</me>
+	<md>(x - 3)^2 + (y - 17)^2  = 1225.</md>
 	Sketch a graph of the equation.
       </p>
     </exercise>

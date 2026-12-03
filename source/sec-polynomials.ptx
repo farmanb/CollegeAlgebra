@@ -24,7 +24,7 @@
 	    <h>Polynomial</h>
 	  </idx>
 	  in the variable <m>x</m> is a function <m>f \colon \R \to \R</m> of the form
-	  <me>f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0,</me>
+	  <md>f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0,</md>
 	  where <m>n</m> is an integer, <m>a_0, a_1, \ldots, a_n</m> are numbers and <m>a_n \neq 0</m>.
 	</p>
 	<p>
@@ -58,7 +58,7 @@
       <p>
 	Assume an object is thrown straight up in the air.
 	If we let <m>h_0</m> denote the distance from the thrower's hand to the ground when the object is released, and let <m>v_0</m> denote the velocity of the object in meters/second as it leaves the thrower's hand, then the height of the object as a function of time can be expressed using the polynomial
-	<me>h(t) = -4.9t^2 + v_0t + h_0.</me>
+	<md>h(t) = -4.9t^2 + v_0t + h_0.</md>
       </p>
     </example>
     
@@ -70,9 +70,9 @@
 
     <p>
       To answer this question, we want the solutions to the equation
-      <me>-4.9t^2 + v_0t + h_0 = h_0.</me>
+      <md>-4.9t^2 + v_0t + h_0 = h_0.</md>
       If we subtract <m>h_0</m> from both sides of the equation, then it is equivalent to find solutions to the polynomial equation
-      <me>-4.9t^2 + v_0t = 0.</me>
+      <md>-4.9t^2 + v_0t = 0.</md>
       Questions of this type arise frequently when discussing polynomials.
     </p>
     
@@ -87,9 +87,9 @@
 	    <h>Root</h>
 	  </idx>
 	  of the polynomial
-	  <me>f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0</me>
+	  <md>f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0</md>
 	  is a number, <m>r</m>, such that
-	  <me>0 = f(r) = a_nr^n + a_{n-1}r^{n-1} + \cdots + a_1 r + a_0.</me>
+	  <md>0 = f(r) = a_nr^n + a_{n-1}r^{n-1} + \cdots + a_1 r + a_0.</md>
 	</p>
       </statement>
     </definition>
@@ -105,7 +105,7 @@
       <statement>
 	<p>
 	  Given a polynomial <m>f</m> of degree <m>n > 0</m>, there exist a constant <m>c</m> and <m>n</m> roots <m>r_1, r_2, \ldots, r_n</m> such that
-	  <me>f(x) = c(x - r_1)(x - r_2) \cdots (x - r_n).</me>
+	  <md>f(x) = c(x - r_1)(x - r_2) \cdots (x - r_n).</md>
 	  We call this expression the <term>factorization</term>
 	  <idx>
 	    <h>Function</h>
@@ -136,9 +136,9 @@
       <solution>
 	<p>
 	  Knowing the two roots of <m>f</m> provides the factorization
-          <me>f(x) = 2x^2 - 3x + 1 = 2(x-1)\left(x - \frac{1}{2}\right).</me>
+          <md>f(x) = 2x^2 - 3x + 1 = 2(x-1)\left(x - \frac{1}{2}\right).</md>
 	  However, it is more convenient to distribute the <m>2</m> to the term <m>(x - 1/2)</m> and write
-	  <me>f(x) = (x - 1)(2x - 1).</me>
+	  <md>f(x) = (x - 1)(2x - 1).</md>
       	  Even though these factorizations are not strictly identical, we consider these factorizations to be equivalent since they both convey that the roots of the polynomial <m>f</m> are <m>1</m> and <m>1/2</m>.
 	</p>
       </solution>
@@ -216,7 +216,7 @@
     <p>
       Finally, we note the roots of a polynomial may not always be real numbers.
       For example, the polynomial <m>f(x) = x^2 + 1</m> does not have any real roots because every real number, <m>r</m>, satisfies <m>r^2 \geq 0</m> and thus
-      <me>f(r) = r^2 + 1 \geq 0 + 1 = 1.</me>
+      <md>f(r) = r^2 + 1 \geq 0 + 1 = 1.</md>
     </p>
 
     <definition>
@@ -241,9 +241,9 @@
 
     <p>
       Since
-      <me>(-i)^2 + 1= (-1)^2 i^2 + 1= i^2 + 1 = 0</me>
+      <md>(-i)^2 + 1= (-1)^2 i^2 + 1= i^2 + 1 = 0</md>
       the roots <m>i</m> and <m>-i</m> provide the factorization
-      <me>x^2 + 1 = (x - i)(x + i).</me>
+      <md>x^2 + 1 = (x - i)(x + i).</md>
       Numbers that involve <m>i</m> arise frequently in the study of roots of polynomials of degree 2.
     </p>
 
@@ -253,7 +253,7 @@
 	<p>
 	  A <term>complex number</term> has the form <m>a + bi</m>, where <m>a</m> and <m>b</m> are real numbers.
 	  The set of all complex numbers is 
-	  <me>\C = \left\{a + ib \;\middle\vert\; a,b \in \R\right\}.</me>
+	  <md>\C = \left\{a + ib \;\middle\vert\; a,b \in \R\right\}.</md>
 	  <notation>
 	    <usage>
 	      <m>\C</m>
@@ -295,7 +295,7 @@
       <statement>
 	<p>
 	  Assume
-	  <me>f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0</me>
+	  <md>f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0</md>
 	  with <m>a_0, a_1, \ldots, a_n</m> integers and <m>a_n \neq 0</m>.
 	  If <m>p</m> and <m>q \neq 0</m> are integers and <m>r = p/q</m> is a root of <m>f</m>, then <m>p</m> is a factor of <m>a_0</m> and <m>q</m> is a factor of <m>a_n</m>.
 	</p>
@@ -312,7 +312,7 @@
 	<p>
 	  The factors of <m>2</m> are <m>1</m> and <m>2</m>; the factors of <m>3</m> are <m>1</m> and <m>3</m>.
 	  <xref ref="thm-rational_root" text="title"/> tells us there are eight possible rational roots of <m>f</m>:
-	  <me>\pm 1,\, \pm\frac{1}{2},\, \pm 3,\, \text{and}\ ,\, \pm \frac{3}{2}.</me>
+	  <md>\pm 1,\, \pm\frac{1}{2},\, \pm 3,\, \text{and}\ ,\, \pm \frac{3}{2}.</md>
 	  We can check each of these by evaluating the function at these rational numbers.
 	  <md>
 	    <mrow>f(1) \amp= 2(1)^4 - 7(1)^3 + 5(1)^2 - 7(1) + 3 = -4</mrow>

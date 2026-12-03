@@ -23,7 +23,7 @@
 	  </idx>
 	  if the <xref ref="def-average_rate_of_change" text="title"/> of <m>f</m> is constant.
 	  That is, there exists a number <m>m</m> such that for all numbers <m>a</m> and <m>b</m>
-	  <me>m = \frac{f(b) - f(a)}{b - a}.</me>
+	  <md>m = \frac{f(b) - f(a)}{b - a}.</md>
 	  We call the number <m>m</m> the <term>slope</term>
 	  <idx>
 	    <h>Function</h>
@@ -39,7 +39,7 @@
       In order to find the equation of a linear function, it is enough to know the slope, <m>m</m>, and the value of the function for a single <m>x</m>-value.
       The simplest point to find is the <xref ref="def-y_intercept" text="title"/>: the <m>x</m>-coordinate is <m>0</m> and the <m>y</m>-coordinate is <m>b = f(0)</m>.
       If we write <m>y = f(x)</m>, then by <xref ref="def-linear_function"/>
-      <me>m = \frac{f(x) - f(0)}{x - 0} = \frac{y - b}{x}.</me>
+      <md>m = \frac{f(x) - f(0)}{x - 0} = \frac{y - b}{x}.</md>
       We obtain the equation for the function by solving the equation for <m>y</m> in terms of <m>x</m>
       <md>
 	<mrow>m \amp= \frac{y - b}{x} \amp\amp \text{Multiply both sides by}\ x</mrow>
@@ -61,9 +61,9 @@
 	    <h>Slope-Intercept Form</h>
 	  </idx>
 	  is
-	  <me>f(x) = mx + b
+	  <md>f(x) = mx + b
 	  \quad\text{or}\quad
-	  y = mx + b,</me>
+	  y = mx + b,</md>
 	  where <m>m</m> is the slope or average rate of change of <m>f</m>.
 	</p>
 	<p>
@@ -96,7 +96,7 @@
       <statement>
 	<p>
 	  The <xref ref="def-x_intercept" text="title"/> of the linear function <m>y = mx + b</m> with <m>m \neq 0</m> is the point
-	  <me>\left(-\frac{b}{m}, 0\right).</me>
+	  <md>\left(-\frac{b}{m}, 0\right).</md>
 	</p>
       </statement>
     </theorem>
@@ -148,7 +148,7 @@
       <introduction>
 	<p>
 	  Consider the linear function
-	  <me>f(x) = -\frac{2}{3}x + 2</me>
+	  <md>f(x) = -\frac{2}{3}x + 2</md>
 	</p>
       </introduction>
       <example>

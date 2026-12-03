@@ -30,7 +30,7 @@
 	    <h>Sum</h>
 	  </idx>
 	  of <m>f</m> and <m>g</m> is the function <m>f + g \colon A \cap B \to \R</m> defined by
-	  <me>(f + g)(x) = f(x) + g(x).</me>
+	  <md>(f + g)(x) = f(x) + g(x).</md>
 	</p>
       </statement>
     </definition>
@@ -39,9 +39,9 @@
       <p>
 	Suppose <m>f \colon A \to \R</m> and <m>g \colon B \to \R</m> are functions.
 	Since addition of real numbers is commutative
-	<me>x + y = y + x,</me>
+	<md>x + y = y + x,</md>
 	the order of addition of functions is also commutative because
-	<me>(f + g)(x) = f(x) + g(x) = g(x) + f(x) = (g + f)(x).</me>
+	<md>(f + g)(x) = f(x) + g(x) = g(x) + f(x) = (g + f)(x).</md>
 	That is to say <m>f + g = g + f</m> or, in words, the sum of <m>f</m> and <m>g</m> is the same as the sum of <m>g</m> and <m>f</m>.
       </p>
     </remark>
@@ -65,7 +65,7 @@
 	    <h>Difference</h>
 	  </idx>
 	  of <m>f</m> and <m>g</m> is the function <m>f - g \colon A \cap B \to \R</m> defined by
-	  <me>(f - g)(x) = f(x) - g(x).</me>
+	  <md>(f - g)(x) = f(x) - g(x).</md>
 	</p>
       </statement>
     </definition>
@@ -81,13 +81,13 @@
       <solution>
 	<p>
 	  The intersection of the domains is 
-	  <me>[0,\infty) \cap \R = [0,\infty)</me>
+	  <md>[0,\infty) \cap \R = [0,\infty)</md>
 	  so the sum of <m>f</m> and <m>g</m> is the function <m>f + g \colon [0,\infty) \to \R</m> defined by
-	  <me>(f + g)(x) = f(x) + g(x) = \sqrt{x} + x^2.</me>
+	  <md>(f + g)(x) = f(x) + g(x) = \sqrt{x} + x^2.</md>
 	</p>
 	<p>
 	  In particular, we can evaluate <m>f + g</m> at <m>x = 4</m> by
-	  <me>(f+g)(4) = \sqrt{4} + 4^2 = 2 + 16 = 18.</me>
+	  <md>(f+g)(4) = \sqrt{4} + 4^2 = 2 + 16 = 18.</md>
 	</p>
       </solution>
     </example>
@@ -102,13 +102,13 @@
       <solution>
 	<p>
 	  The intersection of the domains is
-	  <me>[0,\infty) \cap \R = [0,\infty)</me>
+	  <md>[0,\infty) \cap \R = [0,\infty)</md>
 	  so the difference of <m>f</m> and <m>g</m> is the function <m>f - g \colon [0,\infty) \to \R</m> defined by
-	  <me>(f - g)(x) = \sqrt{x} - x^2.</me>
+	  <md>(f - g)(x) = \sqrt{x} - x^2.</md>
 	</p>
 	<p>
 	  In particular, we can evaluate <m>f - g</m> at <m>x = 4</m> by
-	  <me>(f-g)(4) = \sqrt{4} - 4^2 = 2 - 16 = -14.</me>	
+	  <md>(f-g)(4) = \sqrt{4} - 4^2 = 2 - 16 = -14.</md>	
 	</p>
       </solution>
     </example>
@@ -130,13 +130,13 @@
       <solution>
 	<p>
 	  The intersection of the domains is
-	  <me>[0,\infty) \cap \R = [0,\infty)</me>
+	  <md>[0,\infty) \cap \R = [0,\infty)</md>
 	  so the difference of <m>g</m> and <m>f</m> is the function <m>g - f \colon [0,\infty) \to \R</m> defined by
-	  <me>(g - f)(x) = x^2 - \sqrt{x}.</me>
+	  <md>(g - f)(x) = x^2 - \sqrt{x}.</md>
 	</p>
 	<p>
 	  We can see this is not the same as the function <m>f - g</m> because 
-	  <me>(g-f)(4) = 4^2 - \sqrt{4} = 16 - 2 = 14 \neq -14 = (f - g)(4).</me>
+	  <md>(g-f)(4) = 4^2 - \sqrt{4} = 16 - 2 = 14 \neq -14 = (f - g)(4).</md>
 	</p>
       </solution>
     </example>
@@ -205,7 +205,7 @@
 	    <h>Product</h>
 	  </idx>
 	  of <m>f</m> and <m>g</m> is the function <m>fg \colon A \cap B \to \R</m> defined by
-	  <me>(fg)(x) = f(x)g(x).</me>
+	  <md>(fg)(x) = f(x)g(x).</md>
 	</p>
       </statement>
     </definition>
@@ -214,9 +214,9 @@
       <p>
 	Suppose <m>f \colon A \to \R</m> and <m>g \colon A \to \R</m> are functions that output real numbers.
 	Since multiplication of real numbers is commutative
-	<me>xy = yx,</me>
+	<md>xy = yx,</md>
 	the order of multiplication of functions is also commutative because
-	<me>(fg)(x) = f(x)g(x) = g(x)f(x) = (gf)(x).</me>
+	<md>(fg)(x) = f(x)g(x) = g(x)f(x) = (gf)(x).</md>
 	That is to say <m>fg = gf</m> or, in words, the product of <m>f</m> and <m>g</m> is the same as the product of <m>g</m> and <m>f</m>.
       </p>
     </remark>
@@ -240,7 +240,7 @@
 	    <h>Ratio</h>
 	  </idx>
 	  of <m>f</m> and <m>g</m> is the function <m>f / g \colon A \cap B \to \R</m> defined by
-	  <me>\left(\frac{f}{g}\right)(x) = \frac{f(x)}{g(x)}.</me>
+	  <md>\left(\frac{f}{g}\right)(x) = \frac{f(x)}{g(x)}.</md>
 	</p>
       </statement>
     </definition>
@@ -256,13 +256,13 @@
       <solution>
 	<p>
 	  The intersection of the domains is 
-	  <me>[0,\infty) \cap \R = [0,\infty)</me>
+	  <md>[0,\infty) \cap \R = [0,\infty)</md>
 	  so the product of <m>f</m> and <m>g</m> is the function <m>fg \colon [0,\infty) \to \R</m> defined by
-	  <me>(fg)(x) = f(x)g(x) = \sqrt{x}x^2.</me>
+	  <md>(fg)(x) = f(x)g(x) = \sqrt{x}x^2.</md>
 	</p>
 	<p>
 	  In particular, we can evaluate <m>f  g</m> at <m>x = 4</m> by
-	  <me>(fg)(4) = \sqrt{4}\left(4^2\right) = 2(16) = 32.</me>
+	  <md>(fg)(4) = \sqrt{4}\left(4^2\right) = 2(16) = 32.</md>
 	</p>
       </solution>
     </example>
@@ -277,15 +277,15 @@
       <solution>
 	<p>
 	  The function <m>g(x)</m> is non-zero on the set
-	  <me>\left\{x \in \R \;\middle\vert\; x \neq 0\right\} = (-\infty,0) \cup (0, \infty).</me>
+	  <md>\left\{x \in \R \;\middle\vert\; x \neq 0\right\} = (-\infty,0) \cup (0, \infty).</md>
 	  The intersection with the domain of <m>f</m> is the set of positive real numbers
-	  <me>[0,\infty) \cap (-\infty,0) \cup (0,\infty) = (0,\infty) = \left\{x \in \R \;\middle\vert\; x > 0\right\}</me>
+	  <md>[0,\infty) \cap (-\infty,0) \cup (0,\infty) = (0,\infty) = \left\{x \in \R \;\middle\vert\; x > 0\right\}</md>
 	  so the ratio of <m>f</m> and <m>g</m> is the function <m>f / g \colon (0,\infty) \to \R</m> defined by
-	  <me>\left(\frac{f}{g}\right)(x) = \frac{\sqrt{x}}{x}.</me>
+	  <md>\left(\frac{f}{g}\right)(x) = \frac{\sqrt{x}}{x}.</md>
 	</p>
 	<p>
 	  In particular, we can evaluate <m>f / g</m> at <m>x = 4</m> by
-	  <me>\left(\frac{f}{g}\right)(4) = \frac{\sqrt{4}}{4} = \frac{2}{4} = \frac{1}{2}.</me>	
+	  <md>\left(\frac{f}{g}\right)(4) = \frac{\sqrt{4}}{4} = \frac{2}{4} = \frac{1}{2}.</md>	
 	</p>
       </solution>
     </example>
@@ -308,13 +308,13 @@
 	<p>
 	  The function <m>f(x)</m> is non-zero on the set <m>(0, \infty)</m>.
 	  The intersection with the domain of <m>g</m> is the set of positive real numbers
-	  <me>(0,\infty) \cap \R = (0,\infty) = \left\{x \in \R \;\middle\vert\; x > 0\right\}</me>
+	  <md>(0,\infty) \cap \R = (0,\infty) = \left\{x \in \R \;\middle\vert\; x > 0\right\}</md>
 	  so the ratio of <m>g</m> and <m>f</m> is the function <m>g / f \colon (0,\infty) \to \R</m> defined by
-	  <me>\left(\frac{f}{g}\right)(x) = \frac{x}{\sqrt{x}}.</me>
+	  <md>\left(\frac{f}{g}\right)(x) = \frac{x}{\sqrt{x}}.</md>
 	</p>
 	<p>
 	  In particular, we can evaluate <m>g / f</m> at <m>x = 4</m> to see
-	  <me>\left(\frac{g}{f}\right)(4) = \frac{4}{\sqrt{4}} = \frac{4}{2} = 2 \neq \frac{1}{2} = \left(\frac{f}{g}\right)(4).</me>	
+	  <md>\left(\frac{g}{f}\right)(4) = \frac{4}{\sqrt{4}} = \frac{4}{2} = 2 \neq \frac{1}{2} = \left(\frac{f}{g}\right)(4).</md>	
 	</p>
       </solution>
     </example>

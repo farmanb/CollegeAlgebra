@@ -70,11 +70,11 @@
     <p>
       As the composition inverse of <m>\exp \colon \R \to (0, \infty)</m>, the logarithm inherits properties that are very similar to the <xref ref="thm-properties_exp" text="title"/>.
       To describe these properties algebraically it is helpful to phrase the relationship between the exponential and the logarithm as pairing each real number <m>x</m> with a positive real number <m>y</m> via
-      <men xml:id="eq-exp_log">y = \exp(x) \quad\text{and}\quad x = \ln(y).</men>
+      <md number="yes" xml:id="eq-exp_log">y = \exp(x) \quad\text{and}\quad x = \ln(y).</md>
     </p>
     <p>
       Starting from the property <m>\exp(0) = 1</m>, taking <m>x = 0</m> and <m>y = 1</m> in <xref ref="eq-exp_log"/> allows us to write
-      <me>1 = \exp(0) \quad\text{and}\quad 0 = \ln(1).</me>
+      <md>1 = \exp(0) \quad\text{and}\quad 0 = \ln(1).</md>
       We should note this algebraic fact fits with our geometric understanding.
       The graph of <m>\exp \colon \R \to (0, \infty)</m> passes through the point <m>(0,1)</m>.
       Since the graph of <m>\ln \colon (0, \infty) \to \R</m> is the reflection of the graph of the exponential function across the line <m>y = x</m>, the graph of the natural logarithm passes through the point <m>(1,0)</m>.
@@ -82,20 +82,20 @@
     <p>
       If we introduce another real number, <m>x^\prime</m>, then we obtain a second positive real number, <m>y^\prime = \exp\left(x^\prime\right)</m>.
       The function <m>\exp</m> maps the sum of these numbers to the product of their pairs
-      <me>\exp(x + x^\prime) = \exp(x)\exp(x^\prime) = yy^\prime,</me>
+      <md>\exp(x + x^\prime) = \exp(x)\exp(x^\prime) = yy^\prime,</md>
       so the right-hand side of <xref ref="eq-exp_log"/> tells us that the logarithm pairs the product of positive real numbers with the sum of their pairs
-      <me>x + x^\prime = \log\left(yy^\prime\right).</me>
+      <md>x + x^\prime = \log\left(yy^\prime\right).</md>
     </p>
     <p>
       Similarly, the function <m>\exp</m> maps the difference of these numbers to the ratio of their pairs
-      <me>\exp(x - x^\prime) = \frac{\exp(x)}{\exp(x^\prime)} = yy^\prime,</me>
+      <md>\exp(x - x^\prime) = \frac{\exp(x)}{\exp(x^\prime)} = yy^\prime,</md>
       so the right-hand side of <xref ref="eq-exp_log"/> tells us that the logarithm pairs the ratio of positive real numbers with the difference of their pairs
-      <me>x - x^\prime = \log\left(\frac{y}{y^\prime}\right).</me>
+      <md>x - x^\prime = \log\left(\frac{y}{y^\prime}\right).</md>
     </p>
     <p>
       Finally, we make the following observation as a convenience.
       If <m>y</m> is any positive real number and <m>r</m> is any real number, then we think of <m>y^r</m> as the product of <m>r</m> copies of the number <m>y</m>
-      <me>y^r = \underbrace{y y y \cdots y}_r.</me>
+      <md>y^r = \underbrace{y y y \cdots y}_r.</md>
       If we transform the log of the product into the sum of the logs <m>r</m> times, then we obtain the expression
       <md>
 	<mrow>\ln(y^r) \amp= \ln\left(\underbrace{yyy\cdots y}_r\right)</mrow>
@@ -180,7 +180,7 @@
       Sometimes, equations arise that involve the exponential function or the natural logarithm.
       The general tactic for solving equations of this type is to combine the exponentials or logarithms using <xref ref="thm-properties_exp" text="title"/> and <xref ref="thm-properties_log" text="title"/>, then 
       use the relation
-      <me>\exp \circ \ln(x) = x \quad\text{or}\quad \ln \circ \exp(x) = x,</me>
+      <md>\exp \circ \ln(x) = x \quad\text{or}\quad \ln \circ \exp(x) = x,</md>
       as appropriate, to obtain an equation without exponentials or logarithms.
     </p>
 
@@ -188,7 +188,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>\exp\left(x^2\right)\exp(5)=\exp(6x)</me>
+	  <md>\exp\left(x^2\right)\exp(5)=\exp(6x)</md>
 	  for <m>x</m>.
 	</p>
       </statement>
@@ -208,16 +208,16 @@
 	</p>
 	<p>
 	  We can check <m>x = 5</m> is a solution by substituting <m>5</m> for <m>x</m> on the left-hand side to get
-	  <me>\exp(5^2)\exp(5) = \exp(25)\exp(5) = \exp(25 + 5) = \exp(30)</me>
+	  <md>\exp(5^2)\exp(5) = \exp(25)\exp(5) = \exp(25 + 5) = \exp(30)</md>
 	  then on the right-hand side to get
-	  <me>\exp(6(5)) = \exp(30)</me>
+	  <md>\exp(6(5)) = \exp(30)</md>
 	  and observe they are the same.
 	</p>
 	<p>
 	  Similarly, we can check <m>x = 1</m> is a solution by substituting <m>1</m> for <m>x</m> on the left-hand side to get
-	  <me>\exp(1^2)\exp(1) = \exp(1)\exp(5) = \exp(1 + 5) = \exp(6)</me>
+	  <md>\exp(1^2)\exp(1) = \exp(1)\exp(5) = \exp(1 + 5) = \exp(6)</md>
 	  then on the right-hand side to get
-	  <me>\exp(6(1)) = \exp(6)</me>
+	  <md>\exp(6(1)) = \exp(6)</md>
 	  and observe they are the same.
 	</p>
       </solution>
@@ -228,7 +228,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>2\ln\left(x-1\right) = \ln(1)</me>
+	  <md>2\ln\left(x-1\right) = \ln(1)</md>
 	  for <m>x</m>
 	</p>
       </statement>
@@ -250,7 +250,7 @@
 	</p>
 	<p>
 	  We can verify this is a solution by substituting <m>2</m> for <m>x</m> to see
-	  <me>2\ln(2 - 1) = 2\ln(1) = 2(0) = 0 = \ln(1).</me>
+	  <md>2\ln(2 - 1) = 2\ln(1) = 2(0) = 0 = \ln(1).</md>
 	</p>
       </solution>
     </example>
@@ -263,7 +263,7 @@
 	    <statement>
 	      <p>
 		Solve the equation
-		<me>\exp\left(x^2\right)\exp(5)=\exp(6x)</me>
+		<md>\exp\left(x^2\right)\exp(5)=\exp(6x)</md>
 		for <m>x</m>.
 	      </p>
 	    </statement>
@@ -273,7 +273,7 @@
 	    <statement>
 	      <p>
 		Solve the equation
-		<me>2\ln\left(x-1\right) = \ln(1)</me>
+		<md>2\ln\left(x-1\right) = \ln(1)</md>
 		for <m>x</m>
 	      </p>
 	    </statement>
@@ -290,7 +290,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>\exp(2x + 1) = \exp(2)</me>
+	  <md>\exp(2x + 1) = \exp(2)</md>
 	  for <m>x</m>.
 	</p>
       </statement>
@@ -300,7 +300,7 @@
       <statement>
 	<p>
 	  Solve the equation 
-	  <me>\exp(-4x) = \exp(4)\exp\left(x^2\right)</me>
+	  <md>\exp(-4x) = \exp(4)\exp\left(x^2\right)</md>
 	  for <m>x</m>.
 	</p>
       </statement>
@@ -310,7 +310,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>\exp(x^2) = \exp(−2x−1)</me>
+	  <md>\exp(x^2) = \exp(−2x−1)</md>
 	  for <m>x</m>
 	</p>
       </statement>
@@ -320,7 +320,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>\ln(x + 3) + \ln(x − 3) = \ln(16)</me>
+	  <md>\ln(x + 3) + \ln(x − 3) = \ln(16)</md>
 	  for <m>x</m>.
 	</p>
       </statement>
@@ -330,7 +330,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>\ln(x - 5) - 2\ln\left(\frac{1}{\sqrt{x}}\right) = \ln(6).</me>
+	  <md>\ln(x - 5) - 2\ln\left(\frac{1}{\sqrt{x}}\right) = \ln(6).</md>
 	  for <m>x</m>.
 	</p>
       </statement>
@@ -340,7 +340,7 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>-\ln\left(\frac{1}{5-x}\right)+2\ln\left(\sqrt{x+1}\right)=\ln\left(4\right)</me>
+	  <md>-\ln\left(\frac{1}{5-x}\right)+2\ln\left(\sqrt{x+1}\right)=\ln\left(4\right)</md>
 	  for <m>x</m>.
 	</p>
       </statement>

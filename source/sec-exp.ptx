@@ -62,9 +62,9 @@
 
     <p>
       We can think about the value of the exponential function at a positive real number <m>r</m> as the result of multiplying <m>r</m> copies of the number <m>e</m>:
-      <me>\exp(r) = e^r = \underbrace{e e e \cdots e}_r.</me>
+      <md>\exp(r) = e^r = \underbrace{e e e \cdots e}_r.</md>
       This definition extends to all real numbers by defining
-      <me>\exp(0) = e^r = 1 \quad\text{and}\quad \exp(-r) = e^{-r} = \frac{1}{e^r} = \frac{1}{\exp(r)}.</me>
+      <md>\exp(0) = e^r = 1 \quad\text{and}\quad \exp(-r) = e^{-r} = \frac{1}{e^r} = \frac{1}{\exp(r)}.</md>
     </p>
     <p>
       An interesting consequence of these definitions is that the exponential function transforms addition of the input into multiplication of the output and subtraction of the input into division of the output.
@@ -91,7 +91,7 @@
       These two properties also provide a convenient observation about multiplication of the input.
       Recall that the product of two numbers is simply a notational convenience.
       Depending on your needs, the product <m>rs</m> can be regarded as either adding together <m>r</m> copies of the number <m>s</m> or <m>s</m> copies of the number <m>r</m>:
-      <me>rs = \underbrace{s + s + s + \cdots + s}_{r} = \underbrace{r + r + r + \cdots + r}_{s}.</me>
+      <md>rs = \underbrace{s + s + s + \cdots + s}_{r} = \underbrace{r + r + r + \cdots + r}_{s}.</md>
       If we take first interpretation of <m>rs</m>, then we can apply the formula for the sum of inputs <m>r</m> times to get
       <md>
 	<mrow>\exp(rs) \amp= \exp\left(\underbrace{s + s + s + \cdots + s}_{r}\right)</mrow>

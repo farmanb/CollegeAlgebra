@@ -16,13 +16,13 @@
       <introduction>
 	<p>
 	  Use the piecewise function
-	  <me>
+	  <md>
 	    f(x) = \begin{cases}
 	    -2x - 4 \amp \text{if}\ x \in [-5,-3)\\
 	    x^2 + 3t - 1 \amp \text{if}\ x \in [-3,2]\\
 	    7 \amp \text{if}\ x \in (2,5]
 	    \end{cases}
-	  </me>
+	  </md>
 	  to answer the following questions.
 	</p>
       </introduction>
@@ -57,13 +57,13 @@
       <statement>
 	<p>
 	  Graph the function
-	  <me>
+	  <md>
 	    f(x) = \begin{cases}
 	    -2x - 4 \amp \text{if}\ x \in [-5,-3)\\
 	    x^2 + 3t - 1 \amp \text{if}\ x \in [-3,2]\\
 	    7 \amp \text{if}\ x \in (2,5]
 	    \end{cases}
-	  </me>
+	  </md>
 	</p>
 	<image>
 	  <latex-image>

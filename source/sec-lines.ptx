@@ -25,7 +25,7 @@
 	    <h>Slope</h>
 	  </idx>
 	  of the line through the points <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> is
-	  <me>\frac{y_1 - y_2}{x_1 - x_2} = \frac{y_2 - y_1}{x_2 - x_1},</me>
+	  <md>\frac{y_1 - y_2}{x_1 - x_2} = \frac{y_2 - y_1}{x_2 - x_1},</md>
 	  provided that <m>x_1 \neq x_2</m>.
 	  The slope measures the rate of change in <m>y</m> with respect to <m>x</m>, as depicted in <xref ref="fig-slope"/>.
 	</p>
@@ -63,7 +63,7 @@
       <statement>
 	<p>
 	  The <m>y</m>-intercept of the line with slope <m>m</m> through the point <m>(x_0, y_0)</m> is
-	  <me>b = y_0 - mx_0.</me>
+	  <md>b = y_0 - mx_0.</md>
 	</p>
       </statement>
     </theorem>
@@ -78,7 +78,7 @@
 	<solution>
 	  <p>
 	    The slope of the line through the points <m>(3,5)</m> and <m>(6,2)</m> is
-	    <me>\frac{2 - 5}{6 - 3} = \frac{-3}{3} = -1.</me>
+	    <md>\frac{2 - 5}{6 - 3} = \frac{-3}{3} = -1.</md>
 	    This says when the <m>x</m>-coordinate increases by 1, the <m>y</m>-coordinate decreases by 1.
 	  </p>
 	</solution>
@@ -98,7 +98,7 @@
 	      <mrow>b \amp= 5 + 3 = 8.</mrow>
 	    </md>
 	    This tells us the equation of the line through <m>(3,5)</m> and <m>(6,2)</m> is
-	    <me>y = -x + 8</me>.
+	    <md>y = -x + 8</md>.
 	  </p>
 	  <p>
 	    We could also have used the point <m>(6,2)</m> to find an equation of the line.
@@ -158,7 +158,7 @@
 	    <h>Point-Slope Form</h>
 	  </idx>
 	  through the point <m>(x_0, y_0)</m> with slope <m>m</m> is
-	  <me>y - y_0 = m(x - x_0).</me>
+	  <md>y - y_0 = m(x - x_0).</md>
 	</p>    
       </statement>
     </theorem>
@@ -176,7 +176,7 @@
       <solution>
 	<p>
 	  Using <xref ref="thm-point_slope" text="title"/>, the equation of the line through <m>(1,2)</m> with slope <m>3</m> is
-	  <me>y - 2 = 3(x - 1).</me>
+	  <md>y - 2 = 3(x - 1).</md>
 	</p>
       </solution>
     </example>
@@ -191,18 +191,18 @@
 	<p>
 	  We can use the <xref ref="thm-point_slope" text="title"/> to find the line between the points <m>(3,2)</m> and <m>(4,3)</m>.
 	  First compute the slope of the line
-	  <me>m = \frac{3 - 2}{4 - 3} = \frac{1}{1} = 1.</me>
+	  <md>m = \frac{3 - 2}{4 - 3} = \frac{1}{1} = 1.</md>
 	  Use either of the two points to find the equation
-	  <me>y - 2 = x - 3
+	  <md>y - 2 = x - 3
 	  \quad\text{or}\quad
-	  y - 3 = x - 4.</me>
+	  y - 3 = x - 4.</md>
 	</p>
 	<p>
 	  While these equations may look different, we can compare them by placing them in <xref ref="thm-slope_intercept" text="title"/>.
 	  For the first equation, add <m>2</m> to both sides to get
-	  <me>y =  x - 1</me>
+	  <md>y =  x - 1</md>
 	  and for the second, add <m>3</m> to both sides to get
-	  <me>y = x - 1.</me>
+	  <md>y = x - 1.</md>
 	  In this form, we can see that these equations represent the same line.
 	</p>
       </solution>
@@ -248,7 +248,7 @@
 	    <h>Standard</h>
           </idx>
           in the variables <m>x</m> and <m>y</m> is
-          <me>ax + by = c,</me>
+          <md>ax + by = c,</md>
 	  where <m>a</m> and <m>b</m> are not both zero.
 	</p>
       </statement>
@@ -270,14 +270,14 @@
       <statement>
         <p>
 	  Place the linear equation
-	  <me>x + 3y - 2x + 7 = 5 + y - 4x</me>
+	  <md>x + 3y - 2x + 7 = 5 + y - 4x</md>
 	  into <xref ref="def-linear_equation" text="custom">standard form</xref>.
         </p>
       </statement>
       <solution>
         <p>
 	  The equation
-	  <me>x + 3y - 2x + 7 = 5 + y - 4x</me>
+	  <md>x + 3y - 2x + 7 = 5 + y - 4x</md>
 	  can be placed in standard form as follows
 	  <md>
 	    <mrow>\amp x + 3y - 2x + 7 = 5 + y - 4x\amp\amp \text{Subtract}\ y - 4x\ \text{from both sides}</mrow>
@@ -298,7 +298,7 @@
 	  <statement>
             <p>
 	      Place the linear equation
-	      <me>x + 3y - 2x + 7 = 5 + y - 4x</me>
+	      <md>x + 3y - 2x + 7 = 5 + y - 4x</md>
 	      into <xref ref="def-linear_equation" text="custom">standard form</xref>.
             </p>
 	  </statement>

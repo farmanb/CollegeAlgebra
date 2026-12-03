@@ -45,7 +45,7 @@
       At this point, you might be trying to reconcile in your mind how there could be more than one.
       The answer, thankfully, is there really <em>is not</em> a second exponential function.
       Since the natural logarithm is defined for all positive real numbers, we can rewrite <m>a = \exp \circ \ln(a)</m> so that with a little algebraic gymnastics,
-      <me>\Exp{a}(x) = a^x = \left(e^{\ln(a)}\right)^x = e^{\ln(a)x} = \exp(\ln(a)x).</me>
+      <md>\Exp{a}(x) = a^x = \left(e^{\ln(a)}\right)^x = e^{\ln(a)x} = \exp(\ln(a)x).</md>
     </p>
     <p>
       To understand the function <m>\Exp{a}</m> in general, we need to consider two cases.
@@ -164,7 +164,7 @@
 	    <h>Relative Change</h>
 	  </idx>
 	  of <m>f</m> on the interval <m>[a,b]</m> is
-	  <me>\frac{f(b) - f(a)}{f(a)}.</me>
+	  <md>\frac{f(b) - f(a)}{f(a)}.</md>
 	</p>
       </statement>
     </definition>

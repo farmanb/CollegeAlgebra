@@ -7,7 +7,7 @@
     <p>
       In order to accurately graph a quadratic function <m>y = f(x) = ax^2 + bx + c</m>, it is necessary to identify the <m>x</m>-intercepts for the function.
       A point <m>(x,0)</m> in the Cartesian plane is an <xref ref="def-x_intercept" text="title"/> for this function if
-      <me>0 = ax^2 + bx + c.</me>
+      <md>0 = ax^2 + bx + c.</md>
       This reduces the geometric problem of finding the <m>x</m>-intercepts of a quadratic to the algebraic problem finding solutions to equations.
     </p>
   </introduction>
@@ -29,7 +29,7 @@
 
     <p>
       To find the solutions to the quadratic equation <m>ax^2 + bx + c = 0</m>, we use <xref ref="def-vertex_form" text="title"/> to write 
-      <me>0 = ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a}</me>
+      <md>0 = ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a}</md>
       and solve this equation for <m>x</m>
       <md>
 	<mrow>\amp a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a} = 0 \amp\amp \text{Add}\ \frac{b^2 - 4ac}{4a}\ \text{to both sides}</mrow>
@@ -45,10 +45,10 @@
 
     <p>
       It is important to note that
-      <me>x = \frac{-b + \sqrt{b^2 - 4ac}}{2a}
+      <md>x = \frac{-b + \sqrt{b^2 - 4ac}}{2a}
       \quad\text{and}\quad
       x = \frac{-b - \sqrt{b^2 - 4ac}}{2a} 
-      </me>
+      </md>
       are real numbers only when <m>b^2 - 4ac</m> is a non-negative number.
       The number <m>b^2 - 4ac</m> is an important invariant of a quadratic function.
     </p>
@@ -64,7 +64,7 @@
 	    <h>Discriminant</h>
 	  </idx>
 	  of the quadratic function <m>f(x) = ax^2 + bx + c</m> is the number
-	  <me>D = b^2 - 4ac</me>
+	  <md>D = b^2 - 4ac</md>
 	</p>
       </statement>
     </definition>
@@ -80,20 +80,20 @@
       <statement>
 	<p>
 	  The quadratic equation
-	  <me>ax^2 + bx + c = 0</me>
+	  <md>ax^2 + bx + c = 0</md>
 	  has either two, one, or zero real solutions, depending on <xref ref="def-discriminant" text="title"/>, <m>D = b^2 - 4ac</m>.
 	  <ol>
 	    <li>
 	      <p>
 		If <m>D > 0</m>, then the two solutions are
-		<me>x = \frac{-b + \sqrt{D}}{2a}
+		<md>x = \frac{-b + \sqrt{D}}{2a}
 		\quad\text{and}\quad
-		x = \frac{-b - \sqrt{D}}{2a}.</me>
+		x = \frac{-b - \sqrt{D}}{2a}.</md>
 	      </p>
 	    </li>
 	    <li>
 	      If <m>D = 0</m>, then the only solution is
-	      <me>x = \frac{-b + \sqrt{D}}{2a} = \frac{-b}{2a}.</me>
+	      <md>x = \frac{-b + \sqrt{D}}{2a} = \frac{-b}{2a}.</md>
 	    </li>
 	    <li>
 	      If <m>D \lt 0</m>, then there are no real solutions.
@@ -111,7 +111,7 @@
       <statement>
 	<p>
 	  The quadratic function <m>f(x) = ax^2 + bx + c</m> factors as
-	  <me>f(x) = a\left(x - \frac{-b + \sqrt{D}}{2a}\right)\left(x - \frac{-b - \sqrt{D}}{2a}\right),</me>
+	  <md>f(x) = a\left(x - \frac{-b + \sqrt{D}}{2a}\right)\left(x - \frac{-b - \sqrt{D}}{2a}\right),</md>
 	  where <m>D = b^2 - 4ac</m> is the <xref ref="def-discriminant" text="title"/>.
 	</p>
       </statement>
@@ -126,7 +126,7 @@
     <!--   <solution> -->
     <!-- 	<p> -->
     <!-- 	  The discriminant is -->
-    <!-- 	  <me>D = 4^2 - 4(-1)(3) = 16 + 12 = 28</me> -->
+    <!-- 	  <md>D = 4^2 - 4(-1)(3) = 16 + 12 = 28</md> -->
     <!-- 	  so the roots of <m>f(x)</m> occur at -->
     <!-- 	  <md> -->
     <!-- 	    <mrow>\frac{-4 + \sqrt{28}}{2(-1)} \amp= -\frac{-4 + 2\sqrt{7}}{2} = -(-2 + \sqrt{7}) = 2 - \sqrt{7} ,\,\text{and}</mrow> -->
@@ -153,18 +153,18 @@
       <solution>
 	<p>
 	  The discriminant is
-	  <me>D = (-11)^2 - 4(10)(3) = 121 - 120 = 1</me>
+	  <md>D = (-11)^2 - 4(10)(3) = 121 - 120 = 1</md>
 	  so the roots are
 	  <md>
 	    <mrow>x \amp= \frac{-(-11) + \sqrt{1}}{2(10)} = \frac{11 + 1}{20} = \frac{12}{20} = \frac{3}{5},\,\text{and}</mrow>
 	    <mrow>x \amp = \frac{-(-11) - \sqrt{1}}{2(10)} = \frac{11 - 1}{20} = \frac{10}{20} = \frac{1}{2}.</mrow>
 	  </md>
 	  By <xref ref="thm-quadratic_factorization"/>, the factorization is
-	  <me>10\left(x - \frac{1}{2}\right)\left(x - \frac{3}{5}\right)
+	  <md>10\left(x - \frac{1}{2}\right)\left(x - \frac{3}{5}\right)
 	  = 2\left(x - \frac{1}{2}\right)5\left(x - \frac{3}{5}\right)
-	  = (2x - 1)(5x - 3).</me>
+	  = (2x - 1)(5x - 3).</md>
 	  We can check our answer by using FOIL to see
-	  <me>(2x - 1)(5x - 3) = 10x^2 - 6x - 5x + 3 = 10x^2 -11x + 3 = f(x).</me>
+	  <md>(2x - 1)(5x - 3) = 10x^2 - 6x - 5x + 3 = 10x^2 -11x + 3 = f(x).</md>
 	</p>
       </solution>
     </example>
@@ -204,14 +204,14 @@
 	    <li>
 	      <p>
 		If <m>D > 0</m>, then there are two <m>x</m>-intercepts,
-		<me>\left(\frac{-b + \sqrt{D}}{2a},0\right)
+		<md>\left(\frac{-b + \sqrt{D}}{2a},0\right)
 		\quad\text{and}\quad
-		\left(\frac{-b - \sqrt{D}}{2a},0\right).</me>
+		\left(\frac{-b - \sqrt{D}}{2a},0\right).</md>
 	      </p>
 	    </li>
 	    <li>
 	      If <m>D = 0</m>, then there is one <m>x</m>-intercept
-	      <me>\left(\frac{-b}{2a},0\right).</me>
+	      <md>\left(\frac{-b}{2a},0\right).</md>
 	      Note this is the vertex.
 	    </li>
 	    <li>
@@ -231,7 +231,7 @@
       <solution>
 	<p>
 	  Since the discriminant is
-	  <me>D = 2^2 - 4(3)(4) = 4 - 48 = -44 \lt 0,</me>
+	  <md>D = 2^2 - 4(3)(4) = 4 - 48 = -44 \lt 0,</md>
 	  this function does not have any <m>x</m>-intercepts.
 	</p>
       </solution>
@@ -246,17 +246,17 @@
       <solution>
 	<p>
 	  The discriminant of this quadratic is
-	  <me>D = (-5)^2 - 4(-3)(2) = 25 + 24 = 49 = 7^2.</me>
+	  <md>D = (-5)^2 - 4(-3)(2) = 25 + 24 = 49 = 7^2.</md>
 	  The solutions to the equation <m>-3x^2 - 5x + 2 = 0</m> are given by the formula
-	  <me>x = \frac{-b \pm \sqrt{D}}{2a}
+	  <md>x = \frac{-b \pm \sqrt{D}}{2a}
 	  = \frac{-(-5) \pm \sqrt{7^2}}{2(-3)}
-	  = \frac{5 \pm 7}{-6}</me>
+	  = \frac{5 \pm 7}{-6}</md>
 	  This tells us that one intercept occurs when
-	  <me>x = \frac{5 + 7}{-6} = - \frac{12}{6} = -2</me>
+	  <md>x = \frac{5 + 7}{-6} = - \frac{12}{6} = -2</md>
 	  and the other occurs when
-	  <me>x = \frac{5 - 7}{-6} = \frac{-2}{-6} = \frac{1}{3}.</me>
+	  <md>x = \frac{5 - 7}{-6} = \frac{-2}{-6} = \frac{1}{3}.</md>
 	  Therefore the <m>x</m>-intercepts are
-	  <me>\left(-2,0\right) \quad\text{and}\quad \left(\frac{1}{3},0\right).</me>
+	  <md>\left(-2,0\right) \quad\text{and}\quad \left(\frac{1}{3},0\right).</md>
 	</p>
       </solution>
     </example>

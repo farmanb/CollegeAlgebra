@@ -28,7 +28,7 @@
 	  <description>Composition of <m>g</m> with <m>f</m></description>
 	</notation>
 	defined by
-	<me>(g \circ f)(x) = g\left(f\left(x\right)\right).</me>
+	<md>(g \circ f)(x) = g\left(f\left(x\right)\right).</md>
       </p>
     </statement>
   </definition>
@@ -44,7 +44,7 @@
     <statement>
       <p>
 	The function <m>g \colon [0,\infty) \to \R</m> defined by <m>g(x) = \sqrt{x}</m> <alert>cannot</alert> be composed with the function <m>f \colon [0, \infty) \to (-\infty,0]</m> defined by <m>f(x) = -x</m> because
-	<me>(g \circ f)(x) = g(-x) = \sqrt{-x}</me>
+	<md>(g \circ f)(x) = g(-x) = \sqrt{-x}</md>
 	is <alert>not</alert> a real number when <m>x > 0</m>!
       </p>
     </statement>
@@ -106,7 +106,7 @@
       <p>
 	Let <m>h</m> be any non-zero real number and consider the function <m>f \colon \R \to \R</m> defined by <m>f(x) = x^2</m>.
 	Find a simplified expression for the function
-	<me>d(x) = \frac{f(x + h) - f(x)}{h}</me>
+	<md>d(x) = \frac{f(x + h) - f(x)}{h}</md>
       </p>
     </statement>
 
@@ -159,7 +159,7 @@
       <p>
 	Let <m>h</m> be any non-zero real number and consider the function <m>f \colon [0,\infty) \to \R</m> defined by <m>f(x) = \sqrt{x}</m>.
 	Find a simplified expression for the function
-	<me>d(x) = \frac{f(x + h) - f(x)}{h}</me>
+	<md>d(x) = \frac{f(x + h) - f(x)}{h}</md>
       </p>
     </statement>
 
@@ -220,7 +220,7 @@
 	    <p>
 	      Let <m>h</m> be any non-zero real number and consider the function <m>f \colon \R \to \R</m> defined by <m>f(x) = x^2</m>.
 	      Find a simplified expression for the function
-	      <me>d(x) = \frac{f(x + h) - f(x)}{h}</me>
+	      <md>d(x) = \frac{f(x + h) - f(x)}{h}</md>
 	    </p>
 	  </statement>
 	</task>
@@ -230,7 +230,7 @@
 	    <p>
 	      Let <m>h</m> be any non-zero real number and consider the function <m>f \colon [0,\infty) \to \R</m> defined by <m>f(x) = \sqrt{x}</m>.
 	      Find a simplified expression for the function
-	      <me>d(x) = \frac{f(x + h) - f(x)}{h}</me>
+	      <md>d(x) = \frac{f(x + h) - f(x)}{h}</md>
 	    </p>
 	  </statement>
 	</task>

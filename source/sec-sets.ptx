@@ -123,22 +123,22 @@
       <solution>
 	<p>
 	  By definition, the even positive integers are all the multiples of <m>2</m>:
-	  <me>2 = 2 \times 1,\, 4 = 2 \times 2,\, 6 = 2 \times 3,\, 8 = 2 \times 4,\, \ldots</me>
+	  <md>2 = 2 \times 1,\, 4 = 2 \times 2,\, 6 = 2 \times 3,\, 8 = 2 \times 4,\, \ldots</md>
 	  The ellipsis (<m>\ldots</m>) here means the list continues according to the pattern.
 	  Therefore we can express the set of even positive integers as
-	  <me>E = \left\{2n \;\middle\vert\; n\ \text{is a positive integer}\right\}.</me>
+	  <md>E = \left\{2n \;\middle\vert\; n\ \text{is a positive integer}\right\}.</md>
 	</p>
 	<p>
 	  Note that we can use the conditions in the set-builder notation of <m>E</m> to test whether any <em>thing</em> is an element of <m>E</m>.
 	  For example, we can conclude a Zebra is not an element of this set because a Zebra is not a number (let alone twice an integer).
 	</p>
 	<p>More practically, we can test whether <m>3 \in E</m> by first writing
-	<me>3 = 1 \times 3 = \frac{2}{2} \times 3 = 2\left(\frac{3}{2}\right).</me>
+	<md>3 = 1 \times 3 = \frac{2}{2} \times 3 = 2\left(\frac{3}{2}\right).</md>
 	Since <m>3/2 = 1.5</m> is <alert>not</alert> an integer, we conclude <m>3 \not \in E</m>.
 	</p>
 	<p>
 	  Similarly, we can test whether <m>1354618 \in E</m> by writing
-	  <me>1354618 = 2 \times 677309.</me>
+	  <md>1354618 = 2 \times 677309.</md>
 	  Since <m>677309</m> is a positive integer, we conclude <m>1354618 \in E</m>.
 	</p>
       </solution>
@@ -172,7 +172,7 @@
       In order to work with sets effectively, we need a way to compare sets analogous to how we compare numbers.
       The simplest comparison we can make is <em>sameness</em>.
       For numbers, this is important because the same number can have two different representations, such as
-      <me>4 = \frac{8}{2} \quad\text{or}\quad 7 = 3 \times 2 + 1.</me>
+      <md>4 = \frac{8}{2} \quad\text{or}\quad 7 = 3 \times 2 + 1.</md>
       The idea for sets is the same <mdash/>a set might have more than one representation.
     </p>
     
@@ -222,7 +222,7 @@
     <p>
       The other comparison we can make is an <em>order</em> relationship.
       For any two numbers, we indicate which one is the smaller of the two using the symbol <m>\leq</m>, such as
-      <me>2 \leq 2 \quad\text{or}\quad \pi \leq 4.</me>
+      <md>2 \leq 2 \quad\text{or}\quad \pi \leq 4.</md>
       For sets, we have a similar sort of ordering.
     </p>
 
@@ -263,9 +263,9 @@
 
     <p>
       A very nice property of numbers is that any two numbers, <m>x</m> and <m>y</m>, <alert>must</alert> satisfy
-      <me>x \leq y
+      <md>x \leq y
       \quad\text{or}\quad
-      y \leq x.</me>
+      y \leq x.</md>
       Unfortunately, this is not the case for sets.
       It may be the case that two sets <m>A</m> and <m>B</m> satisfy <m>A \not \subseteq B</m> and <m>B \not \subseteq A</m>.
       We call such sets <term>incomparable</term>
@@ -284,7 +284,7 @@
     <p>
       Finally, we note that in some instances we may wish to exclude the possibility that two objects are the same in an order relationship.
       With numbers, we use the <m>\lt</m> symbol to indicate that one number is <em>strictly</em> smaller than the other, such as
-      <me>1 \lt 2 \quad\text{or}\quad 7 \lt 1125.</me>
+      <md>1 \lt 2 \quad\text{or}\quad 7 \lt 1125.</md>
       There is a strongly analogous notational change if we want to emphasize that one set is a subset of another, but the two sets are not the same.
     </p>
 
@@ -364,7 +364,7 @@
 	    <h>Natural Numbers</h>
 	  </idx>
 	  is the set with elements all positive integers,
-	  <me>\N = \left\{1, 2, 3, 4, \ldots\right\}.</me>
+	  <md>\N = \left\{1, 2, 3, 4, \ldots\right\}.</md>
 	  <notation>
 	    <usage>
 	      <m>\N</m>
@@ -385,7 +385,7 @@
 	    <h>Integers</h>
 	  </idx>
 	  is the set with elements all integers,
-	  <me>\Z = \left\{\ldots, -4,-3,-2, -1, 0, 1, 2, 3, 4, \ldots\right\}.</me>
+	  <md>\Z = \left\{\ldots, -4,-3,-2, -1, 0, 1, 2, 3, 4, \ldots\right\}.</md>
 	  <notation>
 	    <usage>
 	      <m>\Z</m>
@@ -406,7 +406,7 @@
 	    <h>Rational Numbers</h>
 	  </idx>
 	  is the set with elements all rational numbers,
-	  <me>\Q = \left\{\frac{a}{b} \;\middle\vert\; a \in \Z,\, b \in \Z,\, b \neq 0\right\}.</me>
+	  <md>\Q = \left\{\frac{a}{b} \;\middle\vert\; a \in \Z,\, b \in \Z,\, b \neq 0\right\}.</md>
 	  <notation>
 	    <usage>
 	      <m>\Q</m>
@@ -439,7 +439,7 @@
 
     <p>
       These sets of real numbers are related in the following way
-      <me>\N \subset \Z \subset \Q \subset \R.</me>
+      <md>\N \subset \Z \subset \Q \subset \R.</md>
       Each of the containments is proper because, for example,
       <ul>
 	<li>
@@ -650,7 +650,7 @@
 	    <h>Intersection</h>
 	  </idx>
 	  of <m>A</m> and <m>B</m> is the set
-	  <me>A \cap B = \left\{x \;\middle\vert\; x \in A\ \text{and}\ x \in B\right\}.</me>
+	  <md>A \cap B = \left\{x \;\middle\vert\; x \in A\ \text{and}\ x \in B\right\}.</md>
 	</p>
       </statement>
     </definition>
@@ -672,7 +672,7 @@
 	    <h>Union</h>
 	  </idx>
 	  of <m>A</m> and <m>B</m> is the set
-	  <me>A \cup B = \left\{x \;\middle\vert\; x \in A\ \text{or}\ x \in B\right\}.</me>
+	  <md>A \cup B = \left\{x \;\middle\vert\; x \in A\ \text{or}\ x \in B\right\}.</md>
 	</p>
       </statement>
     </definition>

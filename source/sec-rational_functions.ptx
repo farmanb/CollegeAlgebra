@@ -16,31 +16,31 @@
       <statement>
 	<p>
 	  A <term>rational function</term> is a function of the form
-	  <me>f(x) = \left(\frac{p}{q}\right)(x) = \frac{p(x)}{q(x)},</me>
+	  <md>f(x) = \left(\frac{p}{q}\right)(x) = \frac{p(x)}{q(x)},</md>
 	  where <m>p</m> and <m>q \neq 0</m> are polynomial functions.
 	</p>
       </statement>
     </definition>
     <p>
       Since polynomial functions always have domain <m>\R</m> and codomain <m>\R</m>, the domain of the rational function <m>f = p/q</m> is the set
-      <me>D = \left\{x \in \R \;\middle\vert\; q(x) \neq 0\right\}.</me>
+      <md>D = \left\{x \in \R \;\middle\vert\; q(x) \neq 0\right\}.</md>
     </p>
     
     <example component="web">
       <statement>
 	<p>
 	  Find the domain of the rational function
-	  <me>f(x) = \frac{x - 2}{x^2-9}</me>
+	  <md>f(x) = \frac{x - 2}{x^2-9}</md>
 	</p>
       </statement>
       <solution>
 	<p>
 	  This expression is undefined whenever 
-	  <me>x^2 - 9 = (x - 3)(x + 3) = 0</me>
+	  <md>x^2 - 9 = (x - 3)(x + 3) = 0</md>
 	  Since the only solutions to this equation are <m>x = 3</m> and <m>x = -3</m>, the domain of <m>f</m> is
-	  <me>D = \left\{x \in \R \;\middle\vert\; x \neq \pm 3\right\}.</me>
+	  <md>D = \left\{x \in \R \;\middle\vert\; x \neq \pm 3\right\}.</md>
 	  This is the set of all numbers except <m>3</m> and <m>-3</m>, which we can express as the union of intervals
-	  <me>(-\infty,-3) \cup (-3, 3) \cup (3, \infty).</me>
+	  <md>(-\infty,-3) \cup (-3, 3) \cup (3, \infty).</md>
 	</p>
       </solution>
     </example>
@@ -52,7 +52,7 @@
 	  <statement>
 	    <p>
 	      Find the domain of the rational function
-	      <me>f(x) = \frac{x - 2}{x^2-9}</me>
+	      <md>f(x) = \frac{x - 2}{x^2-9}</md>
 	    </p>
 	  </statement>
 	</example>
@@ -72,7 +72,7 @@
       <statement>
 	<p>
 	  Simplify the function <m>f \colon (-\infty, 3) \cup (3, \infty) \to \R</m> defined by
-	  <me>f(x) = \frac{x^2-9}{x - 3}</me>
+	  <md>f(x) = \frac{x^2-9}{x - 3}</md>
 	  in lowest terms.
 	  What is the domain of this simplified function?
 	</p>
@@ -80,7 +80,7 @@
       <solution>
 	<p>
 	  To simplify the expression, factor the numerator as <m>x^2 - 9 = (x - 3)(x + 3)</m> and cancel the common factors in the numerator and denominator
-	  <me>f(x) = \frac{x - 3}{x - 3}(x + 3) = x + 3.</me>
+	  <md>f(x) = \frac{x - 3}{x - 3}(x + 3) = x + 3.</md>
 	</p>
 	<p>
 	  It is important to remember that this simplification <alert>only holds for elements of the domain of the function <m>f</m>!</alert>
@@ -97,7 +97,7 @@
 	  <statement>
 	    <p>
 	      Simplify the function <m>f \colon (-\infty, 3) \cup (3, \infty) \to \R</m> defined by
-	      <me>f(x) = \frac{x^2-9}{x - 3}</me>
+	      <md>f(x) = \frac{x^2-9}{x - 3}</md>
 	      in lowest terms.
 	      What is the domain of this simplified function?
 	    </p>
@@ -125,13 +125,13 @@
       <statement>
 	<p>
 	  Find the sum of the rational functions
-	  <me>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
+	  <md>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
 	  \quad\text{and}\quad
-	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</me>
+	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</md>
 	  defined by
-	  <me>f(x) = \frac{x + 1}{x(x-1)}
+	  <md>f(x) = \frac{x + 1}{x(x-1)}
 	  \quad\text{and}\quad
-	  g(x) = \frac{x - 4}{x(x-2)}.</me>
+	  g(x) = \frac{x - 4}{x(x-2)}.</md>
 	  What is the domain of this function?
 	</p>
       </statement>
@@ -139,7 +139,7 @@
 	<p>
 	  To add these functions, we must first find a common denominator.
 	  We use the least common multiple of <m>x(x-1)</m> and <m>x(x-2)</m>, which is
-	  <me>x(x - 1)(x - 2).</me>
+	  <md>x(x - 1)(x - 2).</md>
 	  Once we have the common denominator, the process of adding rational functions is nearly the same as for rational numbers:
 	  <md>
 	    <mrow>\frac{x + 1}{x(x-1)} + \frac{x - 4}{x(x-2)}
@@ -154,9 +154,9 @@
 	<p>
 	  By <xref ref="def-sum_functions"/>, the function <m>f + g</m> is only defined where <alert>both</alert> of <m>f</m> and <m>g</m> are defined.
 	  Therefore the sum of <m>f</m> and <m>g</m> is the function
-	  <me>f + g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\,1,\,2\right\} \to \R</me>
+	  <md>f + g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\,1,\,2\right\} \to \R</md>
 	  defined by
-	  <me>(f + g)(x) = \frac{2x^2 -6x + 2}{x(x-1)(x-2)}.</me>
+	  <md>(f + g)(x) = \frac{2x^2 -6x + 2}{x(x-1)(x-2)}.</md>
 	</p>
       </solution>
     </example>
@@ -166,13 +166,13 @@
       <introduction>
 	<p>
 	  Consider the rational functions
-	  <me>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
+	  <md>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
 	  \quad\text{and}\quad
-	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</me>
+	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</md>
 	  defined by
-	  <me>f(x) = \frac{x + 1}{x(x-1)}
+	  <md>f(x) = \frac{x + 1}{x(x-1)}
 	  \quad\text{and}\quad
-	  g(x) = \frac{x - 4}{x(x-2)}.</me>
+	  g(x) = \frac{x - 4}{x(x-2)}.</md>
 	</p>
       </introduction>
       <page>
@@ -194,10 +194,10 @@
     <p>
       Recall that when we multiply two rational numbers we multiply the numerators and denominators.
       For example,
-      <me>\frac{1}{2}\left(\frac{3}{4}\right) = \frac{1(3)}{2(4)} = \frac{3}{8}.</me>
+      <md>\frac{1}{2}\left(\frac{3}{4}\right) = \frac{1(3)}{2(4)} = \frac{3}{8}.</md>
       When we divide one rational number by another, we multiply the one by the reciprocal of the other.
       For example
-      <me>\frac{\frac{1}{2}}{\frac{3}{4}} = \frac{1}{2}\left(\frac{4}{3}\right) = \frac{4}{6} = \frac{2}{3}.</me>
+      <md>\frac{\frac{1}{2}}{\frac{3}{4}} = \frac{1}{2}\left(\frac{4}{3}\right) = \frac{4}{6} = \frac{2}{3}.</md>
       The same is true for products and ratios of rational functions.
     </p>
 
@@ -205,27 +205,27 @@
       <statement>
 	<p>
 	  Find the product of the rational functions
-	  <me>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
+	  <md>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
 	  \quad\text{and}\quad
-	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</me>
+	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</md>
 	  defined by
-	  <me>f(x) = \frac{x + 1}{x(x-1)}
+	  <md>f(x) = \frac{x + 1}{x(x-1)}
 	  \quad\text{and}\quad
-	  g(x) = \frac{x - 4}{x(x-2)}.</me>	
+	  g(x) = \frac{x - 4}{x(x-2)}.</md>	
 	</p>
       </statement>
       <solution>
 	<p>
 	  We multiply the rational functions by multiplying the numerators and the denominators
-	  <me> \frac{x + 1}{x(x-1)}\left(\frac{x - 4}{x(x-2)}\right)
-	  = \frac{(x+1)(x-4)}{x^2(x-1)(x-2)}</me>
+	  <md> \frac{x + 1}{x(x-1)}\left(\frac{x - 4}{x(x-2)}\right)
+	  = \frac{(x+1)(x-4)}{x^2(x-1)(x-2)}</md>
 	</p>
 	<p>
 	  By <xref ref="def-product_functions"/>, the function <m>fg</m> is only defined where <alert>both</alert> <m>f</m> and <m>g</m> are defined.
 	  Therefore product of <m>f</m> and <m>g</m> is the function
-	  <me>fg \colon \left\{x \in \R \;\middle\vert\; x \neq 0, 1, 2\right\} \to \R</me>
+	  <md>fg \colon \left\{x \in \R \;\middle\vert\; x \neq 0, 1, 2\right\} \to \R</md>
 	  defined by
-	  <me>(fg)(x) = \frac{(x+1)(x-4)}{x^2(x-1)(x-2)}.</me>
+	  <md>(fg)(x) = \frac{(x+1)(x-4)}{x^2(x-1)(x-2)}.</md>
 	</p>
       </solution>
     </example>
@@ -234,13 +234,13 @@
       <statement>
 	<p>
 	  Find the ratio of the rational functions
-	  <me>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
+	  <md>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
 	  \quad\text{and}\quad
-	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</me>
+	  g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</md>
 	  defined by
-	  <me>f(x) = \frac{x + 1}{x(x-1)}
+	  <md>f(x) = \frac{x + 1}{x(x-1)}
 	  \quad\text{and}\quad
-	  g(x) = \frac{x - 4}{x(x-2)}.</me>	
+	  g(x) = \frac{x - 4}{x(x-2)}.</md>	
 	</p>
       </statement>
       <solution>
@@ -256,9 +256,9 @@
 	<p>
 	  By <xref ref="def-ratio_functions"/>, the function <m>f/g</m> is only defined where <alert>both</alert> <m>f</m> and <m>g</m> are defined <alert>and</alert> <m>g</m> is non-zero.
 	  Therefore <m>f/g</m> is the function
-	  <me>fg \colon \left\{x \in \R \;\middle\vert\; x \neq 0, 1, 2,4\right\} \to \R</me>
+	  <md>fg \colon \left\{x \in \R \;\middle\vert\; x \neq 0, 1, 2,4\right\} \to \R</md>
 	  defined by
-	  <me>\left(\frac{f}{g}\right)(x) = \frac{(x+1)(x-2)}{(x-1)(x-4)}.</me>
+	  <md>\left(\frac{f}{g}\right)(x) = \frac{(x+1)(x-2)}{(x-1)(x-4)}.</md>
 	</p>
       </solution>
     </example>
@@ -269,13 +269,13 @@
 	<introduction>
 	  <p>
 	    Consider the rational functions
-	    <me>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
+	    <md>f \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 1\right\} \to \R
 	    \quad\text{and}\quad
-	    g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</me>
+	    g \colon \left\{x \in \R \;\middle\vert\; x \neq 0,\, 2\right\} \to \R</md>
 	    defined by
-	    <me>f(x) = \frac{x + 1}{x(x-1)}
+	    <md>f(x) = \frac{x + 1}{x(x-1)}
 	    \quad\text{and}\quad
-	    g(x) = \frac{x - 4}{x(x-2)}.</me>	
+	    g(x) = \frac{x - 4}{x(x-2)}.</md>	
 	  </p>
 	</introduction>
 	<example>
@@ -369,13 +369,13 @@
       <statement>
 	<p>
 	  Solve the equation
-	  <me>\frac{x^2 - 1}{x^2 - 4} = 3</me>
+	  <md>\frac{x^2 - 1}{x^2 - 4} = 3</md>
 	</p>
       </statement>
       <solution>
 	<p>
 	  First we note the domain of the rational function <m>(x^2 - 1)/(x^2 -4)</m> is the set
-	  <me>D = \left\{x \in \R \;\middle\vert\; x \neq \pm 2\right\}</me>
+	  <md>D = \left\{x \in \R \;\middle\vert\; x \neq \pm 2\right\}</md>
 	  As long as <m>x \in D</m>, we may multiply both sides of the equation by the non-zero quantity <m>x^2 - 4</m> to obtain the polynomial equation
 	  <md>
 	    <mrow>\amp x^2 - 1 = 3(x^2 - 4) \amp\amp \text{Distribute}</mrow>
@@ -394,13 +394,13 @@
       <statement>
 	<p>
 	  Solve the rational inequality
-	  <me>\frac{x^2 - 1}{x^2 - 4} \leq 3</me>
+	  <md>\frac{x^2 - 1}{x^2 - 4} \leq 3</md>
 	</p>
       </statement>
       <solution>
 	<p>
 	  First, we must place the inequality in the form
-	  <me>\frac{p(x)}{q(x)} \leq 3</me>
+	  <md>\frac{p(x)}{q(x)} \leq 3</md>
 	  We do this using the operations above
 	  <md>
 	    <mrow>\amp \frac{x^2 - 1}{x^2 - 4} \leq 3 \amp\amp \text{Subtract}\ 3\ \text{from both sides}</mrow>
@@ -415,7 +415,7 @@
 	  Once the inequality is in the proper form, our goal is to reduce from a rational inequality to one or more polynomial inequalities.
 	  The tricky part is dealing with the sign of the denominator.
 	  We observe that the denominator is positive on the set
-	  <me>(-\infty, -2) \cup (2, \infty)</me>
+	  <md>(-\infty, -2) \cup (2, \infty)</md>
 	  and negative on <m>(-2, 2)</m>.
 	  Since multiplying both sides of an inequality <alert>reverses the inequality</alert> we must handle these two regions separately.
 	</p>
@@ -427,7 +427,7 @@
 	  </md>
 	  The quadratic <m>y = -2x^2 + 11</m> is a downward facing parabola with roots at <m>x = \pm \sqrt{11/2} \approx \pm 2.35</m>.
 	  Since
-	  <me>-\sqrt{\frac{11}{2}} \lt -2 \lt 2 \lt \sqrt{\frac{11}{2}}</me>
+	  <md>-\sqrt{\frac{11}{2}} \lt -2 \lt 2 \lt \sqrt{\frac{11}{2}}</md>
 	  it follows that the inequality holds on all of <m>(-2, 2)</m>.
  	</p>
 	<figure xml:id="fig-rational_example_case_1">
@@ -469,7 +469,7 @@
 	    <mrow>-2x^2 + 11 \leq 0</mrow>
 	  </md>
 	  Again, as the quadratic <m>y = -2x^2 + 11</m> is a downward facing parabola with roots at <m>\pm \sqrt{11/2}</m>, the solutions to this inequality are on the left- and right-hand sides of the roots
-	  <me>\left(-\infty, \cup -\sqrt{\frac{11}{2}}\right] \cup \left[\sqrt{\frac{11}{2}}, \infty\right)</me>
+	  <md>\left(-\infty, \cup -\sqrt{\frac{11}{2}}\right] \cup \left[\sqrt{\frac{11}{2}}, \infty\right)</md>
 	</p>
 	<figure xml:id="fig-rational_example_case_2">
 	  <caption>Solutions to the inequality <m>-2x^2 + 11 \leq 0</m></caption>
@@ -504,7 +504,7 @@
 	</figure>
 	<p>
 	  Combining the solutions to each part, we obtain the solution to the rational inequality
-	  <me>\left(-\infty, -\sqrt{\frac{11}{2}}\right] \cup (-2, 2) \cup \left[\sqrt{\frac{11}{2}},\infty\right)</me>
+	  <md>\left(-\infty, -\sqrt{\frac{11}{2}}\right] \cup (-2, 2) \cup \left[\sqrt{\frac{11}{2}},\infty\right)</md>
 	</p>
       </solution>
     </example>
@@ -516,7 +516,7 @@
 	  <statement>
 	    <p>
 	      Solve the equation
-	      <me>\frac{x^2 - 1}{x^2 - 4} = 3</me>
+	      <md>\frac{x^2 - 1}{x^2 - 4} = 3</md>
 	    </p>
 	  </statement>
 	</example>
@@ -526,7 +526,7 @@
 	  <statement>
 	    <p>
 	      Solve the rational inequality
-	      <me>\frac{x^2 - 1}{x^2 - 4} \leq 3</me>
+	      <md>\frac{x^2 - 1}{x^2 - 4} \leq 3</md>
 	    </p>
 	  </statement>
 	</example>

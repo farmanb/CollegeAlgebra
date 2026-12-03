@@ -23,7 +23,7 @@
 	    <h>Number Line</h>
 	  </idx>
 	  from <m>x</m> to <m>y</m> on the number line is given by the formula
-	  <me>\abs{x - y} = \sqrt{(x - y)^2}</me>
+	  <md>\abs{x - y} = \sqrt{(x - y)^2}</md>
 	</p>
       </statement>
     </definition>
@@ -143,9 +143,9 @@
       From <xref ref="fig-2_distance"/>, we can see the length of the horizontal side is the distance between the points <m>x_1</m> and <m>x_2</m> along the <m>x</m>-axis.
       Similarly, the length of the vertical side is the distance between the points <m>y_1</m> and <m>y_2</m> along the <m>y</m>-axis.
       Using <xref ref="def-1_distance"/>, we have
-      <me>a = \abs{x_1 - x_2} = \sqrt{(x_1 - x_2)^2}
+      <md>a = \abs{x_1 - x_2} = \sqrt{(x_1 - x_2)^2}
       \quad\text{and}\quad
-      b = \abs{y_1 - y_2} = \sqrt{(y_1 - y_2)^2}.</me>
+      b = \abs{y_1 - y_2} = \sqrt{(y_1 - y_2)^2}.</md>
       Since we know two of the three sides, we can use the Pythagorean Theorem to find the third side.
     </p>
 
@@ -169,13 +169,13 @@
 
     <p>
       Square the two side lengths
-      <me>
+      <md>
 	a^2 = \sqrt{(x_1 - x_2)^2}^2 = (x_1 - x_2)^2
 	\quad\text{and}\quad
 	b^2 = \sqrt{(y_1 - y_2)^2} = (y_1 - y_2)^2.
-      </me>
+      </md>
       By the Pythagorean Theorem, the square of the distance between the points <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> satisfies
-      <me>\ell^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2</me>
+      <md>\ell^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2</md>
       Taking the square root of both sides yields the distance formula in the plane.
     </p>
 
@@ -184,7 +184,7 @@
       <statement>
 	<p>
 	  The distance from the point <m>(x_1,y_1)</m> to the point <m>(x_2,y_2)</m> in the Cartesian plane is given by
-	  <me>\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}</me>
+	  <md>\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}</md>
 	</p>
       </statement>
     </claim>

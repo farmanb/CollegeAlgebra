@@ -6,7 +6,7 @@
   <introduction xml:id="inequalities-intro">
     <p>
       <!-- We have focused primarily on solving equations of the form -->
-      <!-- <me>f(x) = 0</me> -->
+      <!-- <md>f(x) = 0</md> -->
       <!-- where <m>f</m> is a polynomial function in the variable <m>x</m>. -->
       Similar to <xref ref="sec-linear_ineq"/>, we now turn to <term>polynomial inequalities</term>,
       <idx>
@@ -103,13 +103,13 @@
 	    <li>
 	      <p>
 		Find the <alert>distinct</alert> real roots of <m>p</m> and write them in order from smallest to largest
-		<me>r_1 \lt r_2 \lt r_3 \lt \ldots \lt r_n.</me>
+		<md>r_1 \lt r_2 \lt r_3 \lt \ldots \lt r_n.</md>
 	      </p>
 	    </li>
 	    <li>
 	      <p>
 		Find numbers <m>x_1, x_2, x_3, \cdots, x_n, x_{n+1}</m> such that
-		<me>x_1 \lt r_1 \lt x_2 \lt r_2 \lt x_3 \lt r_3 \lt \cdots \lt x_n \lt r_n \lt x_{n+1}</me>
+		<md>x_1 \lt r_1 \lt x_2 \lt r_2 \lt x_3 \lt r_3 \lt \cdots \lt x_n \lt r_n \lt x_{n+1}</md>
 	      </p>
 	    </li>
 	    <li>
@@ -153,13 +153,13 @@
       <statement>
 	<p>
 	  Find all solutions to the inequality
-	  <me>(x + 4)(x + 2)x(x-2)(x-5) \leq 0.</me>
+	  <md>(x + 4)(x + 2)x(x-2)(x-5) \leq 0.</md>
 	</p>
       </statement>
       <solution>
 	<p>
 	  The roots of the polynomial <m>p(x) = (x + 4)(x + 2)x(x-2)(x-5)</m> in order are
-	  <me>-4 \lt -2 \lt 0 \lt 2 \lt 5.</me>
+	  <md>-4 \lt -2 \lt 0 \lt 2 \lt 5.</md>
 	  We choose the test points <m>-5</m>, <m>-3</m>, <m>-1</m>, <m>1</m>, <m>3</m>, and <m>6</m>.
 	</p>
 	<p>
@@ -237,9 +237,9 @@
 	    </li>
 	  </ul>
 	  Therefore the inequality holds for all <m>x</m> in the set
-	  <me>
+	  <md>
 	    (-\infty, -4] \cup [-2,0] \cup [2,5]
-	  </me>
+	  </md>
 	</p>
       </solution>
     </example>
@@ -250,7 +250,7 @@
 	<statement>
 	  <p>
 	    Find all solutions to the inequality
-	    <me>(x + 4)(x + 2)x(x-2)(x-5) \leq 0.</me>
+	    <md>(x + 4)(x + 2)x(x-2)(x-5) \leq 0.</md>
 	  </p>
 	</statement>
       </example>
@@ -269,7 +269,7 @@
       <statement>
 	<p>
 	  Find all the values of <m>x</m> that satisfy the inequality
-	  <me>x^2 \lt 6 - x.</me>
+	  <md>x^2 \lt 6 - x.</md>
 	</p>
       </statement>
       <solution>
@@ -322,7 +322,7 @@
 	<statement>
 	  <p>
 	    Find all the values of <m>x</m> that satisfy the inequality
-	    <me>x^2 \lt 6 - x.</me>
+	    <md>x^2 \lt 6 - x.</md>
 	  </p>
 	</statement>
       </example>

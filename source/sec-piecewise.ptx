@@ -13,19 +13,19 @@
       <p>
 	Let <m>n</m> be a positive integer.
 	Assume <m>A_1, A_2, \ldots, A_n</m> are pairwise disjoint sets, meaning whenever <m>i \neq j \in \{1, 2, \ldots, n\}</m>,
-	<me>A_i \cap A_j = \emptyset,</me>
+	<md>A_i \cap A_j = \emptyset,</md>
 	and let <m>A = A_1 \cup A_2 \cup \cdots \cup A_n</m>.
 	Suppose
-	<me>f_1 \colon A_1 \to \R,\,f_2 \colon A_2 \to \R,\, \ldots,\, f_n \colon A_n \to \R</me>
+	<md>f_1 \colon A_1 \to \R,\,f_2 \colon A_2 \to \R,\, \ldots,\, f_n \colon A_n \to \R</md>
 	are functions.
 	The function <m>f \colon A \to \R</m> defined by
-	<me> f(x) = \begin{cases}
+	<md> f(x) = \begin{cases}
 	f_1(x) \amp \text{if}\ x \in A_1,\\
 	f_2(x) \amp \text{if}\ x \in A_2,\\
 	\amp\vdots\\
 	f_n(x) \amp \text{if}\ x \in A_n
 	\end{cases}
-	</me>
+	</md>
 	is called a <term>piecewise defined function</term>.
 	<idx>
 	  <h>Function</h>
@@ -39,21 +39,21 @@
     <statement>
       <p>
 	Write the absolute value function
-	<me>\abs{\cdot} \colon \R \to [0, \infty)</me>
+	<md>\abs{\cdot} \colon \R \to [0, \infty)</md>
 	as a piecewise defined function.
       </p>
     </statement>
     <solution>
       <p>
 	If <m>x \geq 0</m> is a real number, then
-	<me>\abs{x} = x.</me>
+	<md>\abs{x} = x.</md>
 	If <m>x \lt 0</m> is a real number, then
-	<me>\abs{x} = -x.</me>
+	<md>\abs{x} = -x.</md>
 	Therefore
-	<me>\abs{x} = \begin{cases}
+	<md>\abs{x} = \begin{cases}
 	x \amp \text{if}\ x \in [0, \infty)\\
 	-x \amp \text{if}\ x \in (-\infty, 0).
-	\end{cases}</me>
+	\end{cases}</md>
       </p>
     </solution>
   </example>
@@ -62,12 +62,12 @@
     <statement>
       <p>
 	Graph the piecewise defined function
-	<me>
+	<md>
 	  f(x) = \begin{cases} 
 	  x + 2 \amp \text{if } x \leq 0 \\
 	  x^2 + 3 \amp \text{if } x > 0
 	  \end{cases}
-	</me>
+	</md>
       </p>
     </statement>
     <solution>
@@ -120,11 +120,11 @@
 	  </li>
 	</ul>
 	Therefore <m>f^{-1} \colon (-\infty,2] \cup (3, \infty) \to \R</m> is defined by the formula
-	<me>f^{-1}(x) = \begin{cases} 
+	<md>f^{-1}(x) = \begin{cases} 
 	x - 2 \amp \text{if } x \leq 2 \\
 	\sqrt{x - 3} \amp \text{if } x > 3
 	\end{cases}
-	</me>
+	</md>
       </p>
       <figure xml:id="fig-piecewise_inverse">
 	<caption>The graph of <m>f</m></caption>
@@ -163,7 +163,7 @@
 	<statement>
 	  <p>
 	    Write the absolute value function
-	    <me>\abs{\cdot} \colon \R \to [0, \infty)</me>
+	    <md>\abs{\cdot} \colon \R \to [0, \infty)</md>
 	    as a piecewise defined function.
 	  </p>
 	</statement>
@@ -176,12 +176,12 @@
 	  <statement>
 	    <p>
 	      Graph the piecewise defined function
-	      <me>
+	      <md>
 		f(x) = \begin{cases} 
 		x + 2 \amp \text{if } x \leq 0 \\
 		x^2 + 3 \amp \text{if } x > 0
 		\end{cases}
-	      </me>
+	      </md>
 	    </p>
 	  </statement>
 	</task>
@@ -204,13 +204,13 @@
       <introduction>
 	<p>
 	  Use the piecewise function
-	  <me>
+	  <md>
 	    f(x) = \begin{cases}
 	    -2x - 4 \amp \text{if}\ x \in [-5,-3)\\
 	    x^2 + 3t - 1 \amp \text{if}\ x \in [-3,2]\\
 	    7 \amp \text{if}\ x \in (2,5]
 	    \end{cases}
-	  </me>
+	  </md>
 	  to answer the following questions.
 	</p>
       </introduction>
@@ -244,13 +244,13 @@
       <statement>
 	<p>
 	  Graph the function
-	  <me>
+	  <md>
 	    f(x) = \begin{cases}
 	    -2x - 4 \amp \text{if}\ x \in [-5,-3)\\
 	    x^2 + 3t - 1 \amp \text{if}\ x \in [-3,2]\\
 	    7 \amp \text{if}\ x \in (2,5]
 	    \end{cases}
-	  </me>
+	  </md>
 	</p>
       </statement>
     </exercise>

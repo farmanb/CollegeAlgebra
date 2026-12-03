@@ -8,7 +8,7 @@
   </p>
   <p>
     Recall that if we have an integer <m>n</m> and a smaller integer, <m>d</m>, then we can always find integers <m>q</m> and <m>r</m> with <m>r \lt d</m> such that
-    <me>n = qd + r.</me>
+    <md>n = qd + r.</md>
     Long division provides a convenient method for finding <m>q</m> and <m>r</m>.
   </p>
 
@@ -39,7 +39,7 @@
       <p>
 	Assume <m>f</m> and <m>d</m> are polynomials with <m>\deg{d} \lt \deg{f}</m>.
 	There exist polynomials <m>q</m> and <m>r</m> with <m>\deg{r} \lt \deg{d}</m> such that
-	<me>f(x) = q(x)d(x) + r(x)</me>.
+	<md>f(x) = q(x)d(x) + r(x)</md>.
       </p>
       <p>
 	In analogy with the integers, we call the polynomials <m>d</m> the <term>dividend</term>, <m>q</m> the <term>quotient</term>, and <m>r</m> the <term>remainder</term>, and 
@@ -71,11 +71,11 @@
   <p>
     To understand how to perform division with polynomials, it is helpful to understand the division algorithm with numbers written in base <m>10</m>.
     The four steps in the long division above are shorthand for the following equations.
-    <mdn>
+    <md number="yes">
       <mrow xml:id="eq-division_1">6935 \amp= 30 \times 200 + 935</mrow>
       <mrow xml:id="eq-division_2">935 \amp= 30 \times 30 + 35</mrow>
       <mrow xml:id="eq-division_3">35 \amp= 30 \times 1 + 5</mrow>
-    </mdn>
+    </md>
     We arrive at the final answer by repeated substitution for the remainders starting with <xref ref="eq-division_1"/>.
     <md>
       <mrow>
@@ -111,11 +111,11 @@
     <solution>
       <p>
 	Write
-	<mdn>
+	<md number="yes">
 	  <mrow xml:id="eq-poly_div_1">6x^3 + 9x^2 + 3x + 5 \amp= 2x^2 \times 3x + 9x^2 + 3x + 5</mrow>
 	  <mrow xml:id="eq-poly_div_2">9x^2 + 3x + 5 \amp= 3x \times 3x + 3x + 5</mrow>
 	  <mrow xml:id="eq-poly_div_3">3x + 5 \amp= 1 \times 3x + 5.</mrow>
-	</mdn>
+	</md>
 	Starting from <xref ref="eq-poly_div_1"/>, substitute for the remainders
 	<md>
 	  <mrow>6x^3 + 9x^2 + 3x + 5 \amp = 2x^2 \times 3x + 9x^2 + 3x + 5 \amp\amp \text{Substitute}\ <xref ref="eq-poly_div_2"/></mrow>
@@ -161,25 +161,25 @@
 	<p>
 	  Use a multiple of <m>3x</m> to eliminate the leading term, <m>6x^3</m>.
 	  Rewrite <m>f(x)</m> in the form 
-	  <me>6x^3 + 9x^2 + 3x + 5 = q_1(x) \times 3x + r_1(x).</me>
+	  <md>6x^3 + 9x^2 + 3x + 5 = q_1(x) \times 3x + r_1(x).</md>
 	</p>
       </task>
       <task workspace="2in" xml:id="task-poly_div_2">
 	<p>
 	  Repeat the same process with <m>r_1(x)</m> and <m>3x</m> to obtain an expression of the form
-	  <me>r_1(x) = q_2(x) \times 3x + r_2(x).</me>
+	  <md>r_1(x) = q_2(x) \times 3x + r_2(x).</md>
 	</p>
       </task>
       <task workspace="2in" xml:id="task-poly_div_3">
 	<p>
 	  Repeat the process one last time with <m>r_2(x)</m> and <m>3x</m> to obtain an expression of the form
-	  <me>r_2(x) = q_3(x) \times 3x + r_3(x).</me>
+	  <md>r_2(x) = q_3(x) \times 3x + r_3(x).</md>
 	</p>
       </task>
       <task workspace="2in" xml:id="task-poly_div_4">
 	<p>
 	  Substitute the expression for <m>r_1(x)</m> from <xref ref="task-poly_div_2" text="local"/> into the expression
-	  <me>6x^3 + 9x^2 + 3x + 5 = q_1(x) \times 3x + r_1(x).</me>
+	  <md>6x^3 + 9x^2 + 3x + 5 = q_1(x) \times 3x + r_1(x).</md>
 	</p>
       </task>
       <task workspace="2in" xml:id="task-poly_div_5">
@@ -190,9 +190,9 @@
       <task workspace="2in" xml:id="task-poly_div_6">
 	<p>
 	  Factor <m>3x</m> from as many terms in <xref ref="task-poly_div_5" text="local"/> as possible to obtain an expression of the form
-	  <me>
+	  <md>
 	    6x^3 + 9x^2 + 3x + 5 = q(x) \times 3x + r(x),
-	  </me>
+	  </md>
 	  where <m>r(x)</m> is a number.
 	</p>
       </task>
@@ -207,9 +207,9 @@
   <remark>
     <p>
       Note that if we evaluate each of the polynomials at <m>x = 10</m>, then we find
-      <me>f(10) = 6000 + 900 + 30 + 5 = 6935</me>
+      <md>f(10) = 6000 + 900 + 30 + 5 = 6935</md>
       divided by <m>d(10) = 30</m> is
-      <me>q(10) = 200 + 30 + 1 = 231</me>
+      <md>q(10) = 200 + 30 + 1 = 231</md>
       with remainder <m>r(10) = 5</m>.
       Indeed, polynomial long division is a generalization of long division in base <m>10</m>.
     </p>
@@ -251,7 +251,7 @@
 	  <mrow>\amp \phantom{)2x^4 - 7x^3 + 5x^2 - 7x +}0</mrow>
 	</md>
 	This allows us to write
-	<me>f(x) = \left(x - \frac{1}{2}\right)\left(2x^3 - 6x^2 + 2x - 6\right).</me>
+	<md>f(x) = \left(x - \frac{1}{2}\right)\left(2x^3 - 6x^2 + 2x - 6\right).</md>
       </p>
       <p>
 	Since <m>f(3) = 0</m> and <m>3 - 1/2 \neq 0</m>, we conclude that <m>x - 3</m> divides <m>2x^3 - 6x^2 + 2x - 6</m>.
@@ -287,14 +287,14 @@
 	<p>
 	  Divide <m>f(x)</m> by the polynomial <m>x - 1/2</m>.
 	  Write <m>f</m> in the form
-	  <me>f(x) = \left(x - \frac{1}{2}\right)q_1(x).</me>
+	  <md>f(x) = \left(x - \frac{1}{2}\right)q_1(x).</md>
 	</p>
       </task>
       <task workspace="2in">
 	<p>
 	  Divide <m>q_1(x)</m> by the polynomial <m>x - 3</m>.
 	  Write <m>f</m> in the form
-	  <me>f(x) = \left(x - \frac{1}{2}\right)(x - 3)q_2(x)</me>.
+	  <md>f(x) = \left(x - \frac{1}{2}\right)(x - 3)q_2(x)</md>.
 	</p>
       </task>
       <task workspace="2in">

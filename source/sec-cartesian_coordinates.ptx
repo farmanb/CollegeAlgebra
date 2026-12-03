@@ -75,7 +75,7 @@
 	<p>
 	  An <term>ordered pair</term>, <m>(x,y)</m>, is the data of two real numbers.
 	  The collection of all ordered pairs of real numbers is 
-	  <me>\R^2 = \left\{(x,y) \;\middle\vert\; x,y \in \R\right\}.</me>
+	  <md>\R^2 = \left\{(x,y) \;\middle\vert\; x,y \in \R\right\}.</md>
 	</p>
       </statement>
     </definition>

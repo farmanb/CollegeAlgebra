@@ -110,7 +110,7 @@
 		  <h>Increasing</h>
 		</idx>
 		on the interval <m>[a,b]</m> if for every <m>a \leq x_1 \lt x_2 \leq b</m>,
-		<me>f(x_1) \lt f(x_2).</me>
+		<md>f(x_1) \lt f(x_2).</md>
 	      </p>
 	    </li>
 	    <li>
@@ -121,7 +121,7 @@
 		  <h>Decreasing</h>
 		</idx>
 		on the interval <m>[a,b]</m> if for every <m>a \leq x_1 \lt x_2 \leq b</m>,
-		<me>f(x_2) \lt f(x_1).</me>
+		<md>f(x_2) \lt f(x_1).</md>
 	      </p>
 	    </li>
 	  </ul>
@@ -375,9 +375,9 @@
     <p>
       While we cannot pinpoint exactly how fast the car was moving at any given time, we can use this data to give a rough estimate for the speed of the car over a period of time.
       If we wanted to estimate the speed of the car over the two hour period from 3:00 PM until 5:00 PM, we could take the distance traveled
-      <me>270 - 165 = 105\ \text{miles}</me>
+      <md>270 - 165 = 105\ \text{miles}</md>
       and divide it by the number of hours traveled to obtain
-      <me>\frac{105\ \text{miles}}{2\ \text{hours}} = 52.5\ \frac{\text{miles}}{\text{hours}}.</me>
+      <md>\frac{105\ \text{miles}}{2\ \text{hours}} = 52.5\ \frac{\text{miles}}{\text{hours}}.</md>
       This represents the <em>average</em> speed of the car during this period of time.
       This idea generalizes to arbitrary functions naturally.
     </p>
@@ -393,7 +393,7 @@
 	    <h>Average Rate of Change</h>
 	  </idx>
 	  of <m>f</m> on the interval <m>[a,b]</m> is
-	  <me>\frac{f(b) - f(a)}{b-a}.</me>
+	  <md>\frac{f(b) - f(a)}{b-a}.</md>
 	</p>
       </statement>
     </definition>
@@ -426,9 +426,9 @@
 	<solution>
 	  <p>
 	    Using <xref ref="def-average_rate_of_change" text="title"/>, the average rate of change on the interval <m>[0,1]</m> is
-	    <me>
+	    <md>
 	      \frac{h(1) - h(0)}{1 - 0} = \frac{1 - 0}{1 - 0} = 1.
-	    </me>
+	    </md>
 	    This tells us the object is moving up at an average rate of 1 meter per second.
 	  </p>
 	</solution>
@@ -444,9 +444,9 @@
 	<solution>
 	  <p>
 	    Using <xref ref="def-average_rate_of_change" text="title"/>, the average rate of change on the interval <m>[0,1]</m> is
-	    <me>
+	    <md>
 	      \frac{h(2) - h(1)}{2 - 1} = \frac{0 - 1}{2 - 1} = \frac{-1}{1} = -1
-	    </me>
+	    </md>
 	    This tells us the object is falling back at an average rate of 1 meter per second.
 	  </p>
 	</solution>
@@ -461,9 +461,9 @@
 	<solution>
 	  <p>
 	    Using <xref ref="def-average_rate_of_change" text="title"/>, the average rate of change on the interval <m>[0,1]</m> is
-	    <me>
+	    <md>
 	      \frac{f(2) - f(0)}{2 - 0} = \frac{0 - 0}{2 - 0} = 0.
-	    </me>
+	    </md>
 	    We can interpret this as saying the object climbs and falls at the same speed.
 	  </p>
 	</solution>

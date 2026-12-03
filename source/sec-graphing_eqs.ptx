@@ -39,10 +39,10 @@
       <p>
 	Consider the equation <m>y = 2x - 2</m>.
 	The ordered pair <m>(1,0)</m> is a solution to this equation because
-	<me>0 = 2(1) - 2 = 2 - 2</me>
+	<md>0 = 2(1) - 2 = 2 - 2</md>
 	is a true statement.
 	The ordered pair <m>(3,5)</m> is <alert>not</alert> a solution to this equation because
-	<me>5 = 2(3) - 2 = 6 - 2 = 4</me>
+	<md>5 = 2(3) - 2 = 6 - 2 = 4</md>
 	is a false statement.
       </p>
     </example>
@@ -182,7 +182,7 @@
     <title>Horizontal Lines</title>
     <p>
       The equation
-      <me>y = a</me>
+      <md>y = a</md>
       where <m>a</m> is a constant has solutions of the form <m>\left(x, a\right)</m>, where <m>x</m> is allowed to be <em>any</em> real number.
       The graph of this equation is a horizontal line.
     </p>
@@ -284,7 +284,7 @@
     <title>Vertical Lines</title>
     <p>
       The equation
-      <me>x = a</me>
+      <md>x = a</md>
       where <m>a</m> is a constant has solutions of the form <m>\left(a, y\right)</m>, where <m>y</m> is allowed to be <em>any</em> real number.
       The graph of this equation is a vertical line.
     </p>

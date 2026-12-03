@@ -8,7 +8,7 @@
     <p>
       Assume <m>A, B \subseteq \R</m> and <m>f \colon A \to B</m> is a function with inverse <m>f^{-1} \colon B \to A</m>.
       In order to visualize the inverse of a function, it is helpful to recall from <xref ref="def-graph_function"/> that the graph of <m>f</m> is the set of points
-      <me>\left\{\left(x, f(x)\right) \;\middle\vert\; x \in A\right\}</me>
+      <md>\left\{\left(x, f(x)\right) \;\middle\vert\; x \in A\right\}</md>
       in the Cartesian plane.
     </p>
     <p>
@@ -31,7 +31,7 @@
       Using the <xref ref="def-2_midpoint" text="title"/>, we can exploit this relationship to describe symmetry between the graph of <m>f</m> and the graph of <m>f^{-1}</m> as follows.
       Each <m>a \in A</m> corresponds to a point <m>(a,f(a))</m> on the graph of <m>f</m> and a point <m>(f(a),a)</m> on the graph of <m>f^{-1}</m>.
       The midpoint of the line that connects these two points has coordinates
-      <me>x = \frac{a + f(a)}{2} \quad\text{and}\quad y = \frac{f(a) + a}{2}.</me>
+      <md>x = \frac{a + f(a)}{2} \quad\text{and}\quad y = \frac{f(a) + a}{2}.</md>
       Since the <m>x</m>- and <m>y</m>-coordinates are the same, the midpoint lies on the line <m>y = x</m>.
       This says that if we were to plot <m>f</m>and <m>f^{-1}</m> together, the image would have symmetry about the line <m>y = x</m>.
       This allows us to conclude the following.
@@ -56,7 +56,7 @@
 	<p>
 	  Assume <m>A, B \subseteq \R</m>.
 	  A function <m>f \colon A \to B</m> is invertible if and only if the graph
-	  <me>\left\{(f(x), x) \;\middle\vert\; x \in A\right\}</me>
+	  <md>\left\{(f(x), x) \;\middle\vert\; x \in A\right\}</md>
 	  represents a function.
 	</p>
       </statement>
@@ -65,9 +65,9 @@
       We can improve <xref ref="thm-invertible_iff_function"/> significantly with a few key observations.
       Recall that we can test whether a graph represents a function using <xref ref="thm-vertical_line_test" text="title"/>.
       The graph of the vertical line <m>x = a</m>, where <m>a</m> is a constant, is the set of points
-      <me>\left\{(a,t) \;\middle\vert\; t \in \R\right\}.</me>
+      <md>\left\{(a,t) \;\middle\vert\; t \in \R\right\}.</md>
       Reflecting this graph across the line <m>y = x</m> interchanges the two coordinates, so we can express the resulting graph as the set
-      <me>\left\{(t,a) \;\middle\vert\; t \in \R\right\}.</me>
+      <md>\left\{(t,a) \;\middle\vert\; t \in \R\right\}.</md>
       As the <m>y</m>-coordinate is fixed and the <m>x</m>-coordinate is allowed to vary, we can recognize this as the horizontal line <m>y = a</m>.
       This provides a geometric condition for invertibility that depends only on the graph of the original function <m>f</m>.
     </p>
@@ -103,9 +103,9 @@
     <!-- </figure> -->
     <!-- <p> -->
     <!--   The graph of a vertical line <m>x = a</m>, where <m>a</m> is a constant, is the set of points -->
-    <!--   <me>\left\{(a,t) \;\middle\vert\; t \in \R\right\}.</me> -->
+    <!--   <md>\left\{(a,t) \;\middle\vert\; t \in \R\right\}.</md> -->
     <!--   Reflecting this graph across the line <m>y = x</m> interchanges the two coordinates, so we can express the resulting graph as the set -->
-    <!--   <me>\left\{(t,a) \;\middle\vert\; t \in \R\right\}.</me> -->
+    <!--   <md>\left\{(t,a) \;\middle\vert\; t \in \R\right\}.</md> -->
     <!--   As the <m>y</m>-coordinate is fixed and the <m>x</m>-coordinate is allowed to vary, we can recognize this as the horizontal line <m>y = a</m>. -->
     <!-- </p> -->
     <!-- <p> -->
