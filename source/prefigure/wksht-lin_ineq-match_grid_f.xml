@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-5.3,-5.3,5.3,5.3]">
+    <polygon points="[(-5,5),(-5,-5),(-1,-5),(-1,5)]" fill="blue" fill-opacity="0.75" stroke="none"/>
+    <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" xlabel="x" ylabel="y" hlabels="(-5,1,5)" vlabels="(-5,1,5)" hticks="(-5,1,5)" vticks="(-5,1,5)" tick-size="(3,3)"/>
+    <line p1="(-1,5)" p2="(-1,-5)" stroke="blue" thickness="2"/>
+  </coordinates>
+</diagram>

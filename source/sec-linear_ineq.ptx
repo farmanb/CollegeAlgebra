@@ -92,9 +92,21 @@
 	<figure xml:id="fig-2x_3y_lt_5">
 	  <caption>The graph of the linear inequality <m>2x + 3y \lt 5</m>.</caption>
 	  <image xml:id="img-2x_3y_lt_5">
-	    <latex-image label="tikz-2x_3y_lt_5">
-	      <xi:include parse="text" href="tex/2x_3y_lt_5.tex"/>
-	    </latex-image>
+	    <shortdescription>A dashed line with the region below it shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>2x + 3y \lt 5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The boundary is the dashed line <m>2x + 3y = 5</m>, which passes through <m>(-5, 5)</m> and <m>(5, -\frac{5}{3})</m> and crosses the <m>y</m>-axis at <m>\left(0, \frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region below the line is shaded, and the line is dashed because points on it are not solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-2x_3y_lt_5">
+	      <xi:include href="prefigure/2x_3y_lt_5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -122,9 +134,21 @@
 	<figure xml:id="fig-2x_3y_leq_5">
 	  <caption>The graph of the linear inequality <m>2x + 3y \leq 5</m>.</caption>
 	  <image xml:id="img-2x_3y_leq_5">
-	    <latex-image label="tikz-2x_3y_leq_5">
-	      <xi:include parse="text" href="tex/2x_3y_leq_5.tex"/>
-	    </latex-image>
+	    <shortdescription>A solid line with the region below it shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>2x + 3y \leq 5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The boundary is the solid line <m>2x + 3y = 5</m>, which passes through <m>(-5, 5)</m> and <m>(5, -\frac{5}{3})</m> and crosses the <m>y</m>-axis at <m>\left(0, \frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region below the line is shaded, and the line is solid because points on it are solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-2x_3y_leq_5">
+	      <xi:include href="prefigure/2x_3y_leq_5.xml"/>
+	    </prefigure>
 	  </image>
 	  
 	</figure>
@@ -153,9 +177,21 @@
 	<figure xml:id="fig-2x_3y_gt_-5">
 	  <caption>The graph of the linear inequality <m>2x + 3y \gt -5</m>.</caption>
 	  <image xml:id="img-2x_3y_gt_-5">
-	    <latex-image label="tikz-2x_3y_gt_-5">
-	      <xi:include parse="text" href="tex/2x_3y_gt_-5.tex"/>
-	    </latex-image>
+	    <shortdescription>A dashed line with the region above it shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>2x + 3y \gt -5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The boundary is the dashed line <m>2x + 3y = -5</m>, which passes through <m>\left(-5, \frac{5}{3}\right)</m> and <m>(5, -5)</m> and crosses the <m>y</m>-axis at <m>\left(0, -\frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region above the line is shaded, and the line is dashed because points on it are not solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-2x_3y_gt_-5">
+	      <xi:include href="prefigure/2x_3y_gt_-5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -184,9 +220,21 @@
 	  <caption>The graph of the linear inequality <m>2x + 3y \geq -5</m>.</caption>
 
 	  <image xml:id="img-2x_3y_geq_-5">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/2x_3y_geq_-5.tex"/>
-	    </latex-image>
+	    <shortdescription>A solid line with the region above it shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>2x + 3y \geq -5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The boundary is the solid line <m>2x + 3y = -5</m>, which passes through <m>\left(-5, \frac{5}{3}\right)</m> and <m>(5, -5)</m> and crosses the <m>y</m>-axis at <m>\left(0, -\frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region above the line is shaded, and the line is solid because points on it are solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-2x_3y_geq_-5">
+	      <xi:include href="prefigure/2x_3y_geq_-5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -201,9 +249,10 @@
 	      Graph the linear inequality <m>2x + 3y \lt 5</m>
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_1">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -214,9 +263,10 @@
 	      Graph the linear inequality <m>2x + 3y \leq 5</m>
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_2">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -228,9 +278,10 @@
 	      Graph the linear inequality <m>2x + 3y \gt -5</m>
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_3">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -241,9 +292,10 @@
 	      Graph the linear inequality <m>2x + 3y \geq -5</m>
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_4">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -294,9 +346,21 @@
     <figure xml:id="fig-abs_val_two_sol">
       <caption>The distance between <m>d</m> and the origin, and between <m>-d</m> and the origin.</caption>
       <image xml:id="img-abs_val_two_sol">
-	<latex-image label="tikz-abs_val_two_sol">
-	  <xi:include parse="text" href="tex/abs_val_two_sol.tex"/>
-	</latex-image>
+        <shortdescription>A number line with a number and its opposite marked at equal distances on either side of 0.</shortdescription>
+        <description>
+          <p>
+            A horizontal number line has arrows at both ends and tick marks at <m>-d</m>, <m>0</m>, and <m>d</m>.
+          </p>
+          <p>
+            The segment from <m>-d</m> to <m>d</m> is drawn in blue.
+          </p>
+          <p>
+            A brace above the segment from <m>-d</m> to <m>0</m> and a second brace above the segment from <m>0</m> to <m>d</m> are each labeled <m>\abs{d}</m>, which shows that both <m>-d</m> and <m>d</m> are <m>\abs{d}</m> units from the origin.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-abs_val_two_sol">
+          <xi:include href="prefigure/abs_val_two_sol.xml"/>
+        </prefigure>
       </image>
     </figure>
     
@@ -359,9 +423,21 @@
 	<figure xml:id="fig-abs_2x_3y_lt_5">
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \lt 5</m>.</caption>
 	  <image xml:id="img-abs_2x_3y_lt_5">
-	    <latex-image label="tikz-abs_2x_3y_lt_5">
-	      <xi:include parse="text" href="tex/abs_2x_3y_lt_5.tex"/>
-	    </latex-image>
+	    <shortdescription>Two parallel dashed lines with the region between them shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>\abs{2x + 3y} \lt 5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The two boundary lines are dashed and parallel, namely <m>2x + 3y = -5</m> through <m>\left(-5, \frac{5}{3}\right)</m> and <m>(5, -5)</m>, and <m>2x + 3y = 5</m> through <m>(-5, 5)</m> and <m>\left(5, -\frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region between the two lines is shaded, and the lines are dashed because points on them are not solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-abs_2x_3y_lt_5">
+	      <xi:include href="prefigure/abs_2x_3y_lt_5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -387,9 +463,21 @@
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \leq 5</m>.</caption>
 
 	  <image>
-	    <latex-image>
-	      <xi:include parse="text" href="tex/abs_2x_3y_leq_5.tex"/>
-	    </latex-image>
+	    <shortdescription>Two parallel solid lines with the region between them shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>\abs{2x + 3y} \leq 5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The two boundary lines are solid and parallel, namely <m>2x + 3y = -5</m> through <m>\left(-5, \frac{5}{3}\right)</m> and <m>(5, -5)</m>, and <m>2x + 3y = 5</m> through <m>(-5, 5)</m> and <m>\left(5, -\frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region between the two lines is shaded, and the lines are solid because points on them are solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-abs_2x_3y_leq_5">
+	      <xi:include href="prefigure/abs_2x_3y_leq_5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -419,9 +507,24 @@
 	<figure xml:id="fig-abs_2x_3y_gt_5">
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \gt 5</m>.</caption>
 	  <image xml:id="img-abs_2x_3y_gt_5">
-	    <latex-image label="tikz-abs_2x_3y_gt_5">
-	      <xi:include parse="text" href="tex/abs_2x_3y_gt_5.tex"/>
-	    </latex-image>
+	    <shortdescription>Two parallel dashed lines with the regions above the upper line and below the lower line shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>\abs{2x + 3y} \gt 5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The two boundary lines are dashed and parallel, namely <m>2x + 3y = -5</m> through <m>\left(-5, \frac{5}{3}\right)</m> and <m>(5, -5)</m>, and <m>2x + 3y = 5</m> through <m>(-5, 5)</m> and <m>\left(5, -\frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region above the upper line and the region below the lower line are shaded, and the region between the lines is not shaded.
+	      </p>
+	      <p>
+	        The lines are dashed because points on them are not solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-abs_2x_3y_gt_5">
+	      <xi:include href="prefigure/abs_2x_3y_gt_5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -447,9 +550,24 @@
 	<figure xml:id="fig-abs_2x_3y_geq_5">
 	  <caption>The graph of the linear absolute value inequality <m>\abs{2x + 3y} \geq 5</m>.</caption>
 	  <image xml:id="img-abs_2x_3y_geq_5">
-	    <latex-image label="tikz-abs_2x_3y_geq_5">
-	      <xi:include parse="text" href="tex/abs_2x_3y_geq_5.tex"/>
-	    </latex-image>
+	    <shortdescription>Two parallel solid lines with the regions above the upper line and below the lower line shaded.</shortdescription>
+	    <description>
+	      <p>
+	        The graph of <m>\abs{2x + 3y} \geq 5</m> is drawn on a coordinate grid from -5 to 5 on both axes.
+	      </p>
+	      <p>
+	        The two boundary lines are solid and parallel, namely <m>2x + 3y = -5</m> through <m>\left(-5, \frac{5}{3}\right)</m> and <m>(5, -5)</m>, and <m>2x + 3y = 5</m> through <m>(-5, 5)</m> and <m>\left(5, -\frac{5}{3}\right)</m>.
+	      </p>
+	      <p>
+	        The region above the upper line and the region below the lower line are shaded, and the region between the lines is not shaded.
+	      </p>
+	      <p>
+	        The lines are solid because points on them are solutions.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-abs_2x_3y_geq_5">
+	      <xi:include href="prefigure/abs_2x_3y_geq_5.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -464,9 +582,10 @@
 	      Graph the linear absolute value inequality <m>\abs{2x + 3y} \lt 5</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_5">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -477,9 +596,10 @@
 	      Graph the linear absolute value inequality <m>\abs{2x + 3y} \leq 5</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_6">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -492,9 +612,10 @@
 	      Graph the linear absolute value inequality <m>\abs{2x + 3y} \gt 5</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_7">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -506,9 +627,10 @@
 	      Graph the linear absolute value inequality <m>\abs{2x + 3y} \geq 5</m>.
 	    </p>
 	    <image width="50%">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	      <shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-sec_blank_8">
+	        <xi:include href="prefigure/5_5_grid.xml"/>
+	      </prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -565,41 +687,95 @@
 	<sbsgroup>
 	  <sidebyside>
 	    <image xml:id="img-lin_ineq-match_grid_e">
-	      <latex-image label="tikz-lin_ineq-match_grid_e">
-		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_e.tex"/>
-	      </latex-image>
+	      <shortdescription>A dashed horizontal line with the region above it shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a dashed horizontal boundary line at <m>y = 1</m>.
+	        </p>
+	        <p>
+	          The region above the line is shaded, and the region below the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-lin_ineq-match_grid_e">
+	        <xi:include href="prefigure/wksht-lin_ineq-match_grid_e.xml"/>
+	      </prefigure>
 	    </image> 
 
 	    <image xml:id="img-lin_ineq-match_grid_a">
-	      <latex-image label="tikz-lin_ineq-match_grid_a">
-		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_a.tex"/>
-	      </latex-image>
+	      <shortdescription>A dashed line sloping downward with the region to its upper right shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a dashed boundary line through <m>(-2, 5)</m> and <m>\left(\frac{14}{3}, -5\right)</m>, which crosses the <m>y</m>-axis at <m>(0, 2)</m> and has slope <m>-\frac{3}{2}</m>.
+	        </p>
+	        <p>
+	          The region on the side of the line containing the origin is not shaded, and the region on the opposite side, above and to the right of the line, is shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-lin_ineq-match_grid_a">
+	        <xi:include href="prefigure/wksht-lin_ineq-match_grid_a.xml"/>
+	      </prefigure>
 	    </image>
 
 	    <image xml:id="img-lin_ineq-match_grid_d">
-	      <latex-image label="tikz-lin_ineq-match_grid_d">
-		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_d.tex"/>
-	      </latex-image>
+	      <shortdescription>A solid line sloping downward with the region above it shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a solid boundary line through <m>\left(-5, \frac{4}{3}\right)</m> and <m>(4.5, -5)</m>, which crosses the <m>y</m>-axis at <m>(0, -2)</m> and has slope <m>-\frac{2}{3}</m>.
+	        </p>
+	        <p>
+	          The region above and to the right of the line is shaded, and the region below and to the left of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-lin_ineq-match_grid_d">
+	        <xi:include href="prefigure/wksht-lin_ineq-match_grid_d.xml"/>
+	      </prefigure>
 	    </image>
 	  </sidebyside>
 
 	  <sidebyside>
 	    <image xml:id="img-lin_ineq-match_grid_f">
-	      <latex-image label="tikz-lin_ineq-match_grid_f">
-		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_f.tex"/>
-	      </latex-image>
+	      <shortdescription>A solid vertical line with the region to its left shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a solid vertical boundary line at <m>x = -1</m>.
+	        </p>
+	        <p>
+	          The region to the left of the line is shaded, and the region to the right of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-lin_ineq-match_grid_f">
+	        <xi:include href="prefigure/wksht-lin_ineq-match_grid_f.xml"/>
+	      </prefigure>
 	    </image>
 
 	    <image xml:id="img-lin_ineq-match_grid_b">
-	      <latex-image label="tikz-lin_ineq-match_grid_b">
-		<xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_b.tex"/>
-	      </latex-image>
+	      <shortdescription>A solid line sloping upward with the region to its lower right shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a solid boundary line through <m>\left(-\frac{14}{3}, -5\right)</m> and <m>(2, 5)</m>, which crosses the <m>y</m>-axis at <m>(0, 2)</m> and has slope <m>\frac{3}{2}</m>.
+	        </p>
+	        <p>
+	          The region below and to the right of the line is shaded, and the region above and to the left of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-lin_ineq-match_grid_b">
+	        <xi:include href="prefigure/wksht-lin_ineq-match_grid_b.xml"/>
+	      </prefigure>
 	    </image>
 	    
 	    <image xml:id="img-lin_ineq-match_grid_c">
-	      <latex-image label="tikz-lin_ineq-match_grid_c">x
-	      <xi:include parse="text" href="./tex/wksht-lin_ineq-match_grid_c.tex"/>
-	      </latex-image>
+	      <shortdescription>A dashed line sloping upward with the region above it shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a dashed boundary line through <m>(-4.5, -5)</m> and <m>\left(5, \frac{4}{3}\right)</m>, which crosses the <m>y</m>-axis at <m>(0, -2)</m> and has slope <m>\frac{2}{3}</m>.
+	        </p>
+	        <p>
+	          The region above and to the left of the line is shaded, and the region below and to the right of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-lin_ineq-match_grid_c">
+	        <xi:include href="prefigure/wksht-lin_ineq-match_grid_c.xml"/>
+	      </prefigure>
 	    </image>
 	  </sidebyside>
 	</sbsgroup>

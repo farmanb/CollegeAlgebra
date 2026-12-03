@@ -18,9 +18,10 @@
 	  Sketch graph of the linear inequality <m>5x - 2y \lt 10</m>.
 	</p>
 	<image>
-	  <latex-image >
-	    <xi:include parse="text" href="../tex/10_10_grid.tex" />
-	  </latex-image>
+	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_1">
+	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	  </prefigure>
 	</image>
       </statement>
     </exercise>
@@ -33,9 +34,10 @@
 	  Sketch graph of the linear inequality <m>5x - 2y \geq 10</m>.
 	</p>
 	<image>
-	  <latex-image >
-	    <xi:include parse="text" href="../tex/10_10_grid.tex" />
-	  </latex-image>
+	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_2">
+	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	  </prefigure>
 	</image>
       </statement>
     </exercise>
@@ -71,41 +73,95 @@
 	<sbsgroup>
 	  <sidebyside>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="../tex/wksht-lin_ineq-match_grid_e.tex"/>
-	      </latex-image>
+	      <shortdescription>A dashed horizontal line with the region above it shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a dashed horizontal boundary line at <m>y = 1</m>.
+	        </p>
+	        <p>
+	          The region above the line is shaded, and the region below the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_match_e">
+	        <xi:include href="../prefigure/wksht-lin_ineq-match_grid_e.xml"/>
+	      </prefigure>
 	    </image> 
 
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="../tex/wksht-lin_ineq-match_grid_a.tex"/>
-	      </latex-image>
+	      <shortdescription>A dashed line sloping downward with the region to its upper right shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a dashed boundary line through <m>(-2, 5)</m> and <m>\left(\frac{14}{3}, -5\right)</m>, which crosses the <m>y</m>-axis at <m>(0, 2)</m> and has slope <m>-\frac{3}{2}</m>.
+	        </p>
+	        <p>
+	          The region on the side of the line containing the origin is not shaded, and the region on the opposite side, above and to the right of the line, is shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_match_a">
+	        <xi:include href="../prefigure/wksht-lin_ineq-match_grid_a.xml"/>
+	      </prefigure>
 	    </image>
 
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="../tex/wksht-lin_ineq-match_grid_d.tex"/>
-	      </latex-image>
+	      <shortdescription>A solid line sloping downward with the region above it shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a solid boundary line through <m>\left(-5, \frac{4}{3}\right)</m> and <m>(4.5, -5)</m>, which crosses the <m>y</m>-axis at <m>(0, -2)</m> and has slope <m>-\frac{2}{3}</m>.
+	        </p>
+	        <p>
+	          The region above and to the right of the line is shaded, and the region below and to the left of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_match_d">
+	        <xi:include href="../prefigure/wksht-lin_ineq-match_grid_d.xml"/>
+	      </prefigure>
 	    </image>
 	  </sidebyside>
 
 	  <sidebyside>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="../tex/wksht-lin_ineq-match_grid_f.tex"/>
-	      </latex-image>
+	      <shortdescription>A solid vertical line with the region to its left shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a solid vertical boundary line at <m>x = -1</m>.
+	        </p>
+	        <p>
+	          The region to the left of the line is shaded, and the region to the right of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_match_f">
+	        <xi:include href="../prefigure/wksht-lin_ineq-match_grid_f.xml"/>
+	      </prefigure>
 	    </image>
 
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="../tex/wksht-lin_ineq-match_grid_b.tex"/>
-	      </latex-image>
+	      <shortdescription>A solid line sloping upward with the region to its lower right shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a solid boundary line through <m>\left(-\frac{14}{3}, -5\right)</m> and <m>(2, 5)</m>, which crosses the <m>y</m>-axis at <m>(0, 2)</m> and has slope <m>\frac{3}{2}</m>.
+	        </p>
+	        <p>
+	          The region below and to the right of the line is shaded, and the region above and to the left of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_match_b">
+	        <xi:include href="../prefigure/wksht-lin_ineq-match_grid_b.xml"/>
+	      </prefigure>
 	    </image>
 	    
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="../tex/wksht-lin_ineq-match_grid_c.tex"/>
-	      </latex-image>
+	      <shortdescription>A dashed line sloping upward with the region above it shaded.</shortdescription>
+	      <description>
+	        <p>
+	          A coordinate grid from -5 to 5 on both axes shows a dashed boundary line through <m>(-4.5, -5)</m> and <m>\left(5, \frac{4}{3}\right)</m>, which crosses the <m>y</m>-axis at <m>(0, -2)</m> and has slope <m>\frac{2}{3}</m>.
+	        </p>
+	        <p>
+	          The region above and to the left of the line is shaded, and the region below and to the right of the line is not shaded.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_match_c">
+	        <xi:include href="../prefigure/wksht-lin_ineq-match_grid_c.xml"/>
+	      </prefigure>
 	    </image>
 	  </sidebyside>
 	</sbsgroup>
@@ -120,9 +176,10 @@
 	  Graph the linear absolute value inequality <m>\abs{5x - 2y} \leq 10</m>
 	</p>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/10_10_grid.tex" />
-	  </latex-image>
+	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_3">
+	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	  </prefigure>
 	</image>
       </statement>
     </exercise>
@@ -135,9 +192,10 @@
 	  Graph the linear absolute value inequality <m>\abs{6x - 8y} > 12</m>.
 	</p>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/10_10_grid.tex" />
-	  </latex-image>
+	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_4">
+	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	  </prefigure>
 	</image>
       </statement>
     </exercise>
