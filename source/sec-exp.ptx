@@ -229,13 +229,13 @@
 	<sbsgroup>
 	  <sidebyside>
 	    <image width="50%" xml:id="img-exp_x_minus_2">
-	      <shortdescription>A rising exponential curve that crosses the y-axis well below the marked point (0, 1).</shortdescription>
+	      <shortdescription>A rising exponential curve that crosses the y-axis below the marked point (0, 1).</shortdescription>
 	      <description>
 	        <p>
 	          The curve lies above the <m>x</m>-axis and comes very close to it on the left.
 	        </p>
 	        <p>
-	          It rises from left to right, crossing the <m>y</m>-axis at a height of about <m>0.14</m>, which is well below the marked and labelled point <m>(0, 1)</m>, and reaches a height of <m>1</m> at <m>x = 2</m>.
+	          It rises from left to right, crossing the <m>y</m>-axis below the marked and labelled point <m>(0, 1)</m>, and reaches a height of <m>1</m> at <m>x = 2</m>.
 	        </p>
 	        <p>
 	          It leaves the top of the grid between <m>x = 3</m> and <m>x = 4</m>.
@@ -252,7 +252,7 @@
 	          The curve lies above the <m>x</m>-axis and comes very close to it on the left.
 	        </p>
 	        <p>
-	          It rises from left to right and crosses the <m>y</m>-axis at a height of <m>2</m>, which is above the marked and labelled point <m>(0, 1)</m>.
+	          It rises from left to right and crosses the <m>y</m>-axis above the marked and labelled point <m>(0, 1)</m>.
 	        </p>
 	        <p>
 	          It leaves the top of the grid before <m>x = 1</m>.
