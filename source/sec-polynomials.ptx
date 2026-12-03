@@ -332,7 +332,7 @@
     <worksheet component="notes">
       <title/>
       <page>
-	<example>
+	<example xml:id="example-rational_root-notes">
 	  <title>Finding Roots of Polynomials</title>
 	  <task workspace="1in">
 	    <p>

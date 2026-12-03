@@ -279,7 +279,7 @@
     <example>
       <introduction>
 	<p>
-	  As we saw in <xref ref="example-rational_root"/>, the polynomial <m>f(x) = 2x^4 - 7x^3 + 5x^2 - 7x + 3</m> has a root at <m>x = 1/2</m> and at <m>x = 3</m>.
+	  As we saw in <xref ref="example-rational_root-notes"/>, the polynomial <m>f(x) = 2x^4 - 7x^3 + 5x^2 - 7x + 3</m> has a root at <m>x = 1/2</m> and at <m>x = 3</m>.
 	  Use polynomial division to factor <m>f</m> completely.
 	</p>
       </introduction>
