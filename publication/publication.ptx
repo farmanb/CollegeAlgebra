@@ -32,8 +32,8 @@
   <!-- <source  private-solutions="solutions.ptx"> -->
   <source>
     <directories generated="../generated-assets" />
-    <version include="web"/>
-    <!-- <version include="print"/> -->
+    <!-- "animation" marks content that only works online; publication/print.ptx includes "print" in its place. -->
+    <version include="web animation"/>
     <!-- Set which marked elements are included in this version: -->
     <!-- See
     https://pretextbook.org/doc/guide/html/publication-file-source.html#publication-file-source-version -->

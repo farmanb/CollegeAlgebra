@@ -324,7 +324,7 @@
       Note the rotation does not change the shape of the graph, so the distance from the marked point to the origin stays the same.
     </p>
 
-    <figure component="web" xml:id="fig-rotation_cubic_animation">
+    <figure component="animation" xml:id="fig-rotation_cubic_animation">
       <caption>Rotation of <m>y = x^3</m> 180 degrees counter-clockwise</caption>
       <image xml:id="img-rotation_cubic_animation" source="images/origin_symmetry.gif">
         <shortdescription>An animation of the graph of y = x^3 rotating 180 degrees counter-clockwise about the origin.</shortdescription>
@@ -341,6 +341,52 @@
           </p>
         </description>
       </image>
+    </figure>
+
+    <figure component="print" xml:id="fig-rotation_cubic_stills">
+      <caption>Rotation of <m>y = x^3</m> 180 degrees counter-clockwise</caption>
+      <sbsgroup widths="31% 31% 31%">
+	<sidebyside>
+	  <figure>
+	    <caption><m>0^\circ</m></caption>
+	    <image source="images/origin_symmetry-000.png">
+	      <shortdescription>The graph of y = x^3 with the origin labeled and the point (1, 1) marked.</shortdescription>
+	    </image>
+	  </figure>
+	  <figure>
+	    <caption><m>36^\circ</m></caption>
+	    <image source="images/origin_symmetry-036.png">
+	      <shortdescription>The graph of y = x^3 rotated 36 degrees counter-clockwise, with a dashed arc tracing the marked point.</shortdescription>
+	    </image>
+	  </figure>
+	  <figure>
+	    <caption><m>72^\circ</m></caption>
+	    <image source="images/origin_symmetry-072.png">
+	      <shortdescription>The graph of y = x^3 rotated 72 degrees counter-clockwise, with a dashed arc tracing the marked point.</shortdescription>
+	    </image>
+	  </figure>
+	</sidebyside>
+	<sidebyside>
+	  <figure>
+	    <caption><m>108^\circ</m></caption>
+	    <image source="images/origin_symmetry-108.png">
+	      <shortdescription>The graph of y = x^3 rotated 108 degrees counter-clockwise, with a dashed arc tracing the marked point.</shortdescription>
+	    </image>
+	  </figure>
+	  <figure>
+	    <caption><m>144^\circ</m></caption>
+	    <image source="images/origin_symmetry-144.png">
+	      <shortdescription>The graph of y = x^3 rotated 144 degrees counter-clockwise, with a dashed arc tracing the marked point.</shortdescription>
+	    </image>
+	  </figure>
+	  <figure>
+	    <caption><m>180^\circ</m></caption>
+	    <image source="images/origin_symmetry-180.png">
+	      <shortdescription>The graph of y = x^3 rotated 180 degrees counter-clockwise about the origin, with the marked point now at (-1, -1).</shortdescription>
+	    </image>
+	  </figure>
+	</sidebyside>
+      </sbsgroup>
     </figure>
     
     <p>
