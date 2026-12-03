@@ -13,9 +13,18 @@
       <figure xml:id="fig-city">
 	<caption>The City</caption>
 	<image xml:id="img-city" width="50%">
-	  <latex-image >
-  <xi:include parse="text" href="../tex/city_map.tex"/>
-	  </latex-image>
+	  <shortdescription>A map of a city with five rows and five columns of blocks, a hotel, four marked locations, and a compass.</shortdescription>
+	  <description>
+	    <p>
+	      The map shows a five by five arrangement of square city blocks separated by streets.
+	      The block in the center is labelled <m>H</m> for the hotel.
+	      The remaining labelled blocks are 1, in the bottom row and the fourth column from the left, 2, in the second row from the top and the leftmost column, 3, in the second row from the top and the fourth column from the left, and 4, in the second row from the bottom and the second column from the left.
+	      A compass rose to the upper right of the map shows north at the top, east at the right, south at the bottom, and west at the left.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-city_map">
+	    <xi:include href="../prefigure/city_map.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </introduction>

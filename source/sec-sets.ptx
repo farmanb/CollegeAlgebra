@@ -496,25 +496,48 @@
 	  <figure xml:id="fig-finite_open_interval">
 	    <caption><m>(a,b)</m></caption>
 	    <image xml:id="img-finite-open_interval">
-	      <latex-image label="tikz-finite-open_interval">
-		<xi:include parse="text" href="tex/interval-open.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line with the open interval from a to b shaded.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the points <m>a</m> and <m>b</m> marked on it and the segment between them shaded.
+	          The point <m>a</m> is marked with an open circle, so it is not included, and the point <m>b</m> is marked with an open circle, so it is not included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-finite-open_interval">
+	        <xi:include href="prefigure/interval-open.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	  <figure xml:id="fig-left_open_ray">
 	    <caption><m>(a, \infty)</m></caption>
 	    <image xml:id="img-left_open_ray">
-	      <latex-image label="tikz-left_open_ray">
-		<xi:include parse="text" href="tex/interval-left_open_ray.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line shaded to the right of a, with an open circle at a.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the point <m>a</m> marked on it.
+	          The portion of the line to the right of <m>a</m> is shaded and the shading ends in an arrowhead, which shows that it continues without bound.
+	          The point <m>a</m> is marked with an open circle, so it is not included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-left_open_ray">
+	        <xi:include href="prefigure/interval-left_open_ray.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	  <figure xml:id="fig-right_open_ray">
 	    <caption><m>(-\infty,b)</m></caption>
 	    <image xml:id="img-right_open_ray">
-	      <latex-image label="tikz-right_open_ray">
-		<xi:include parse="text" href="tex/interval-right_open_ray.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line shaded to the left of b, with an open circle at b.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the point <m>b</m> marked on it.
+	          The portion of the line to the left of <m>b</m> is shaded and the shading ends in an arrowhead, which shows that it continues without bound.
+	          The point <m>b</m> is marked with an open circle, so it is not included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-right_open_ray">
+	        <xi:include href="prefigure/interval-right_open_ray.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
       </stack>
@@ -548,27 +571,50 @@
 	  <figure xml:id="fig-finite_closed_interval">
 	    <caption><m>[a,b]</m></caption>
 	    <image xml:id="img-finite_closed_interval">
-	      <latex-image label="tikz-finite_closed_interval">
-		<xi:include parse="text" href="tex/interval-closed.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line with the closed interval from a to b shaded.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the points <m>a</m> and <m>b</m> marked on it and the segment between them shaded.
+	          The point <m>a</m> is marked with a closed circle, so it is included, and the point <m>b</m> is marked with a closed circle, so it is included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-finite_closed_interval">
+	        <xi:include href="prefigure/interval-closed.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 
 	  <figure xml:id="fig-left_closed_ray">
 	    <caption><m>[a,\infty)</m></caption>
 	    <image xml:id="img-left_closed_ray">
-	      <latex-image label="tikz-left_closed_ray">
-		<xi:include parse="text" href="tex/interval-left_closed_ray.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line shaded to the right of a, with a closed circle at a.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the point <m>a</m> marked on it.
+	          The portion of the line to the right of <m>a</m> is shaded and the shading ends in an arrowhead, which shows that it continues without bound.
+	          The point <m>a</m> is marked with a closed circle, so it is included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-left_closed_ray">
+	        <xi:include href="prefigure/interval-left_closed_ray.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 
 	  <figure xml:id="fig-right_closed_ray">
 	    <caption><m>(-\infty,b]</m></caption>
 	    <image xml:id="img-right_closed_ray">
-	      <latex-image label="tikz-right_closed_ray">
-		<xi:include parse="text" href="tex/interval-right_closed_ray.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line shaded to the left of b, with a closed circle at b.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the point <m>b</m> marked on it.
+	          The portion of the line to the left of <m>b</m> is shaded and the shading ends in an arrowhead, which shows that it continues without bound.
+	          The point <m>b</m> is marked with a closed circle, so it is included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-right_closed_ray">
+	        <xi:include href="prefigure/interval-right_closed_ray.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
       </stack>
@@ -600,17 +646,31 @@
 	  <figure xml:id="fig-half_open_left">
 	    <caption><m>(a,b]</m></caption>
 	    <image xml:id="img-half_open_left">
-	      <latex-image label="tikz-half_open_left">
-		<xi:include parse="text" href="tex/interval-half_open-left.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line with the interval from a to b shaded, open at a and closed at b.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the points <m>a</m> and <m>b</m> marked on it and the segment between them shaded.
+	          The point <m>a</m> is marked with an open circle, so it is not included, and the point <m>b</m> is marked with a closed circle, so it is included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-half_open_left">
+	        <xi:include href="prefigure/interval-half_open-left.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	  <figure xml:id="fig-half_open_right">
 	    <caption><m>[a,b)</m></caption>
 	    <image xml:id="img-half_open-right">
-	      <latex-image label="tikz-half_open_right">
-		<xi:include parse="text" href="tex/interval-half_open-right.tex"/>
-	      </latex-image>
+	      <shortdescription>A number line with the interval from a to b shaded, closed at a and open at b.</shortdescription>
+	      <description>
+	        <p>
+	          The picture is a number line with arrowheads at both ends, with the points <m>a</m> and <m>b</m> marked on it and the segment between them shaded.
+	          The point <m>a</m> is marked with a closed circle, so it is included, and the point <m>b</m> is marked with an open circle, so it is not included.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-half_open_right">
+	        <xi:include href="prefigure/interval-half_open-right.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
       </stack>
@@ -719,27 +779,48 @@
 	      <figure xml:id="fig-right_open_0_2">
 		<caption><m>[0,2)</m></caption>
 		<image xml:id="img-right_open_0_2">
-		  <latex-image label="tikz-right_open_0_2">
-		    <xi:include parse="text" href="tex/right_open_0_2.tex"/>
-		  </latex-image>
+		  <shortdescription>A number line with the interval from 0 to 2 shaded, closed at 0 and open at 2.</shortdescription>
+		  <description>
+		    <p>
+		      The picture is a number line with arrowheads at both ends, with the points <m>0</m> and <m>2</m> marked on it and the segment between them shaded.
+		      The point <m>0</m> is marked with a closed circle, so it is included, and the point <m>2</m> is marked with an open circle, so it is not included.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-right_open_0_2">
+		    <xi:include href="prefigure/right_open_0_2.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 
 	      <figure xml:id="fig-left_open_1_3">
 		<caption><m>(1,3]</m></caption>
 		<image xml:id="img-left_open_1_3">
-		  <latex-image label="tikz-left_open_1_3">
-		    <xi:include parse="text" href="tex/left_open_1_3.tex"/>
-		  </latex-image>
+		  <shortdescription>A number line with the interval from 1 to 3 shaded, open at 1 and closed at 3.</shortdescription>
+		  <description>
+		    <p>
+		      The picture is a number line with arrowheads at both ends, with the points <m>1</m> and <m>3</m> marked on it and the segment between them shaded.
+		      The point <m>1</m> is marked with an open circle, so it is not included, and the point <m>3</m> is marked with a closed circle, so it is included.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-left_open_1_3">
+		    <xi:include href="prefigure/left_open_1_3.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 
 	      <figure xml:id="fig-open_1_2">
 		<caption><m>(1,2)</m></caption>
 		<image xml:id="img-open_1_2">
-		  <latex-image label="tikz-open_1_2">
-		    <xi:include parse="text" href="tex/open_1_2.tex"/>
-		  </latex-image>
+		  <shortdescription>A number line with the open interval from 1 to 2 shaded.</shortdescription>
+		  <description>
+		    <p>
+		      The picture is a number line with arrowheads at both ends, with the points <m>1</m> and <m>2</m> marked on it and the segment between them shaded.
+		      The point <m>1</m> is marked with an open circle, so it is not included, and the point <m>2</m> is marked with an open circle, so it is not included.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-open_1_2">
+		    <xi:include href="prefigure/open_1_2.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	  </stack>
@@ -773,27 +854,48 @@
 	      <figure xml:id="fig-right_open_neg_1_2">
 		<caption><m>[-1,2)</m></caption>
 		<image xml:id="img-right_open_neg_1_2">
-		  <latex-image label="tikz-right_open_neg_1_2">
-		    <xi:include parse="text" href="tex/right_open_neg_1_2.tex"/>
-		  </latex-image>
+		  <shortdescription>A number line with the interval from -1 to 2 shaded, closed at -1 and open at 2.</shortdescription>
+		  <description>
+		    <p>
+		      The picture is a number line with arrowheads at both ends, with the points <m>-1</m> and <m>2</m> marked on it and the segment between them shaded.
+		      The point <m>-1</m> is marked with a closed circle, so it is included, and the point <m>2</m> is marked with an open circle, so it is not included.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-right_open_neg_1_2">
+		    <xi:include href="prefigure/right_open_neg_1_2.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 
 	      <figure xml:id="fig-left_open_1_4">
 		<caption><m>(1,4]</m></caption>
 		<image xml:id="img-left_open_1_4">
-		  <latex-image label="tikz-left_open_1_4">
-		    <xi:include parse="text" href="tex/left_open_1_4.tex"/>
-		  </latex-image>
+		  <shortdescription>A number line with the interval from 1 to 4 shaded, open at 1 and closed at 4.</shortdescription>
+		  <description>
+		    <p>
+		      The picture is a number line with arrowheads at both ends, with the points <m>1</m> and <m>4</m> marked on it and the segment between them shaded.
+		      The point <m>1</m> is marked with an open circle, so it is not included, and the point <m>4</m> is marked with a closed circle, so it is included.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-left_open_1_4">
+		    <xi:include href="prefigure/left_open_1_4.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 
 	      <figure xml:id="fig-closed_neg_1_4">
 		<caption><m>[-1,4]</m></caption>
 		<image xml:id="img-closed_neg_1_4">
-		  <latex-image label="tikz-closed_neg_1_4">
-		    <xi:include parse="text" href="tex/closed_neg_1_4.tex"/>
-		  </latex-image>
+		  <shortdescription>A number line with the closed interval from -1 to 4 shaded.</shortdescription>
+		  <description>
+		    <p>
+		      The picture is a number line with arrowheads at both ends, with the points <m>-1</m> and <m>4</m> marked on it and the segment between them shaded.
+		      The point <m>-1</m> is marked with a closed circle, so it is included, and the point <m>4</m> is marked with a closed circle, so it is included.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="tikz-closed_neg_1_4">
+		    <xi:include href="prefigure/closed_neg_1_4.xml"/>
+		  </prefigure>
 		</image>
 	      </figure>
 	  </stack>

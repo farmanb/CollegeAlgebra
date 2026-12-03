@@ -42,9 +42,17 @@
     <figure xml:id="fig-cartesian_plane">
       <caption>The Cartesian Plane</caption>
       <image xml:id="img-cartesian_plane">
-	<latex-image label="tikz-cartesian_plane">
-	  <xi:include parse="text" href="tex/quadrants.tex"/>
-	</latex-image>
+        <shortdescription>The Cartesian plane with the four quadrants labelled.</shortdescription>
+        <description>
+          <p>
+            The picture is a coordinate grid with the horizontal <m>x</m>-axis and the vertical <m>y</m>-axis, each numbered from <m>-5</m> to <m>5</m>.
+            The axes meet at the origin and divide the plane into four regions.
+            Quadrant I is the upper right, where both coordinates are positive, Quadrant II is the upper left, Quadrant III is the lower left, and Quadrant IV is the lower right.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-cartesian_plane">
+          <xi:include href="prefigure/quadrants.xml"/>
+        </prefigure>
       </image>
     </figure>
     
@@ -87,9 +95,17 @@
     <figure xml:id="fig-location_point">
       <caption>The <m>x</m>- and <m>y</m>-Coordinates of several points in the plane.</caption>
       <image xml:id="img-location_point">
-	<latex-image label="tikz-location_point">
-	  <xi:include parse="text" href="tex/location_point.tex"/>
-	</latex-image>
+        <shortdescription>A coordinate grid with four points, each joined to the axes by dashed segments.</shortdescription>
+        <description>
+          <p>
+            The picture is a coordinate grid with both axes numbered from <m>-5</m> to <m>5</m>, on which four points are marked and labelled with their coordinates.
+            The points are <m>(2,3)</m>, <m>(-3,1)</m>, <m>(-4,-3)</m>, and <m>(4,-2)</m>.
+            For each point, a dashed vertical segment joins the point to the <m>x</m>-axis, which shows its <m>x</m>-coordinate, and a dashed horizontal segment joins the point to the <m>y</m>-axis, which shows its <m>y</m>-coordinate.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-location_point">
+          <xi:include href="prefigure/location_point.xml"/>
+        </prefigure>
       </image>
     </figure>
 
