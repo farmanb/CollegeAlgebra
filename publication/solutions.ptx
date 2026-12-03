@@ -25,11 +25,12 @@
   </common>
 
 
-  <!-- Set where external assets and generated assets will be   -->
-  <!-- stored or created.  Directories are relative to the main -->
-  <!-- source PreTeXt file                                      -->
+  <!-- Set where generated assets will be stored or created.    -->
+  <!-- The directory is relative to the main source PreTeXt     -->
+  <!-- file.  The external assets directory is now declared in  -->
+  <!-- source/docinfo.ptx.                                      -->
   <source private-solutions="/Users/farman/solutions/collegealgebra.ptx">
-    <directories external="../assets" generated="../generated-assets" />
+    <directories generated="../generated-assets" />
     <version include="web"/>
     <!-- <version include="print"/> -->
     <!-- Set which marked elements are included in this version: -->
@@ -73,11 +74,11 @@
     <!-- links the html version of asymptote graphics.    -->
     <asymptote links="no" />
     <!-- Set @formatted to "no" to remove formatting on worksheets: -->
-    <worksheets formatted="yes" />
+    <worksheet formatted="yes" />
   </latex>
 
   <html>
-    <platform host="web"/>
+    <platform host="web" portable="no"/>
     <!-- The host above could also be "runestone" -->
 
     <!-- Whether to knowl a particular elements is set here    -->
@@ -100,7 +101,7 @@
       exercise-inline="yes"
       exercise-divisional="no"
       exercise-worksheet="no"
-      exercise-readingquestion="no"
+      exercise-reading="no"
     />
     <!-- Specify the style of the html by giving names to      -->
     <!-- override defaults.  Ex: to use "style_oscarlevin.css" -->
@@ -108,10 +109,10 @@
     <!-- @colors now implemented                               -->
     <!-- also @knowls, @toc, and @banner, although no          -->
     <!-- alternative styles exist yet for those.               -->
-    <css style="default" colors="blue_red" />
+    <css theme="default-modern" />
     <!-- Search can be default or none, or you can use a Google-cx number to use google's search
     feature (but then variant should be set to none to avoid conflict) -->
-    <search variant="default" />
+    <search variant="textbook" />
     <!-- Embedded calculators.  For math, this could be geogebra-classic, geogebra-graphing,
     geogebra-geometry, and geogebra-3d.  For ActiveCode, you can specify a language (python,
     javascript, etc).  -->
