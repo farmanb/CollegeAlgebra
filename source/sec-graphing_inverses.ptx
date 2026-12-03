@@ -131,34 +131,18 @@
       <figure xml:id="fig-two_square_roots">
 	<caption>The two points of intersection between the parabola and a horizontal line</caption>
 	<image xml:id="img-two_square_roots">
-	  <latex-image label="tikz-two_square_roots">
-	    \begin{tikzpicture}
-	    \draw[very thin,color=gray] (-4,0) grid (4,4);
-
-	    \draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-	    \draw[very thick,->] (0,0) -- (0,4.2) node[above] {$y$};
-
-	    \begin{scope}
-	    \clip(-4,0) rectangle (4,4);
-	    \draw [color=blue,thick] plot[smooth,samples=500,domain=-4:4] (\x,{(\x)^2});
-	    \end{scope}
-	    \draw [thick,dashed] (4,1) -- (-4,1);
-	    \draw [thick,dashed] (1,0) -- (1,1);
-	    \draw[thick,dashed] (-1,0) -- (-1,1);
-
-	    \node at (1,1) {$\bullet$};
-	    \node at (-1,1) {$\bullet$};
-
-	    \node at (1,0) [below] {$x$};
-	    \node at (1,0) {$\bullet$};
-	    
-	    \node at (-1,0) {$\bullet$};
-	    \node at (-1,0) [below] {$-x$};
-	    
-	    \node at (0,0) {$\bullet$};
-	    \node [below] at (0,0) {$(0,0)$};
-	    \end{tikzpicture}
-	  </latex-image>
+	  <shortdescription>The parabola y = x^2 with a horizontal dashed line meeting it in two points.</shortdescription>
+	  <description>
+	    <p>
+	      The graph shows the blue parabola <m>y = x^2</m> on a grid with <m>x</m> from <m>-4</m> to <m>4</m> and <m>y</m> from <m>0</m> to <m>4</m>.
+	      A horizontal dashed line at <m>y = 1</m> meets the parabola at the two points <m>(-1, 1)</m> and <m>(1, 1)</m>.
+	      Dashed vertical segments run from these two points down to the <m>x</m>-axis, where the points are labeled <m>-x</m> and <m>x</m>.
+	      The vertex at the origin is also marked and labeled <m>(0, 0)</m>.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="tikz-two_square_roots">
+	    <xi:include href="prefigure/graphing_inverses/two_square_roots.xml"/>
+	  </prefigure>
 	</image>
       </figure>
       <p>
@@ -173,56 +157,34 @@
 	      The restriction of <m>f(x) = x^2</m> to <m>[0,\infty)</m>
 	    </caption>
 	    <image xml:id="img-restricted_parabola_right">
-	      <latex-image label="tikz-restricted_parabola_right">
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-4,0) grid (4,4);
-
-		\draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,0) -- (0,4.2) node[above] {$y$};
-
-		\begin{scope}
-		\clip(0,0) rectangle (4,4);
-		\draw [color=blue,thick] plot[smooth,samples=500,domain=0:4] (\x,{(\x)^2});
-		\end{scope}
-		
-		\draw [thick,dashed] (4,1) -- (-4,1);
-		\draw [thick,dashed] (1,0) -- (1,1);
-		
-
-		\node at (1,1) {$\bullet$};
-		\node at (1,0) {$\bullet$};
-
-		\node at (0,0) {$\bullet$};
-		\node [below] at (0,0) {$(0,0)$};
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>The right half of the parabola y = x^2 with a horizontal dashed line meeting it once.</shortdescription>
+	      <description>
+	        <p>
+	          The graph shows only the part of the blue parabola <m>y = x^2</m> with <m>x \geq 0</m>, on a grid with <m>x</m> from <m>-4</m> to <m>4</m> and <m>y</m> from <m>0</m> to <m>4</m>.
+	          The curve starts at the origin, which is marked and labeled <m>(0, 0)</m>, and rises to the right.
+	          A horizontal dashed line at <m>y = 1</m> meets the curve at one point, <m>(1, 1)</m>, and a dashed vertical segment joins this point to the <m>x</m>-axis at <m>(1, 0)</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-restricted_parabola_right">
+	        <xi:include href="prefigure/graphing_inverses/restricted_parabola_right.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	  <figure xml:id="fig-restricted_parabola_left">
 	    <caption>The principal square root function</caption>
 	    <image xml:id="img-restricted_parabola_left">
-	      <latex-image label="tikz-restricted_parabola_left">
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-4,0) grid (4,4);
-
-		\draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,0) -- (0,4.2) node[above] {$y$};
-
-		\begin{scope}
-		\clip(0,0) rectangle (4,4);
-		\draw [color=blue,thick] plot[smooth,samples=500,domain=0:4] ({(\x)^2},\x);
-		\draw [thick,dashed] (1,4) -- (1,-4);
-		\draw [thick,dashed] (0,1) -- (1,1);
-		\end{scope}
-
-		\node at (1,1) {$\bullet$};
-		
-		\node at (1,0) {$\bullet$};
-
-		\node at (0,0) {$\bullet$};
-		\node [below] at (0,0) {$(0,0)$};
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>The principal square root curve with a vertical dashed line meeting it once.</shortdescription>
+	      <description>
+	        <p>
+	          The graph shows the blue curve <m>y = \sqrt{x}</m> on a grid with <m>x</m> from <m>-4</m> to <m>4</m> and <m>y</m> from <m>0</m> to <m>4</m>.
+	          The curve starts at the origin, which is marked and labeled <m>(0, 0)</m>, and rises to the right, becoming flatter as <m>x</m> increases.
+	          A vertical dashed line at <m>x = 1</m> meets the curve at one point, <m>(1, 1)</m>, and a dashed horizontal segment joins this point to the <m>y</m>-axis at <m>(0, 1)</m>.
+	          The point <m>(1, 0)</m> on the <m>x</m>-axis is also marked.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-restricted_parabola_left">
+	        <xi:include href="prefigure/graphing_inverses/restricted_parabola_left.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	</sidebyside>
@@ -238,56 +200,34 @@
 	  <figure xml:id="fig-restriction_parabola_neg">
 	    <caption>The restriction of <m>f(x) = x^2</m> to <m>(-\infty,0]</m>.</caption>
 	    <image xml:id="img-restriction_parabola_neg">
-	      <latex-image label="tikz-restriction_parabola_neg">
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-4,-1) grid (4,4);
-
-		\draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,-1.2) -- (0,4.2) node[above] {$y$};
-
-		\begin{scope}
-		\clip(-4,-4) rectangle (0,4);
-		\draw [color=blue,thick] plot[smooth,samples=500,domain=-4:0] (\x,{(\x)^2});
-		\end{scope}
-		
-		\draw [thick,dashed] (4,1) -- (-4,1);
-		\draw[thick,dashed] (-1,0) -- (-1,1);
-		
-		\node at (-1,1) {$\bullet$};
-		
-		\node at (-1,0) {$\bullet$};
-
-		\node at (0,0) {$\bullet$};
-		\node [below] at (0,0) {$(0,0)$};
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>The left half of the parabola y = x^2 with a horizontal dashed line meeting it once.</shortdescription>
+	      <description>
+	        <p>
+	          The graph shows only the part of the blue parabola <m>y = x^2</m> with <m>x \leq 0</m>, on a grid with <m>x</m> from <m>-4</m> to <m>4</m> and <m>y</m> from <m>-1</m> to <m>4</m>.
+	          The curve ends at the origin, which is marked and labeled <m>(0, 0)</m>, and rises to the left.
+	          A horizontal dashed line at <m>y = 1</m> meets the curve at one point, <m>(-1, 1)</m>, and a dashed vertical segment joins this point to the <m>x</m>-axis at <m>(-1, 0)</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-restriction_parabola_neg">
+	        <xi:include href="prefigure/graphing_inverses/restriction_parabola_neg.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	  <figure xml:id="fig-restriction_parabola_neg_inverse">
 	    <caption>The inverse of the restriction.</caption>
 	    <image xml:id="img-restriction_parabola_neg_inverse">
-	      <latex-image label="tikz-restriction_parabola_neg_inverse">
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-4,-4) grid (4,1);
-
-		\draw[very thick,->] (-4.2,0) -- (4.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,-4) -- (0,1.2) node[above] {$y$};
-
-		\begin{scope}
-		\clip(-4,-4) rectangle (4,1);
-		\draw [color=blue,thick] plot[smooth,samples=500,domain=-4:0] ({(\x)^2},\x);
-		\draw [thick,dashed] (1,4) -- (1,-4);
-		\draw [thick,dashed] (0,1) -- (1,1);
-		\end{scope}
-
-		\node at (1,1) {$\bullet$};
-		
-		\node at (1,0) {$\bullet$};
-
-		\node at (0,0) {$\bullet$};
-		\node [below] at (0,0) {$(0,0)$};
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>The reflection of the principal square root curve across the x-axis with a vertical dashed line meeting it once.</shortdescription>
+	      <description>
+	        <p>
+	          The graph shows the blue curve <m>y = -\sqrt{x}</m> on a grid with <m>x</m> from <m>-4</m> to <m>4</m> and <m>y</m> from <m>-4</m> to <m>1</m>.
+	          The curve starts at the origin, which is marked and labeled <m>(0, 0)</m>, and falls to the right, becoming flatter as <m>x</m> increases.
+	          A vertical dashed line at <m>x = 1</m> meets the curve at one point, <m>(1, -1)</m>, and a dashed horizontal segment joins this point to the <m>y</m>-axis at <m>(0, -1)</m>.
+	          The point <m>(1, 0)</m> on the <m>x</m>-axis is also marked.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="tikz-restriction_parabola_neg_inverse">
+	        <xi:include href="prefigure/graphing_inverses/restriction_parabola_neg_inverse.xml"/>
+	      </prefigure>
 	    </image>
 	  </figure>
 	</sidebyside>

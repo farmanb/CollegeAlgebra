@@ -74,28 +74,17 @@
       <figure xml:id="fig-piecewise_invertible">
 	<caption>The graph of <m>f</m></caption>
 	<image xml:id="img-piecewise_invertible">
-	  <latex-image label="tikz-piecewise_invertible">
-	    \begin{tikzpicture}
-	    \draw[very thin,color=gray] (-5,-5) grid (5,5);
-
-	    \draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-	    \draw[very thick,->] (0,-5.2) -- (0,5.2) node[above] {$y$};
-
-	    
-	    \begin{scope}[domain=0:5]
-	    \clip (0,-5) rectangle (5,5);
-	    \draw [color=blue,thick] plot[smooth,samples=500] (\x,{\x^2 + 3});
-	    \end{scope}
-
-	    \begin{scope}[domain=-5:0]
-	    \clip((-5,5) rectangle (0,-5);
-	    \draw [color=blue,thick] plot[smooth,samples=500] (\x,{\x+2});
-	    \end{scope}
-
-	    \node [color=blue] at (0,2) {$\bullet$};
-	    \draw [color=blue,thick] (0,3) circle (0.05);
-	    \end{tikzpicture}
-	  </latex-image>
+	  <shortdescription>A piecewise graph made of a rising line for x at most 0 and a rising parabola branch for x greater than 0.</shortdescription>
+	  <description>
+	    <p>
+	      The graph shows the blue graph of <m>f</m> on a coordinate grid from <m>-5</m> to <m>5</m> on both axes.
+	      For <m>x \leq 0</m> the graph is the line <m>y = x + 2</m>, which rises from left to right and ends at the point <m>(0, 2)</m>, marked with a closed dot.
+	      For <m>x > 0</m> the graph is the right half of the parabola <m>y = x^2 + 3</m>, which starts at <m>(0, 3)</m>, marked with an open circle, and rises more and more steeply to the right.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="tikz-piecewise_invertible">
+	    <xi:include href="prefigure/piecewise/piecewise_invertible.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </solution>
@@ -129,27 +118,18 @@
       <figure xml:id="fig-piecewise_inverse">
 	<caption>The graph of <m>f</m></caption>
 	<image xml:id="img-piecewise_inverse">
-	  <latex-image label="tikz-piecewise_inverse">
-	    \begin{tikzpicture}
-	    \draw[very thin,color=gray] (-5,-5) grid (5,5);
-
-	    \draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-	    \draw[very thick,->] (0,-5.2) -- (0,5.2) node[above] {$y$};
-
-	    \begin{scope}[domain=-5:2]
-	    \clip (-5,-5) rectangle (2,5);
-	    \draw [color=blue,thick] plot[smooth,samples=500] (\x,{\x-2});
-	    \end{scope}
-
-	    \begin{scope}[domain=3:5]
-	    \clip((3,-5) rectangle (5,5);
-	    \draw [color=blue,thick] plot[smooth,samples=500] (\x,{sqrt(\x - 3)});
-	    \end{scope}
-
-	    \node [color=blue] at (2,0) {$\bullet$};
-	    \draw [color=blue,thick] (3,0) circle (0.05);
-	    \end{tikzpicture}
-	  </latex-image>
+	  <shortdescription>A piecewise graph made of a rising line for x at most 2 and a square root curve starting at x = 3.</shortdescription>
+	  <description>
+	    <p>
+	      The graph shows the blue graph of <m>f^{-1}</m> on a coordinate grid from <m>-5</m> to <m>5</m> on both axes.
+	      For <m>x \leq 2</m> the graph is the line <m>y = x - 2</m>, which rises from left to right and ends at the point <m>(2, 0)</m>, marked with a closed dot.
+	      For <m>x > 3</m> the graph is the curve <m>y = \sqrt{x - 3}</m>, which starts at <m>(3, 0)</m>, marked with an open circle, and rises to the right, becoming flatter as <m>x</m> increases.
+	      There is no part of the graph for <m>x</m> between 2 and 3.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="tikz-piecewise_inverse">
+	    <xi:include href="prefigure/piecewise/piecewise_inverse.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </solution>

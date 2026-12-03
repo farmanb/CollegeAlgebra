@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(420,303)" margins="5">
+  <coordinates bbox="[-4.3,-4.3,4.3,1.9]">
+    <grid hspacing="(-4,1,4)" vspacing="(-4,1,1)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <definition>f(x)=-sqrt(x)</definition>
+    <graph function="f" domain="(0,4)" N="200" stroke="blue" thickness="2"/>
+    <line endpoints="[(1,-4),(1,1)]" stroke="black" thickness="1.5" dash="4 3"/>
+    <line endpoints="[(0,-1),(1,-1)]" stroke="black" thickness="1.5" dash="4 3"/>
+    <point p="(1,-1)" size="3" fill="black" stroke="black"/>
+    <point p="(1,0)" size="3" fill="black" stroke="black"/>
+    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="nw">
+      <m>(0,0)</m>
+    </point>
+  </coordinates>
+</diagram>

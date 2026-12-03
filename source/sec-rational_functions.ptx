@@ -431,33 +431,19 @@
 	<figure xml:id="fig-rational_example_case_1">
 	  <caption>Solutions to the inequality <m>-2x^2 + 11 \geq 0</m></caption>
 	  <image xml:id="img-rational_example_case_1">
-	    <latex-image label="tikz-rational_example_case_1">
-	      \begin{tikzpicture}[scale=0.5]
-	      \def\size{12}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-	      
-	      \begin{scope}[domain=-5:5]
-	      \clip (-\size,-\size) rectangle (\size,\size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{-2*(\x)^2 + 11});
-	      \draw [dashed] (-2,-\size) -- (-2, \size);
-	      \draw [dashed] (2,-\size) -- (2, \size);
-	      \draw [color=red,very thick] (-2,0) -- (2,0);
-	      \end{scope}
-
-	      \node at ({sqrt(11/2)},0) {$\bullet$};
-	      \node at ({sqrt(11/2)},0) [above right] {$(\sqrt{\frac{11}{2}},0)$};
-
-	      \node at (-{sqrt(11/2)},0) {$\bullet$};
-	      \node at (-{sqrt(11/2)},0) [above left] {$(-\sqrt{\frac{11}{2}},0)$};;
-
-	      \node at (0,11) {$\bullet$};
-	      \node at (0,11) [above right] {$(0,11)$};
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A downward-opening parabola with the portion of the x-axis between the dashed lines at x = -2 and x = 2 highlighted.</shortdescription>
+	    <description>
+	      <p>
+	        The graph shows the blue parabola <m>y = -2x^2 + 11</m> on a coordinate grid from <m>-12</m> to <m>12</m> on both axes.
+	        The parabola opens downward with its highest point at <m>(0, 11)</m>, and it crosses the <m>x</m>-axis at <m>\left(-\sqrt{\frac{11}{2}}, 0\right)</m> and <m>\left(\sqrt{\frac{11}{2}}, 0\right)</m>.
+	        These three points are marked and labeled.
+	        Dashed vertical lines are drawn at <m>x = -2</m> and <m>x = 2</m>, and the segment of the <m>x</m>-axis between them is highlighted in red.
+	        The red segment lies between the two <m>x</m>-intercepts, where the parabola is above the <m>x</m>-axis.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-rational_example_case_1">
+	      <xi:include href="prefigure/rational_functions/rational_example_case_1.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<p>
@@ -472,32 +458,19 @@
 	<figure xml:id="fig-rational_example_case_2">
 	  <caption>Solutions to the inequality <m>-2x^2 + 11 \leq 0</m></caption>
 	  <image xml:id="img-rational_example_case_2">
-	    <latex-image label="tikz-rational_example_case_2">
-	      \begin{tikzpicture}[scale=0.5]
-	      \def\size{12}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-	      
-	      \begin{scope}[domain=-5:5]
-	      \clip (-\size,-\size) rectangle (\size,\size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{-2*(\x)^2 + 11});
-	      \draw [color=red,very thick] (-\size,0) -- (-{sqrt(11/2)},0);
-	      \draw [color=red,very thick] ({sqrt(11/2)},0) -- (\size,0);
-	      \end{scope}
-
-	      \node at ({sqrt(11/2)},0) {$\bullet$};
-	      \node at ({sqrt(11/2)},0) [above right] {$(\sqrt{\frac{11}{2}},0)$};
-
-	      \node at (-{sqrt(11/2)},0) {$\bullet$};
-	      \node at (-{sqrt(11/2)},0) [above left] {$(-\sqrt{\frac{11}{2}},0)$};;
-
-	      \node at (0,11) {$\bullet$};
-	      \node at (0,11) [above right] {$(0,11)$};
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A downward-opening parabola with the parts of the x-axis outside its two x-intercepts highlighted.</shortdescription>
+	    <description>
+	      <p>
+	        The graph shows the blue parabola <m>y = -2x^2 + 11</m> on a coordinate grid from <m>-12</m> to <m>12</m> on both axes.
+	        The parabola opens downward with its highest point at <m>(0, 11)</m>, and it crosses the <m>x</m>-axis at <m>\left(-\sqrt{\frac{11}{2}}, 0\right)</m> and <m>\left(\sqrt{\frac{11}{2}}, 0\right)</m>.
+	        These three points are marked and labeled.
+	        The part of the <m>x</m>-axis to the left of the left intercept and the part to the right of the right intercept are highlighted in red, and both continue to the edges of the grid.
+	        On these parts of the axis the parabola is on or below the <m>x</m>-axis.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-rational_example_case_2">
+	      <xi:include href="prefigure/rational_functions/rational_example_case_2.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
 	<p>

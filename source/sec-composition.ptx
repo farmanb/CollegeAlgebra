@@ -132,26 +132,18 @@
       <figure xml:id="fig-secant_line_parabola">
 	<caption>The secant line through <m>\left(x, x^2\right)</m> and <m>\left(x + h, (x+h)^2\right)</m></caption>
 	<image xml:id="img-secant_line_parabola">
-	  <latex-image label="tikz-secant_line_parabola">
-	    \begin{tikzpicture}
-	    \draw[very thin,color=gray] (-5,0) grid (5,5);
-
-	    \draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-	    \draw[very thick,->] (0,-0.2) -- (0,5.2) node[above] {$y$};
-
-	    \begin{scope}
-	    \clip (-5,0) rectangle (5,5);
-	    \draw [color=blue,thick] plot[smooth,samples=500] (\x,{(\x)^2});
-	    \draw [color=red,thick,dashed] plot[smooth,samples=500] (\x,{\x + 2});
-	    \end{scope}
-	    
-	    \node at (-1,1) {$\bullet$};
-	    \node at (-1,1) [left] {$(x, x^2)$};
-	    
-	    \node at (2,4) {$\bullet$};
-	    \node at (2,4) [right] {$\left(x + h, (x + h)^2\right)$};
-	    \end{tikzpicture}
-	  </latex-image>
+	  <shortdescription>A parabola with a dashed line through two of its points.</shortdescription>
+	  <description>
+	    <p>
+	      The graph shows the parabola <m>y = x^2</m> in blue, with its vertex at the origin, opening upward.
+	      Two points on the parabola are marked.
+	      The first lies on the left-hand side and is labeled <m>(x, x^2)</m>, and the second lies on the right-hand side and is labeled <m>(x + h, (x + h)^2)</m>.
+	      A red dashed line passes through the two points and rises from left to right.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="tikz-secant_line_parabola">
+	    <xi:include href="prefigure/composition/secant_line_parabola.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </solution>

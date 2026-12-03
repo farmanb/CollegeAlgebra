@@ -104,33 +104,18 @@
 	<figure xml:id="fig-system-geometry">
 	  <caption>The geometric interpretation of the solution to the system.</caption>
 	  <image xml:id="img-system-geometry">
-	    <latex-image label="tikz-system-geometry">
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-	      \foreach \i in {1,...,\size} 
-	      \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	      (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	      (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-	      (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}[domain=-\size:\size]
-	      \clip (-\size,-\size) rectangle (\size,\size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{3*\x - 1});
-	      \draw [color=red,thick] plot[smooth,samples=500] (\x,{\x + 1});
-	      \end{scope}
-
-	      \node at (1,2) {$\bullet$};
-	      \node at (0,1) {$\bullet$};
-	      \node at (0,-1) {$\bullet$};
-
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>Two lines that cross at the point (1, 2).</shortdescription>
+	    <description>
+	      <p>
+	        The graph shows a blue line and a red line on a coordinate grid from <m>-5</m> to <m>5</m> on both axes.
+	        The blue line is the graph of <m>y = 3x - 1</m> and passes through <m>(0, -1)</m> and <m>(1, 2)</m>.
+	        The red line is the graph of <m>y = x + 1</m> and passes through <m>(0, 1)</m> and <m>(1, 2)</m>.
+	        These points are marked with dots, and the two lines cross only at <m>(1, 2)</m>.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-system-geometry">
+	      <xi:include href="prefigure/systems_of_lines/system_geometry.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -218,28 +203,17 @@
 	<figure xml:id="fig-intersection_of_lines">
 	  <caption>The solutions to the system</caption>
 	  <image xml:id="img-intersection_of_lines">
-	    <latex-image label="tikz-intersection_of_lines">
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-	      \foreach \i in {1,...,\size} 
-	      \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	      (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	      (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-	      (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}[domain=-\size:\size]
-	      \clip (-\size,-\size) rectangle (\size,\size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{-\x/2 + 2});
-	      \end{scope}
-
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>A single line with negative slope on a coordinate grid.</shortdescription>
+	    <description>
+	      <p>
+	        The graph shows one blue line on a coordinate grid from <m>-5</m> to <m>5</m> on both axes.
+	        The line is the graph of <m>y = -\frac{1}{2}x + 2</m>, so it crosses the <m>y</m>-axis at <m>(0, 2)</m> and the <m>x</m>-axis at <m>(4, 0)</m>.
+	        It falls from left to right, and its points are the solutions to the system.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-intersection_of_lines">
+	      <xi:include href="prefigure/systems_of_lines/intersection_of_lines.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -327,39 +301,19 @@
 	<figure xml:id="fig-inconsistent_system">
 	  <caption>The graph of three lines with no common point of intersection</caption>
 	  <image xml:id="img-inconsistent_system">
-	    <latex-image label="tikz-inconsistent_system">
-	      \begin{tikzpicture}
-	      \def\size{5}
-	      
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-	      \foreach \i in {1,...,\size} 
-	      \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	      (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	      (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-	      (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \begin{scope}[domain=-\size:\size]
-	      \clip (-\size,-\size) rectangle (\size,\size);
-	      \draw [color=blue,thick] plot[smooth,samples=500] (\x,{2*\x/3 + 2});
-	      \draw [color=red,thick] plot[smooth,samples=500] (\x,{-\x/2 + 1});
-	      \draw [color=green!50!black,thick] plot[smooth,samples=500] (\x,{-4*\x + 4});
-	      \end{scope}
-
-	      \node [color=blue] at (-3,0) {$\bullet$};
-	      \node [color=blue] at (0,2) {$\bullet$};
-
-	      \node [color=red] at (0,1) {$\bullet$};
-	      \node [color=red] at (2,0) {$\bullet$};
-
-	      \node [color=green!50!black] at (0,4) {$\bullet$};
-	      \node [color=green!50!black] at (1,0) {$\bullet$};
-
-	      \end{tikzpicture}
-	    </latex-image>
+	    <shortdescription>Three lines on a coordinate grid, each pair crossing at a different point.</shortdescription>
+	    <description>
+	      <p>
+	        The graph shows three lines on a coordinate grid from <m>-5</m> to <m>5</m> on both axes.
+	        The blue line is the graph of <m>y = \frac{2}{3}x + 2</m> and passes through <m>(-3, 0)</m> and <m>(0, 2)</m>.
+	        The red line is the graph of <m>y = -\frac{1}{2}x + 1</m> and passes through <m>(0, 1)</m> and <m>(2, 0)</m>.
+	        The green line is the graph of <m>y = -4x + 4</m> and passes through <m>(0, 4)</m> and <m>(1, 0)</m>.
+	        Each pair of lines intersects, but the three lines do not all pass through a single point.
+	      </p>
+	    </description>
+	    <prefigure xmlns="https://prefigure.org" label="tikz-inconsistent_system">
+	      <xi:include href="prefigure/systems_of_lines/inconsistent_system.xml"/>
+	    </prefigure>
 	  </image>
 	</figure>
       </solution>

@@ -66,9 +66,10 @@
 	  </md>
 	</p>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	  </latex-image>
+	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-wksht-piecewise-grid">
+	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	  </prefigure>
 	</image>
       </statement>
     </exercise>
