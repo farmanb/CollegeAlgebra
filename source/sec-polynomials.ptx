@@ -144,8 +144,10 @@
       </solution>
     </example>
 
-    <worksheet component="notes">
-      <title/>
+  </subsection>
+
+    <worksheet xml:id="wksht-polynomials-factoring_from_roots" component="notes">
+      <title>Factoring from Roots</title>
       <page>
 	<example>
 	  <statement>
@@ -158,6 +160,8 @@
       </page>
     </worksheet>
     
+  <subsection xml:id="subsec-multiplicity_of_roots">
+    <title>Multiplicity of Roots</title>
     <p>
       Another important observation is the roots in the list <m>r_1, r_2, \ldots, r_n</m> may not necessarily be distinct.
     </p>
@@ -194,8 +198,10 @@
       </solution>
     </example>
 
-    <worksheet component="notes">
-      <title/>
+  </subsection>
+
+    <worksheet xml:id="wksht-polynomials-finding_multiplicities" component="notes">
+      <title>Finding Multiplicities</title>
       <page>
 	<example>
 	  <task workspace="4in">
@@ -213,6 +219,8 @@
       </page>
     </worksheet>
     
+  <subsection xml:id="subsec-complex_roots">
+    <title>Complex Roots</title>
     <p>
       Finally, we note the roots of a polynomial may not always be real numbers.
       For example, the polynomial <m>f(x) = x^2 + 1</m> does not have any real roots because every real number, <m>r</m>, satisfies <m>r^2 \geq 0</m> and thus
@@ -275,6 +283,10 @@
       However, it does <alert>not</alert> tell us <em>how</em> to find those roots.
     </p>
     
+  </subsection>
+
+  <subsection xml:id="subsec-rational_roots">
+    <title>Rational Roots</title>
     <question>
       <p>
 	Is there a formula to find all of the roots of the polynomial <m>f(x) = a_nx^n + \cdots + a_0</m> in terms of the coefficients?
@@ -329,8 +341,10 @@
       </solution>
     </example>
 
-    <worksheet component="notes">
-      <title/>
+  </subsection>
+
+    <worksheet xml:id="wksht-polynomials-finding_rational_roots" component="notes">
+      <title>Finding Rational Roots</title>
       <page>
 	<example xml:id="example-rational_root-notes">
 	  <title>Finding Roots of Polynomials</title>
@@ -347,7 +361,6 @@
 	</example>
       </page>
     </worksheet>
-  </subsection>
 
   <xi:include href="worksheets/wksht-polynomials.ptx"/>
 

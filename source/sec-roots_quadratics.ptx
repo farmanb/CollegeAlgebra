@@ -169,8 +169,10 @@
       </solution>
     </example>
 
-    <worksheet component="notes">
-      <title/>
+  </subsection>
+
+    <worksheet xml:id="wksht-roots_quadratics-factoring" component="notes">
+      <title>Factoring with the Quadratic Formula</title>
       <example>
 	<task workspace="4in">
 	  <statement>
@@ -191,6 +193,8 @@
     </worksheet>
     
     
+  <subsection xml:id="subsec-the_discriminant_and_x_intercepts">
+    <title>The Discriminant and <m>x</m>-Intercepts</title>
     <p>
       On the geometric side, the discriminant tells us how many <m>x</m>-intercepts the graph of <m>y = ax^2 + bx + c</m> has.
     </p>
@@ -261,8 +265,10 @@
       </solution>
     </example>
 
-    <worksheet component="notes">
-      <title/>
+  </subsection>
+
+    <worksheet xml:id="wksht-roots_quadratics-x_intercepts" component="notes">
+      <title>Finding <m>x</m>-Intercepts</title>
       <example>
 	<task workspace="4in">
 	  <statement>
@@ -281,7 +287,6 @@
 	</task>
       </example>
     </worksheet>
-</subsection>
 
 
 <subsection xml:id="subsec-graphing_quadratics">

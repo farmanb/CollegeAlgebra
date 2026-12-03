@@ -246,8 +246,10 @@
       </solution>
     </example>
 
-    <worksheet component="notes">
-      <title/>
+  </subsection>
+
+    <worksheet xml:id="wksht-quadratic_functions-graphing_from_vertex_form" component="notes">
+      <title>Graphing from Vertex Form</title>
       <example>
 	<statement>
 	  <p>
@@ -307,6 +309,8 @@
       </example>
     </worksheet>
     
+  <subsection xml:id="subsec-the_vertex_and_concavity">
+    <title>The Vertex and Concavity</title>
     <p>
       If we follow the vertex, we can see the first operation moves the point <m>(0,0)</m> to <m>(h,0)</m>.
       Since the point <m>(h,0)</m> lies on the <m>x</m>-axis, the second and third operation do not move the point <m>(h,0)</m>.

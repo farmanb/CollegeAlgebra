@@ -420,53 +420,6 @@
       </task>
     </example>
 
-    <worksheet component="notes">
-      <title/>
-      <introduction>
-	<p>
-	  Consider the function <m>f \colon \R \to \R</m> defined by the rule <m>f(x) = x + 2</m>.
-	</p>
-      </introduction>
-      <page>
-	<example>
-	  <task workspace="2in">
-	    <statement>
-	      <p>
-		Verify that <m>f</m> is a function algebraically.
-	      </p>
-	    </statement>
-	  </task>
-
-	  <task>
-	    <statement>
-	      <p>
-		Verify that <m>f</m> is a function visually.
-	      </p>
-	      <figure>
-		<caption>The graph of <m>y = x + 2</m></caption>
-		<image width="50%">
-		  <shortdescription>A line with slope 1 that crosses the vertical axis at 2.</shortdescription>
-		  <description>
-		    <p>
-		      The graph is the line <m>y = x + 2</m>, drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
-		    </p>
-		    <p>
-		      The line rises from left to right, crossing the <m>x</m>-axis at <m>(-2, 0)</m> and the <m>y</m>-axis at <m>(0, 2)</m>.
-		    </p>
-		    <p>
-		      It runs from the point <m>(-5,-3)</m> at the left edge of the grid to the point <m>(3,5)</m> at the top edge.
-		    </p>
-		  </description>
-		  <prefigure xmlns="https://prefigure.org" label="prefig-functions-line_plus_2">
-		    <xi:include href="prefigure/functions/line_plus_2.xml"/>
-		  </prefigure>
-		</image>
-	      </figure>
-	    </statement>
-	  </task>
-	</example>
-      </page>
-    </worksheet>
 
     <example component="web">
       <statement>
@@ -505,10 +458,58 @@
 	  </figure>
       </solution>
     </example>
+  </subsection>
 
-    <worksheet component="notes">
-      <title/>
-      <page>
+  <worksheet xml:id="wksht-functions-verifying_a_function" component="notes">
+    <title>Verifying a Function</title>
+    <introduction>
+	<p>
+	  Consider the function <m>f \colon \R \to \R</m> defined by the rule <m>f(x) = x + 2</m>.
+	</p>
+    </introduction>
+    <page>
+	<example>
+	  <task workspace="2in">
+	    <statement>
+	      <p>
+		Verify that <m>f</m> is a function algebraically.
+	      </p>
+	    </statement>
+	  </task>
+
+	  <task>
+	    <statement>
+	      <p>
+		Verify that <m>f</m> is a function visually.
+	      </p>
+	      <figure>
+		<caption>The graph of <m>y = x + 2</m></caption>
+		<image width="50%">
+		  <shortdescription>A line with slope 1 that crosses the vertical axis at 2.</shortdescription>
+		  <description>
+		    <p>
+		      The graph is the line <m>y = x + 2</m>, drawn on a grid with both axes running from <m>-5</m> to <m>5</m>.
+		    </p>
+		    <p>
+		      The line rises from left to right, crossing the <m>x</m>-axis at <m>(-2, 0)</m> and the <m>y</m>-axis at <m>(0, 2)</m>.
+		    </p>
+		    <p>
+		      It runs from the point <m>(-5,-3)</m> at the left edge of the grid to the point <m>(3,5)</m> at the top edge.
+		    </p>
+		  </description>
+		  <prefigure xmlns="https://prefigure.org" label="prefig-functions-line_plus_2">
+		    <xi:include href="prefigure/functions/line_plus_2.xml"/>
+		  </prefigure>
+		</image>
+	      </figure>
+	    </statement>
+	  </task>
+	</example>
+    </page>
+  </worksheet>
+  <worksheet xml:id="wksht-functions-failing_the_vertical_line_test" component="notes">
+    <title>A Graph That Fails the Vertical Line Test</title>
+    <page>
 	<figure>
 	  <caption>The graph of the equation <m>x = y^2</m>.</caption>
 	  <image width="50%">
@@ -533,9 +534,8 @@
 	    </p>
 	  </statement>
 	</example>
-      </page>
-    </worksheet>
-  </subsection>
+    </page>
+  </worksheet>
 
   <xi:include href="worksheets/wksht-functions.ptx"/>
 

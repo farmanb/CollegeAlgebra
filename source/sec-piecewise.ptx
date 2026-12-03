@@ -3,6 +3,8 @@
 <section xml:id="sec-piecewise" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Piecewise Defined Functions</title>
   
+  <subsection xml:id="subsec-defining_and_graphing_piecewise_functions">
+    <title>Defining and Graphing Piecewise Functions</title>
   <p>
     A powerful method for constructing new functions from existing functions is to "glue" two or more functions together.
   </p>
@@ -136,8 +138,10 @@
   </example>
 
 
-  <worksheet component="notes">
-    <title/>
+  </subsection>
+
+  <worksheet xml:id="wksht-piecewise-working_with_piecewise_functions" component="notes">
+    <title>Working with Piecewise Functions</title>
     <page>
       <example>
 	<statement>

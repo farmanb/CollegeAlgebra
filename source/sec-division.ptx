@@ -2,6 +2,8 @@
 
 <section xml:id="sec-division" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Polynomial Division</title>
+  <subsection xml:id="subsec-polynomial_long_division">
+    <title>Polynomial Long Division</title>
   <p>
     Another method for finding roots that is often paired with <xref ref="thm-rational_root" text="title"/> is polynomial division.
     Besides finding roots, the method of polynomial division will be important in <xref ref="sec-rational_functions"/>.
@@ -142,8 +144,21 @@
     </solution>
   </example>
 
-  <worksheet component="notes">
-    <title/>
+  <remark>
+    <p>
+      Note that if we evaluate each of the polynomials at <m>x = 10</m>, then we find
+      <md>f(10) = 6000 + 900 + 30 + 5 = 6935</md>
+      divided by <m>d(10) = 30</m> is
+      <md>q(10) = 200 + 30 + 1 = 231</md>
+      with remainder <m>r(10) = 5</m>.
+      Indeed, polynomial long division is a generalization of long division in base <m>10</m>.
+    </p>
+  </remark>
+
+  </subsection>
+
+  <worksheet xml:id="wksht-division-dividing_polynomials" component="notes">
+    <title>Dividing Polynomials</title>
     <introduction>
       <p>
 	Long division with integers terminates because we reduce the <em>number of digits</em> in the remainder by at least one at each stage.
@@ -204,17 +219,8 @@
     </example>
   </worksheet>
   
-  <remark>
-    <p>
-      Note that if we evaluate each of the polynomials at <m>x = 10</m>, then we find
-      <md>f(10) = 6000 + 900 + 30 + 5 = 6935</md>
-      divided by <m>d(10) = 30</m> is
-      <md>q(10) = 200 + 30 + 1 = 231</md>
-      with remainder <m>r(10) = 5</m>.
-      Indeed, polynomial long division is a generalization of long division in base <m>10</m>.
-    </p>
-  </remark>
-
+  <subsection xml:id="subsec-roots_and_factors">
+    <title>Roots and Factors</title>
   <p>
     When paired with <xref ref="thm-rational_root" text="title"/>, polynomial long division is useful for factoring polynomials.
     The main tool is the following theorem.
@@ -274,8 +280,10 @@
     </solution>
   </example>
 
-  <worksheet component="notes">
-    <title/>
+  </subsection>
+
+  <worksheet xml:id="wksht-division-factoring_with_division" component="notes">
+    <title>Factoring with Division</title>
     <example>
       <introduction>
 	<p>
