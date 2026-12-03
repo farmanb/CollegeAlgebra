@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(447,342)" margins="5">
+  <definition>f0(x)=log(x)/log(2)</definition>
+  <definition>f1(x)=log(x)</definition>
+  <definition>f2(x)=log(x)/log(3)</definition>
+  <definition>f3(x)=log(x)/log(4)</definition>
+  <definition>f4(x)=log(x)/log(5)</definition>
+  <definition>f5(x)=log(x)/log(6)</definition>
+  <definition>f6(x)=log(x)/log(7)</definition>
+  <coordinates bbox="[-5.5,-5.5,9.4,5.9]">
+    <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <line p1="(-5.2,0)" p2="(5.2,0)" arrows="1" stroke="black" thickness="2"/>
+    <line p1="(0,-5.2)" p2="(0,5.2)" arrows="1" stroke="black" thickness="2"/>
+    <label anchor="(5.2,0)" alignment="e"><m>x</m></label>
+    <label anchor="(0,5.2)" alignment="n"><m>y</m></label>
+    <graph at="g0" function="f0" domain="(0.03125,5)" N="400" stroke="red" thickness="2"/>
+    <graph at="g1" function="f1" domain="(0.006738,5)" N="400" stroke="orange" thickness="2"/>
+    <graph at="g2" function="f2" domain="(0.004115,5)" N="400" stroke="gold" thickness="2"/>
+    <graph at="g3" function="f3" domain="(0.000977,5)" N="400" stroke="#00b200" thickness="2"/>
+    <graph at="g4" function="f4" domain="(0.00032,5)" N="400" stroke="blue" thickness="2"/>
+    <graph at="g5" function="f5" domain="(0.000129,5)" N="400" stroke="#8080ff" thickness="2"/>
+    <graph at="g6" function="f6" domain="(5.9e-05,5)" N="400" stroke="#800080" thickness="2"/>
+    <point p="(1,0)" size="3" fill="black" stroke="black" alignment="se">
+      <m>(1,0)</m>
+    </point>
+    <legend anchor="(9.2,0)" alignment="nw" scale="0.7">
+      <item ref="g0"><m>\log_{2}(x)</m></item>
+      <item ref="g1"><m>\ln(x)</m></item>
+      <item ref="g2"><m>\log_{3}(x)</m></item>
+      <item ref="g3"><m>\log_{4}(x)</m></item>
+      <item ref="g4"><m>\log_{5}(x)</m></item>
+      <item ref="g5"><m>\log_{6}(x)</m></item>
+      <item ref="g6"><m>\log_{7}(x)</m></item>
+    </legend>
+  </coordinates>
+</diagram>

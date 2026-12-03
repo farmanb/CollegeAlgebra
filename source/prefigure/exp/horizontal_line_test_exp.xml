@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(440,264)" margins="5">
+  <definition>f(x)=exp(x)</definition>
+  <coordinates bbox="[-5.5,-0.7,5.5,5.9]">
+    <grid hspacing="(-5,1,5)" vspacing="(0,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(-5,1.609438)" N="300" stroke="blue" thickness="2"/>
+    <line p1="(-5,3)" p2="(5,3)" stroke="black" thickness="2" dash="6 4"/>
+    <point p="(1.098612,3)" size="3" fill="black" stroke="black"/>
+  </coordinates>
+</diagram>

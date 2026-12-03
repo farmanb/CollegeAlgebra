@@ -76,82 +76,68 @@
 	<sbsgroup>
 	  <sidebyside>
 	    <image width="50%">
-	      <latex-image>
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-5,0) grid (5,5);
-
-		\draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,-.2) -- (0,5.2) node[above] {$y$};
-		
-		\begin{scope}[domain=-5:5]
-		\clip (-5,0)  rectangle (5,5);
-		\draw [color=blue,thick] plot[smooth,samples=500] (\x,{2^(\x - 2)});
-		\end{scope}
-
-		\node at (0,1) {$\bullet$};
-		\node [above left] at (0,1) {$(0,1)$};
-		
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>A rising exponential curve that crosses the y-axis well below the marked point (0, 1).</shortdescription>
+	      <description>
+	        <p>
+	          The curve lies above the <m>x</m>-axis and comes very close to it on the left.
+	        </p>
+	        <p>
+	          It rises from left to right, crossing the <m>y</m>-axis at a height of <m>0.25</m>, which is well below the marked and labelled point <m>(0, 1)</m>, and reaches a height of <m>1</m> at <m>x = 2</m>.
+	        </p>
+	        <p>
+	          It leaves the top of the grid between <m>x = 4</m> and <m>x = 5</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-wksht-other_exponentials-exp_2_x_minus_2">
+	        <xi:include href="../prefigure/exp/exp_2_x_minus_2.xml"/>
+	      </prefigure>
 	    </image>
 	    <image width="50%">
-	      <latex-image>
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-5,0) grid (5,5);
-
-		\draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,-.2) -- (0,5.2) node[above] {$y$};
-		
-		\begin{scope}[domain=-5:3]
-		\clip (-5,0)  rectangle (5,5);
-		\draw [color=blue,thick] plot[smooth,samples=500] (\x,{3*5^(\x)});
-		\end{scope}
-
-		\node at (0,1) {$\bullet$};
-		\node [above left] at (0,1) {$(0,1)$};
-		
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>A steeply rising exponential curve that crosses the y-axis above the marked point (0, 1).</shortdescription>
+	      <description>
+	        <p>
+	          The curve lies above the <m>x</m>-axis and comes very close to it on the left.
+	        </p>
+	        <p>
+	          It rises from left to right and crosses the <m>y</m>-axis at a height of <m>3</m>, which is above the marked and labelled point <m>(0, 1)</m>.
+	        </p>
+	        <p>
+	          It leaves the top of the grid between <m>x = 0</m> and <m>x = 1</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-wksht-other_exponentials-3_exp_5_x">
+	        <xi:include href="../prefigure/exp/3_exp_5_x.xml"/>
+	      </prefigure>
 	    </image>
 	  </sidebyside>
 	  <sidebyside>
 	    <image width="50%">
-	      <latex-image>
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-5,0) grid (5,5);
-
-		\draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,-.2) -- (0,5.2) node[above] {$y$};
-		
-		\begin{scope}[domain=-5:5]
-		\clip (-5,0)  rectangle (5,5);
-		\draw [color=blue,thick] plot[smooth,samples=500] (\x,{2^(-\x)});
-		\end{scope}
-
-		\node at (0,1) {$\bullet$};
-		\node [above left] at (0,1) {$(0,1)$};
-		
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>A falling exponential curve that passes through the marked point (0, 1).</shortdescription>
+	      <description>
+	        <p>
+	          The curve falls from left to right, passing through the marked and labelled point <m>(0, 1)</m> on the <m>y</m>-axis.
+	        </p>
+	        <p>
+	          On the left it rises out of the top of the grid between <m>x = -3</m> and <m>x = -2</m>, and on the right it lies above the <m>x</m>-axis and comes very close to it.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-wksht-other_exponentials-exp_2_neg_x">
+	        <xi:include href="../prefigure/exp/exp_2_neg_x.xml"/>
+	      </prefigure>
 	    </image>
 	    <image width="50%">
-	      <latex-image>
-		\begin{tikzpicture}
-		\draw[very thin,color=gray] (-5,0) grid (5,5);
-
-		\draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-		\draw[very thick,->] (0,-.2) -- (0,5.2) node[above] {$y$};
-		
-		\begin{scope}[domain=-5:5]
-		\clip (-5,0)  rectangle (5,5);
-		\draw [color=blue,thick] plot[smooth,samples=500] (\x,{4^(\x/2)});
-		\end{scope}
-
-		\node at (0,1) {$\bullet$};
-		\node [above left] at (0,1) {$(0,1)$};
-		
-		\end{tikzpicture}
-	      </latex-image>
+	      <shortdescription>A rising exponential curve that passes through the marked point (0, 1).</shortdescription>
+	      <description>
+	        <p>
+	          The curve rises from left to right, passing through the marked and labelled point <m>(0, 1)</m> on the <m>y</m>-axis.
+	        </p>
+	        <p>
+	          It lies above the <m>x</m>-axis and comes very close to it on the left, reaches a height of <m>4</m> at <m>x = 2</m>, and leaves the top of the grid between <m>x = 2</m> and <m>x = 3</m>.
+	        </p>
+	      </description>
+	      <prefigure xmlns="https://prefigure.org" label="prefig-wksht-other_exponentials-exp_4_half_x">
+	        <xi:include href="../prefigure/exp/exp_4_half_x.xml"/>
+	      </prefigure>
 	    </image>
 	  </sidebyside>
 	</sbsgroup>

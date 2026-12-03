@@ -9,24 +9,18 @@
     <figure xml:id="fig-horizontal_line_test_exp">
       <caption>The horizontal line test for <m>\exp \colon \R \to (0,\infty)</m></caption>
       <image xml:id="img-horizontal_line_test_exp">
-	<latex-image label="tikz-horizontal_line_test_exp">
-	  \begin{tikzpicture}
-
-	  \draw[very thin,color=gray] (-5,0) grid (5,5);
-
-	  \draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-	  \draw[very thick,->] (0,-.2) -- (0,5.2) node[above] {$y$};
-	  
-	  \begin{scope}[domain=-5:5]
-	  \clip (-5,0) rectangle (5,5);
-	  \draw [color=blue,thick] plot[smooth,samples=500] (\x,{(exp(\x)});
-	  \end{scope}
-
-	  \draw [dashed,thick] plot[domain=-5:5] (\x,3);
-	  
-	  \node at ({ln(3)},3) {$\bullet$};
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>The graph of the exponential function crossed by a horizontal dashed line at height 3.</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = \exp(x)</m> is drawn on a grid with <m>x</m> from <m>-5</m> to <m>5</m> and <m>y</m> from <m>0</m> to <m>5</m>, together with a dashed horizontal line at <m>y = 3</m> that spans the grid.
+          </p>
+          <p>
+            The curve rises from left to right and meets the dashed line at exactly one point, which is marked with a dot, between <m>x = 1</m> and <m>x = 2</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-horizontal_line_test_exp">
+          <xi:include href="prefigure/exp/horizontal_line_test_exp.xml"/>
+        </prefigure>
       </image>
     </figure>
     <p>
@@ -153,23 +147,24 @@
 	The graph of <m>y = \ln(x)</m>
       </caption>
       <image xml:id="img-graph_log">
-	<latex-image label="tikz-graph_log">
-	  \begin{tikzpicture}
-	  \draw[very thin,color=gray] (-5,-5) grid (5,5);
-
-	  \draw[very thick,->] (-5.2,0) -- (5.2,0) node[right] {$x$};
-	  \draw[very thick,->] (0,-5.2) -- (0,5.2) node[above] {$y$};
-	  
-	  \begin{scope}[domain=-5:5]
-	  \clip (-5,-5)  rectangle (5,5);
-	  \draw [color=blue,thick] plot[smooth,samples=500] ({e^(\x)},\x);
-	  \end{scope}
-
-	  \node at (1,0) {$\bullet$};
-	  \node [above left] at (1,0) {$(1,0)$};
-	  
-	  \end{tikzpicture}
-	</latex-image>
+        <shortdescription>The graph of the natural logarithm, which rises slowly from left to right and passes through the marked point (1, 0).</shortdescription>
+        <description>
+          <p>
+            The graph of <m>y = \ln(x)</m> is drawn on a grid with both <m>x</m> and <m>y</m> from <m>-5</m> to <m>5</m>.
+          </p>
+          <p>
+            The curve lies entirely to the right of the <m>y</m>-axis and crosses the <m>x</m>-axis at the marked and labelled point <m>(1, 0)</m>.
+          </p>
+          <p>
+            As <m>x</m> approaches <m>0</m> from the right, the curve falls steeply and comes very close to the <m>y</m>-axis, leaving the bottom of the grid.
+          </p>
+          <p>
+            For larger <m>x</m> the curve continues to rise but increasingly slowly, reaching a height between <m>1</m> and <m>2</m> at <m>x = 5</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="tikz-graph_log">
+          <xi:include href="prefigure/exp/graph_log.xml"/>
+        </prefigure>
       </image>
     </figure>
   </subsection>
