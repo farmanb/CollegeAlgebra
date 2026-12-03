@@ -38,9 +38,16 @@
     <figure>
       <caption>A circle with <m>(2,2)</m> and <m>(4,4)</m> the endpoints of a diameter.</caption>
       <image width="50%">
-	<latex-image>
-	  <xi:include parse="text" href="../tex/diameter_exercise.tex"/>
-	</latex-image>
+      	<shortdescription>A circle with a diameter whose endpoints are (2,2) and (4,4).</shortdescription>
+      	<description>
+      		<p>
+      			A circle is drawn with a diameter running from the lower left point <m>(2,2)</m> to the upper right point <m>(4,4)</m> on the circle.
+      			Both endpoints are marked with dots and labeled.
+      		</p>
+      	</description>
+      	<prefigure xmlns="https://prefigure.org" label="prefig-wksht-circles-diameter_exercise">
+      		<xi:include href="../prefigure/diameter_exercise.xml"/>
+      	</prefigure>
       </image>
     </figure>
 

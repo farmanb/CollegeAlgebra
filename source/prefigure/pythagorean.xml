@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(230,230)" margins="5">
+  <coordinates bbox="[-0.6,-0.7,1.6,1.5]">
+    <polygon points="[(1,0.25),(0.75,0.25),(0.75,0)]" closed="no" stroke="black" thickness="1"/>
+    <polygon closed="yes" points="[(0,0),(1,0),(1,1)]" stroke="black" thickness="2"/>
+    <point p="(0,0)" size="3" fill="black" stroke="black"/>
+    <point p="(1,0)" size="3" fill="black" stroke="black"/>
+    <point p="(1,1)" size="3" fill="black" stroke="black"/>
+    <path start="(0,-0.05)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(0,-0.11),(0.066,-0.15),(0.22,-0.15)]"/>
+      <lineto point="(0.368,-0.15)"/>
+      <cubic-bezier controls="[(0.456,-0.15),(0.478,-0.21),(0.5,-0.25)]"/>
+      <cubic-bezier controls="[(0.522,-0.21),(0.544,-0.15),(0.632,-0.15)]"/>
+      <lineto point="(0.78,-0.15)"/>
+      <cubic-bezier controls="[(0.934,-0.15),(1,-0.11),(1,-0.05)]"/>
+    </path>
+    <path start="(1.05,0)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(1.11,0),(1.15,0.066),(1.15,0.22)]"/>
+      <lineto point="(1.15,0.368)"/>
+      <cubic-bezier controls="[(1.15,0.456),(1.21,0.478),(1.25,0.5)]"/>
+      <cubic-bezier controls="[(1.21,0.522),(1.15,0.544),(1.15,0.632)]"/>
+      <lineto point="(1.15,0.78)"/>
+      <cubic-bezier controls="[(1.15,0.934),(1.11,1),(1.05,1)]"/>
+    </path>
+    <path start="(0.9646,1.0354)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(0.9222,1.0778),(0.8279,1.0401),(0.6739,0.8861)]"/>
+      <lineto point="(0.5259,0.7381)"/>
+      <cubic-bezier controls="[(0.4379,0.6501),(0.3735,0.6705),(0.3232,0.6768)]"/>
+      <cubic-bezier controls="[(0.3295,0.6265),(0.3499,0.5621),(0.2619,0.4741)]"/>
+      <lineto point="(0.1139,0.3261)"/>
+      <cubic-bezier controls="[(-0.0401,0.1721),(-0.0778,0.0778),(-0.0354,0.0354)]"/>
+    </path>
+    <label anchor="(0.5,-0.29)" alignment="s"><m>a</m></label>
+    <label anchor="(1.29,0.5)" alignment="e"><m>b</m></label>
+    <label anchor="(0.2949,0.7051)" alignment="nw"><m>c</m></label>
+  </coordinates>
+</diagram>

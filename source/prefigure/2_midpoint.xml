@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(480,300)" margins="5">
+  <coordinates bbox="[-1.5,-0.9,7.9,4.4]">
+    <grid hspacing="(0,1,6)" vspacing="(0,1,4)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <line endpoints="[(0,0),(6.1,0)]" stroke="black" thickness="2" arrows="1"/>
+    <line endpoints="[(0,0),(0,4.1)]" stroke="black" thickness="2" arrows="1"/>
+    <label anchor="(6.1,0)" alignment="n"><m>x</m></label>
+    <label anchor="(0,4.1)" alignment="e"><m>y</m></label>
+    <line endpoints="[(2.8,0),(5.8,0)]" stroke="green" thickness="2"/>
+    <line endpoints="[(0,1),(0,2.72)]" stroke="red" thickness="2"/>
+    <line endpoints="[(2.8,-0.07),(2.8,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(2.8,-0.1)" alignment="s"><m>x_1</m></label>
+    <line endpoints="[(5.8,-0.07),(5.8,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(5.8,-0.1)" alignment="s"><m>x_2</m></label>
+    <line endpoints="[(4.3,-0.07),(4.3,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(4.3,-0.1)" alignment="s"><m>\frac{x_1+x_2}{2}</m></label>
+    <line endpoints="[(-0.07,2.72),(0.07,2.72)]" stroke="black" thickness="2"/>
+    <label anchor="(-0.1,2.72)" alignment="w"><m>y_1</m></label>
+    <line endpoints="[(-0.07,1),(0.07,1)]" stroke="black" thickness="2"/>
+    <label anchor="(-0.1,1)" alignment="w"><m>y_2</m></label>
+    <line endpoints="[(-0.07,1.86),(0.07,1.86)]" stroke="black" thickness="2"/>
+    <label anchor="(-0.1,1.86)" alignment="w"><m>\frac{y_1 + y_2}{2}</m></label>
+    <line endpoints="[(2.8,2.72),(5.8,1)]" stroke="blue" thickness="2"/>
+    <line endpoints="[(5.8,1),(2.8,1)]" stroke="green" thickness="2"/>
+    <line endpoints="[(2.8,1),(2.8,2.72)]" stroke="red" thickness="2"/>
+    <point p="(2.8,2.72)" size="3" fill="black" stroke="black" alignment="n"><m>(x_1,y_1)</m></point>
+    <point p="(5.8,1)" size="3" fill="black" stroke="black" alignment="se"><m>(x_2,y_2)</m></point>
+    <point p="(2.8,1)" size="3" fill="black" stroke="black" alignment="sw"><m>(x_1,y_2)</m></point>
+    <point p="(4.3,1)" size="3" fill="black" stroke="black" alignment="s"><m>\left(\frac{x_1 + x_2}{2}, y_2\right)</m></point>
+    <point p="(2.8,1.86)" size="3" fill="black" stroke="black" alignment="w"><m>\left(x_1, \frac{y_1 + y_2}{2}\right)</m></point>
+    <point p="(4.3,1.86)" size="3" fill="black" stroke="black" alignment="ne"><m>\left(\frac{x_1 + x_2}{2},\frac{y_1 + y_2}{2}\right)</m></point>
+  </coordinates>
+</diagram>

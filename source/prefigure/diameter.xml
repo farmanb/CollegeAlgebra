@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(260,260)" margins="5">
+  <coordinates bbox="[-1.3,-1.3,1.3,1.3]">
+    <circle center="(0,0)" radius="1" stroke="black" thickness="1"/>
+    <line endpoints="[(-0.7071,-0.7071),(0.7071,0.7071)]" stroke="black" thickness="1"/>
+    <path start="(-0.0354,0.0354)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(-0.0693,0.0693),(-0.0453,0.1386),(0.0636,0.2475)]"/>
+      <lineto point="(0.1683,0.3521)"/>
+      <cubic-bezier controls="[(0.2305,0.4144),(0.2121,0.4639),(0.2051,0.502)]"/>
+      <cubic-bezier controls="[(0.2432,0.495),(0.2927,0.4766),(0.355,0.5388)]"/>
+      <lineto point="(0.4596,0.6435)"/>
+      <cubic-bezier controls="[(0.5685,0.7524),(0.6378,0.7764),(0.6718,0.7425)]"/>
+    </path>
+    <path start="(-0.7425,-0.6718)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(-0.7764,-0.6378),(-0.7524,-0.5685),(-0.6435,-0.4596)]"/>
+      <lineto point="(-0.5388,-0.355)"/>
+      <cubic-bezier controls="[(-0.4766,-0.2927),(-0.495,-0.2432),(-0.502,-0.2051)]"/>
+      <cubic-bezier controls="[(-0.4639,-0.2121),(-0.4144,-0.2305),(-0.3521,-0.1683)]"/>
+      <lineto point="(-0.2475,-0.0636)"/>
+      <cubic-bezier controls="[(-0.1386,0.0453),(-0.0693,0.0693),(-0.0354,0.0354)]"/>
+    </path>
+    <point p="(0.7071,0.7071)" size="3" fill="black" stroke="black"/>
+    <point p="(0,0)" size="3" fill="black" stroke="black"/>
+    <point p="(-0.7071,-0.7071)" size="3" fill="black" stroke="black"/>
+    <label anchor="(0.1768,0.5303)" alignment="nw"><m>r</m></label>
+    <label anchor="(-0.5303,-0.1768)" alignment="nw"><m>r</m></label>
+  </coordinates>
+</diagram>

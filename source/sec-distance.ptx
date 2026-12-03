@@ -35,9 +35,17 @@
     <figure xml:id="fig-1_distance">
       <caption>The distance from <m>x</m> to <m>y</m> on the number line.</caption>
       <image xml:id="img-1_distance">
-	<latex-image label="tikz-1_distance">
-	  <xi:include parse="text" href="tex/1_distance.tex"/>
-	</latex-image>
+      	<shortdescription>A number line with the segment from x to y highlighted and its length marked.</shortdescription>
+      	<description>
+      		<p>
+      			A horizontal number line has arrows at both ends.
+      			The points <m>x</m> and <m>y</m> are marked with tick marks, with <m>x</m> to the left of <m>y</m>, and the segment between them is highlighted in blue.
+      			A brace above the segment is labeled <m>\abs{x - y}</m>, the distance from <m>x</m> to <m>y</m>.
+      		</p>
+      	</description>
+      	<prefigure xmlns="https://prefigure.org" label="tikz-1_distance">
+      		<xi:include href="prefigure/1_distance.xml"/>
+      	</prefigure>
       </image>
     </figure>
 
@@ -86,39 +94,18 @@
 	<figure xml:id="fig-line_segment">
 	  <caption>The line segment of length <m>\ell</m> connecting <m>(x_1,y_1)</m> and <m>(x_2, y_2)</m></caption>
 	  <image xml:id="img-line_segment">
-	    <latex-image label="tikz-line_segment">
-	      \begin{tikzpicture}
-	      \def\xmin{0}
-	      \def\xmax{5}
-	      \def\ymin{0}
-	      \def\ymax{4}
-
-	      \def\a{2.1}
-	      \def\b{2.72}
-	      \def\c{4.8}
-	      \def\d{1}
-	      
-	      \draw [very thick,->] (\xmin,0) -- (\xmax+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,\ymin) -- (0,\ymax+.1) node [anchor=west] {$y$};
-	      
-	      \path [draw, help lines, opacity=.5]  (\xmin,\ymin) grid (\xmax,\ymax);
-	      \draw [very thick] (\a,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$x_1$};
-	      \draw [very thick] (\c,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$x_2$};
-	      \draw [very thick] (2.5pt,\b) -- +(-5pt,0) node [anchor=east, font=\small] {$y_1$};
-	      \draw [very thick] (2.5pt,\d) -- +(-5pt,0) node [anchor=east, font=\small] {$y_2$};
-	      
-	      \coordinate (P) at (\a,\b);
-	      \coordinate (Q) at (\c,\d);
-
-	      \draw [thick,blue] (P) -- (Q);
-	      \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=0pt] (P) -- (Q) node [midway,above,sloped,yshift=7.2pt,xshift=.2pt] {$\ell$};
-	      
-	      \node at (P) {$\bullet$};
-	      \node at (Q) {$\bullet$};
-	      \node [above] at (P) {$(x_1,y_1)$};
-	      \node [right] at (Q) {$(x_2,y_2)$};
-	      \end{tikzpicture}
-	    </latex-image>
+	  	<shortdescription>A line segment in the first quadrant joining the points (x1,y1) and (x2,y2).</shortdescription>
+	  	<description>
+	  		<p>
+	  			The picture shows the first quadrant with a blue line segment that descends from left to right.
+	  			The upper left endpoint is labeled <m>(x_1,y_1)</m> and the lower right endpoint is labeled <m>(x_2,y_2)</m>.
+	  			The values <m>x_1</m> and <m>x_2</m> are marked on the <m>x</m>-axis and the values <m>y_1</m> and <m>y_2</m> are marked on the <m>y</m>-axis.
+	  			A brace along the segment is labeled <m>\ell</m>, the length of the segment.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="tikz-line_segment">
+	  		<xi:include href="prefigure/distance/line_segment.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </statement>
@@ -133,9 +120,19 @@
     <figure xml:id="fig-2_distance">
       <caption>The triangle formed by adding in the point <m>(x_1, y_2)</m></caption>
       <image xml:id="img-2_distance">
-	<latex-image label="tikz-2_distance">
-	  <xi:include parse="text" href="tex/2_distance.tex"/>
-	</latex-image>
+      	<shortdescription>A right triangle in the first quadrant whose hypotenuse joins (x1,y1) and (x2,y2).</shortdescription>
+      	<description>
+      		<p>
+      			The picture shows the first quadrant with a right triangle whose vertices are <m>(x_1,y_1)</m>, <m>(x_2,y_2)</m>, and <m>(x_1,y_2)</m>.
+      			The vertical side, drawn in red, runs from <m>(x_1,y_2)</m> up to <m>(x_1,y_1)</m> and has length <m>b</m>.
+      			The horizontal side, drawn in green, runs from <m>(x_1,y_2)</m> to <m>(x_2,y_2)</m> and has length <m>a</m>.
+      			The hypotenuse, drawn in blue, joins <m>(x_1,y_1)</m> to <m>(x_2,y_2)</m> and has length <m>\ell</m>.
+      			The red and green sides are also shown as segments of the <m>y</m>-axis from <m>y_2</m> to <m>y_1</m> and of the <m>x</m>-axis from <m>x_1</m> to <m>x_2</m>, with the values <m>x_1</m>, <m>x_2</m>, <m>y_1</m>, and <m>y_2</m> marked.
+      		</p>
+      	</description>
+      	<prefigure xmlns="https://prefigure.org" label="tikz-2_distance">
+      		<xi:include href="prefigure/2_distance.xml"/>
+      	</prefigure>
       </image>
     </figure>
 
@@ -158,9 +155,17 @@
 	<figure xml:id="fig-pythagorean">
 	  <caption>Right triangle with sides of length <m>a</m>, <m>b</m>, and <m>c</m>.</caption>
 	  <image xml:id="img-pythagorean" width="50%">
-	    <latex-image label="tikz-pythagorean">
-	      <xi:include parse="text" href="tex/pythagorean.tex"/>
-	    </latex-image>
+	  	<shortdescription>A right triangle with legs a and b and hypotenuse c.</shortdescription>
+	  	<description>
+	  		<p>
+	  			A right triangle has a horizontal leg of length <m>a</m> and a vertical leg of length <m>b</m>.
+	  			The right angle is marked where the two legs meet at the lower right vertex.
+	  			The hypotenuse, which joins the other two vertices, has length <m>c</m>.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="tikz-pythagorean">
+	  		<xi:include href="prefigure/pythagorean.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </statement>
@@ -229,9 +234,10 @@
 	      Find the length of the line segment that connects these two points.
 	    </p>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="tex/10_10_grid.tex"/>
-	      </latex-image>
+	    	<shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	    	<prefigure xmlns="https://prefigure.org" label="prefig-distance-example_grid">
+	    		<xi:include href="prefigure/10_10_grid.xml"/>
+	    	</prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -284,9 +290,17 @@
       <figure xml:id="fig-perimeter">
 	<caption>The triangle with vertices <m>(1,-1)</m>, <m>(4,-1)</m>, and <m>(1,4)</m></caption>
 	<image width="50%" xml:id="img-perimeter">
-	  <latex-image label="tikz-perimeter">
-	    <xi:include parse="text" href="./tex/perimeter.tex"/>
-	  </latex-image>
+		<shortdescription>A right triangle with vertices (1,4), (4,-1), and (1,-1).</shortdescription>
+		<description>
+			<p>
+				A right triangle is drawn in blue on a grid with <m>x</m> from -2 to 5 and <m>y</m> from -2 to 5.
+				Its vertices are labeled <m>(1,4)</m>, <m>(4,-1)</m>, and <m>(1,-1)</m>.
+				The right angle is at <m>(1,-1)</m>, where a vertical side of length 5 meets a horizontal side of length 3.
+			</p>
+		</description>
+		<prefigure xmlns="https://prefigure.org" label="tikz-perimeter">
+			<xi:include href="prefigure/perimeter.xml"/>
+		</prefigure>
 	</image>
       </figure>
     </exercise>

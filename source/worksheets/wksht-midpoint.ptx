@@ -22,9 +22,10 @@
 	  Find the midpoint of the line segment that connects these two points, then plot it.
 	</p>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	    </latex-image>
+		<shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+		<prefigure xmlns="https://prefigure.org" label="prefig-wksht-midpoint-grid_1">
+			<xi:include href="../prefigure/10_10_grid.xml"/>
+		</prefigure>
 	</image>
       </statement>
     </exercise>
@@ -38,9 +39,10 @@
 	  Find the midpoint of the line segment that connects these two points, then plot it.
 	</p>
 	<image>
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/10_10_grid.tex"/>
-	  </latex-image>
+		<shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+		<prefigure xmlns="https://prefigure.org" label="prefig-wksht-midpoint-grid_2">
+			<xi:include href="../prefigure/10_10_grid.xml"/>
+		</prefigure>
 	</image>
       </statement>
     </exercise>

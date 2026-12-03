@@ -29,9 +29,17 @@
     <figure xml:id="fig-1_midpoint">
       <caption>Midpoint between two numbers</caption>
       <image xml:id="img-1_midpoint">
-	<latex-image label="tikz-1_midpoint">
-	  <xi:include parse="text" href="tex/1_midpoint.tex"/>
-	</latex-image>
+      	<shortdescription>A number line with the segment from x to y highlighted and its midpoint marked.</shortdescription>
+      	<description>
+      		<p>
+      			A horizontal number line has arrows at both ends.
+      			The points <m>x</m> and <m>y</m> are marked with tick marks, with <m>x</m> to the left of <m>y</m>, and the segment between them is highlighted in blue.
+      			A third tick mark halfway between them is labeled <m>\frac{x + y}{2}</m>, the midpoint.
+      		</p>
+      	</description>
+      	<prefigure xmlns="https://prefigure.org" label="tikz-1_midpoint">
+      		<xi:include href="prefigure/1_midpoint.xml"/>
+      	</prefigure>
       </image>
     </figure>
 
@@ -63,9 +71,19 @@
     <figure xml:id="fig-2_midpoint">
       <caption>The triangle formed by adding in the point <m>(x_1, y_2)</m>.</caption>
       <image xml:id="img-2_midpoint">
-	<latex-image label="tikz-2_midpoint">
-	  <xi:include parse="text" href="tex/2_midpoint.tex"/>
-	</latex-image>
+      	<shortdescription>A right triangle in the first quadrant with the midpoints of its horizontal and vertical sides and of its hypotenuse marked.</shortdescription>
+      	<description>
+      		<p>
+      			The picture shows the first quadrant with a right triangle whose vertices are <m>(x_1,y_1)</m>, <m>(x_2,y_2)</m>, and <m>(x_1,y_2)</m>.
+      			The vertical side is drawn in red, the horizontal side in green, and the hypotenuse in blue.
+      			The midpoint of the horizontal side is labeled <m>\left(\frac{x_1 + x_2}{2}, y_2\right)</m>, and the midpoint of the vertical side is labeled <m>\left(x_1, \frac{y_1 + y_2}{2}\right)</m>.
+      			The midpoint of the hypotenuse is labeled <m>\left(\frac{x_1 + x_2}{2},\frac{y_1 + y_2}{2}\right)</m>.
+      			The values <m>x_1</m>, <m>x_2</m>, and <m>\frac{x_1 + x_2}{2}</m> are marked on the <m>x</m>-axis, and the values <m>y_1</m>, <m>y_2</m>, and <m>\frac{y_1 + y_2}{2}</m> are marked on the <m>y</m>-axis.
+      		</p>
+      	</description>
+      	<prefigure xmlns="https://prefigure.org" label="tikz-2_midpoint">
+      		<xi:include href="prefigure/2_midpoint.xml"/>
+      	</prefigure>
       </image>
     </figure>
 
@@ -111,9 +129,10 @@
 	      Use <xref ref="def-2_midpoint" text="title"/> to find the midpoint between to find the midpoint of the line segment connecting these two points, then plot it.
 	    </p>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="tex/10_10_grid.tex"/>
-	      </latex-image>
+	    	<shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
+	    	<prefigure xmlns="https://prefigure.org" label="prefig-midpoint-example_grid">
+	    		<xi:include href="prefigure/10_10_grid.xml"/>
+	    	</prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -128,9 +147,19 @@
       <figure xml:id="fig-2_midpoint_is_midpoint">
 	<caption>The triangle formed by adding in the point <m>(x_1, y_2)</m>.</caption>
 	<image xml:id="img-2_midpoint_is_midpoint">
-	  <latex-image label="tikz--2_midpoint_is_midpoint">
-	    <xi:include parse="text" href="tex/2_midpoint_is_midpoint.tex"/>
-	  </latex-image>
+		<shortdescription>A right triangle in the first quadrant with two smaller shaded triangles that meet at the midpoint of the hypotenuse.</shortdescription>
+		<description>
+			<p>
+				The picture shows the first quadrant with a right triangle whose vertices are <m>(x_1,y_1)</m>, <m>(x_2,y_2)</m>, and <m>(x_1,y_2)</m>.
+				The vertical side has length <m>b</m>, the horizontal side has length <m>a</m>, and the hypotenuse has length <m>c</m>, each marked with a brace.
+				The midpoints of the vertical side, the horizontal side, and the hypotenuse are marked with dots.
+				One small triangle, shaded teal, has the upper left vertex <m>(x_1,y_1)</m>, the midpoint of the vertical side, and the midpoint of the hypotenuse as its vertices.
+				A second small triangle, shaded purple, has the midpoint of the hypotenuse, the midpoint of the horizontal side, and the lower right vertex <m>(x_2,y_2)</m> as its vertices.
+			</p>
+		</description>
+		<prefigure xmlns="https://prefigure.org" label="tikz--2_midpoint_is_midpoint">
+			<xi:include href="prefigure/2_midpoint_is_midpoint.xml"/>
+		</prefigure>
 	</image>
       </figure>
 

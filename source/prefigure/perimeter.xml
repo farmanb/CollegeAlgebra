@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(340,340)" margins="5">
+  <coordinates bbox="[-2.5,-2.8,5.9,5.8]">
+    <grid hspacing="(-2,1,5)" vspacing="(-2,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <line endpoints="[(-2,0),(5.1,0)]" stroke="black" thickness="2" arrows="1"/>
+    <line endpoints="[(0,-2),(0,5.1)]" stroke="black" thickness="2" arrows="1"/>
+    <label anchor="(5.1,0)" alignment="n"><m>x</m></label>
+    <label anchor="(0,5.1)" alignment="e"><m>y</m></label>
+    <polygon closed="yes" points="[(1,4),(4,-1),(1,-1)]" stroke="blue" thickness="1.5"/>
+    <point p="(1,4)" size="3" fill="black" stroke="black" alignment="n"><m>(1,4)</m></point>
+    <point p="(4,-1)" size="3" fill="black" stroke="black" alignment="e"><m>(4,-1)</m></point>
+    <point p="(1,-1)" size="3" fill="black" stroke="black" alignment="s"><m>(1,-1)</m></point>
+  </coordinates>
+</diagram>

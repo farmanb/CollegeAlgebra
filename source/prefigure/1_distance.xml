@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(330,110)" margins="5">
+  <coordinates bbox="[-5.5,-1,5.5,2.2]">
+    <line endpoints="[(-5,0),(5,0)]" stroke="black" thickness="2" arrows="2"/>
+    <line endpoints="[(-3,0),(4,0)]" stroke="blue" thickness="2"/>
+    <line endpoints="[(-3,-0.07),(-3,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(-3,-0.1)" alignment="s"><m>x</m></label>
+    <line endpoints="[(4,-0.07),(4,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(4,-0.1)" alignment="s"><m>y</m></label>
+    <path start="(-3,0.15)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(-3,0.24),(-2.73,0.3),(-2.1,0.3)]"/>
+      <lineto point="(-0.04,0.3)"/>
+      <cubic-bezier controls="[(0.32,0.3),(0.41,0.39),(0.5,0.45)]"/>
+      <cubic-bezier controls="[(0.59,0.39),(0.68,0.3),(1.04,0.3)]"/>
+      <lineto point="(3.1,0.3)"/>
+      <cubic-bezier controls="[(3.73,0.3),(4,0.24),(4,0.15)]"/>
+    </path>
+    <label anchor="(0.5,0.49)" alignment="n"><m>|x - y|</m></label>
+  </coordinates>
+</diagram>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<worksheet xml:id="wksht-plotting" component="notes">
+<worksheet xml:id="wksht-plotting" xmlns:xi="http://www.w3.org/2001/XInclude" component="notes">
   <title>Worksheet: Graphing Equations</title>
   <objectives>
     <ul>
@@ -17,24 +17,17 @@
     <figure>
       <caption>Graph of <m>2x - 3y = 6</m>.</caption>
       <image width="50%">
-	<latex-image label="wksht-plotting-img-2x_neg_3y_eq_6">
-	  \begin{tikzpicture}[domain=-5:5]
-	  \draw[very thin,color=gray] (-5,-5) grid (5,5);
-	  \draw[->,very thick] (0,-5) -- (0,5.1) node [above] {$y$};
-	  \draw[->,very thick](-5,0) -- (5.1,0) node [right] {$x$};
-	  \foreach \i in {1,...,5} 
-	  \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	  (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	  (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-	  (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-
-	  \begin{scope}
-	  \clip (-5,-5) rectangle (5,5);
-	  \draw[smooth,color=blue,very thick] plot (\x, 2/3*\x - 2);
-	  \end{scope}
-	  
-	  \end{tikzpicture}
-	</latex-image>
+      	<shortdescription>A rising line with small positive slope that crosses the axes at (3,0) and (0,-2).</shortdescription>
+      	<description>
+      		<p>
+      			The graph of <m>2x - 3y = 6</m> is a straight line that rises from left to right on a grid from -5 to 5 in both directions.
+      			The line crosses the <m>y</m>-axis at <m>(0,-2)</m> and the <m>x</m>-axis at <m>(3,0)</m>.
+      			It enters the grid at the bottom near <m>x = -4.5</m> and leaves at the right edge near <m>y = 1.3</m>.
+      		</p>
+      	</description>
+      	<prefigure xmlns="https://prefigure.org" label="prefig-wksht-graphing_eqs-2x_neg_3y_eq_6">
+      		<xi:include href="../prefigure/graphing_eqs/ex_graphing_setup.xml"/>
+      	</prefigure>
       </image>
     </figure>
   </introduction>

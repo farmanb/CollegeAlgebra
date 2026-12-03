@@ -53,9 +53,17 @@
 	Find the perimeter of the triangle below.
       </p>
 	<image width="50%">
-	  <latex-image>
-	    <xi:include parse="text" href="../tex/perimeter.tex"/>
-	  </latex-image>
+		<shortdescription>A right triangle with vertices (1,4), (4,-1), and (1,-1).</shortdescription>
+		<description>
+			<p>
+				A right triangle is drawn in blue on a grid with <m>x</m> from -2 to 5 and <m>y</m> from -2 to 5.
+				Its vertices are labeled <m>(1,4)</m>, <m>(4,-1)</m>, and <m>(1,-1)</m>.
+				The right angle is at <m>(1,-1)</m>, where a vertical side of length 5 meets a horizontal side of length 3.
+			</p>
+		</description>
+		<prefigure xmlns="https://prefigure.org" label="prefig-wksht-distance-perimeter">
+			<xi:include href="../prefigure/perimeter.xml"/>
+		</prefigure>
 	</image>
     </exercise>
   </page>

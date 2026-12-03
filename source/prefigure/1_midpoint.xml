@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(330,100)" margins="5">
+  <coordinates bbox="[-5.5,-1.1,5.5,1]">
+    <line endpoints="[(-5,0),(5,0)]" stroke="black" thickness="2" arrows="2"/>
+    <line endpoints="[(-3,0),(4,0)]" stroke="blue" thickness="2"/>
+    <line endpoints="[(-3,-0.07),(-3,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(-3,-0.1)" alignment="s"><m>x</m></label>
+    <line endpoints="[(4,-0.07),(4,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(4,-0.1)" alignment="s"><m>y</m></label>
+    <line endpoints="[(0.5,-0.07),(0.5,0.07)]" stroke="black" thickness="2"/>
+    <label anchor="(0.5,-0.1)" alignment="s"><m>\frac{x + y}{2}</m></label>
+  </coordinates>
+</diagram>

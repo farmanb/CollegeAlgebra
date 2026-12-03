@@ -22,9 +22,17 @@
   <figure xml:id="fig-circle_def">
     <caption>The circle of radius <m>r</m> centered at <m>(h,k)</m>.</caption>
     <image xml:id="img-circle_def" width="50%">
-      <latex-image label="tikz-circle_def">
-	<xi:include parse="text" href="tex/circle_def.tex"/>
-      </latex-image>
+    	<shortdescription>A circle with a radius drawn from its center (h,k) to a point (x,y) on the circle.</shortdescription>
+    	<description>
+    		<p>
+    			A circle is drawn with its center labeled <m>(h,k)</m>.
+    			A segment runs from the center to a point on the circle in the upper right that is labeled <m>(x,y)</m>.
+    			A brace along the segment is labeled <m>r</m>, the radius of the circle.
+    		</p>
+    	</description>
+    	<prefigure xmlns="https://prefigure.org" label="tikz-circle_def">
+    		<xi:include href="prefigure/circle_def.xml"/>
+    	</prefigure>
     </image>
   </figure>
   
@@ -73,9 +81,17 @@
   <figure xml:id="fig-diameter">
     <caption>A diameter of the circle of radius <m>r</m> centered at <m>(h,k)</m>.</caption>
     <image xml:id="img-diameter" width="50%">
-      <latex-image label="tikz-diameter">
-	<xi:include parse="text" href="tex/diameter.tex"/>
-      </latex-image>
+    	<shortdescription>A circle with a diameter drawn through its center, each half marked with the radius r.</shortdescription>
+    	<description>
+    		<p>
+    			A circle is drawn with a diameter running from a point on the circle in the lower left to the point on the circle in the upper right.
+    			The center of the circle lies on the diameter, and the center and both endpoints are marked with dots.
+    			Each half of the diameter is marked with a brace labeled <m>r</m>, the radius of the circle.
+    		</p>
+    	</description>
+    	<prefigure xmlns="https://prefigure.org" label="tikz-diameter">
+    		<xi:include href="prefigure/diameter.xml"/>
+    	</prefigure>
     </image>
   </figure>
 
@@ -112,9 +128,16 @@
       <figure xml:id="fig-diameter_exercise">
 	<caption>A circle with <m>(2,2)</m> and <m>(4,4)</m> the endpoints of a diameter.</caption>
 	<image xml:id="img-diameter_exercise" width="50%">
-	  <latex-image>
-	    <xi:include parse="text" href="./tex/diameter_exercise.tex"/>
-	  </latex-image>
+		<shortdescription>A circle with a diameter whose endpoints are (2,2) and (4,4).</shortdescription>
+		<description>
+			<p>
+				A circle is drawn with a diameter running from the lower left point <m>(2,2)</m> to the upper right point <m>(4,4)</m> on the circle.
+				Both endpoints are marked with dots and labeled.
+			</p>
+		</description>
+		<prefigure xmlns="https://prefigure.org" label="prefig-circles-diameter_exercise">
+			<xi:include href="prefigure/diameter_exercise.xml"/>
+		</prefigure>
 	</image>
       </figure>
     </exercise>

@@ -135,9 +135,18 @@
       <figure xml:id="fig-graph_2x_minus_2">
 	<caption>The graph of the equation <m>y = 2x - 2</m>.</caption>
 	<image xml:id="img-graph_2x_minus_2">
-	  <latex-image label="tikz-graph_2x_minus_2">
-	    <xi:include parse="text" href="tex/y_2x-2-with_points.tex"/>
-	  </latex-image>
+		<shortdescription>A rising line that passes through the labeled points (-1,-4), (0,-2), (1,0), (2,2), and (3,4).</shortdescription>
+		<description>
+			<p>
+				The graph of <m>y = 2x - 2</m> is a straight line that rises from left to right on a grid from -5 to 5 in both directions.
+				The line crosses the <m>y</m>-axis at the labeled point <m>(0,-2)</m> and the <m>x</m>-axis at the labeled point <m>(1,0)</m>.
+				The points <m>(-1,-4)</m>, <m>(2,2)</m>, and <m>(3,4)</m> are also labeled, and each lies on the line.
+				A further point on the line is labeled <m>(x,2x-2)</m> to represent a general point with <m>x</m>-coordinate <m>x</m>, and it is drawn near <m>x = 2.5</m>.
+			</p>
+		</description>
+		<prefigure xmlns="https://prefigure.org" label="tikz-graph_2x_minus_2">
+			<xi:include href="prefigure/y_2x-2-with_points.xml"/>
+		</prefigure>
 	</image>
       </figure>
     </example>
@@ -152,9 +161,17 @@
 	<figure>
 	  <caption>The graph of the equation <m>y = 2x - 2</m>.</caption>
 	  <image width="50%">
-	    <latex-image>
-	      <xi:include parse="text" href="tex/y_2x_-2.tex"/>
-	    </latex-image>
+	  	<shortdescription>A rising line on a coordinate grid with no points labeled.</shortdescription>
+	  	<description>
+	  		<p>
+	  			The graph of <m>y = 2x - 2</m> is a straight line that rises from left to right on a grid from -5 to 5 in both directions.
+	  			The line crosses the <m>y</m>-axis at <m>(0,-2)</m> and the <m>x</m>-axis at <m>(1,0)</m>, although neither point is marked on the picture.
+	  			The line enters the grid at the bottom near <m>x = -1.5</m> and leaves at the top near <m>x = 3.5</m>.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-y_2x_minus_2">
+	  		<xi:include href="prefigure/y_2x_-2.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </introduction>
@@ -203,9 +220,15 @@
 	    The graph of <m>y = 0</m>
 	  </caption>
 	  <image xml:id="img-x_axis">
-	    <latex-image label="tikz-x_axis">
-	      <xi:include parse="text" href="tex/x_axis.tex"/>
-	    </latex-image>
+	  	<shortdescription>The horizontal axis of a coordinate grid drawn in blue.</shortdescription>
+	  	<description>
+	  		<p>
+	  			The graph of <m>y = 0</m> is the horizontal line that lies along the <m>x</m>-axis, drawn in blue on a grid from -5 to 5 in both directions.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="tikz-x_axis">
+	  		<xi:include href="prefigure/x_axis.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -225,23 +248,17 @@
 	<figure xml:id="fig-horiz_line">
 	  <caption>The graph of <m>y = \frac{7}{3}</m>.</caption>
 	  <image xml:id="img-horiz_line">
-	    <latex-image label="tikz-horiz_line">
-	      \begin{tikzpicture}
-	      \def\size{5}
-
-	      \path [draw, help lines, opacity=.5]  (-\size,0) grid (\size,\size);
-
-	      \foreach \i in {1,...,\size} 
-	      \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	      (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	      (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$};
-	      
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,0) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \draw [thick,blue] (-5, 7/3) -- (5,7/3);
-	      \end{tikzpicture}
-	    </latex-image>
+	  	<shortdescription>A horizontal line in the upper half of the plane at height about 2.3.</shortdescription>
+	  	<description>
+	  		<p>
+	  			The graph of <m>y = \frac{7}{3}</m> is a horizontal line drawn on a grid that shows <m>x</m> from -5 to 5 and <m>y</m> from 0 to 5.
+	  			The line lies between 2 and 3 on the <m>y</m>-axis, at height <m>\frac{7}{3}</m>.
+	  			It extends across the full width of the grid.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="tikz-horiz_line">
+	  		<xi:include href="prefigure/graphing_eqs/horiz_line.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -256,9 +273,10 @@
 	      Graph the equation <m>y = 0</m>.
 	    </p>
 	    <image xml:id="img-wksht-horizontal_lines_example-5_5_grid">
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-horiz_example_grid_1">
+	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    	</prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -270,9 +288,10 @@
 	      Graph the equation <m>3y = 7</m>.
 	    </p>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-horiz_example_grid_2">
+	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    	</prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -303,9 +322,15 @@
 	<figure xml:id="fig-y_axis">
 	  <caption>The graph of <m>x = 0</m></caption>
 	  <image xml:id="img-y_axis">
-	    <latex-image label="tikz-y_axis">
-	      <xi:include parse="text" href="tex/y_axis.tex"/>
-	    </latex-image>
+	  	<shortdescription>The vertical axis of a coordinate grid drawn in blue.</shortdescription>
+	  	<description>
+	  		<p>
+	  			The graph of <m>x = 0</m> is the vertical line that lies along the <m>y</m>-axis, drawn in blue on a grid from -5 to 5 in both directions.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="tikz-y_axis">
+	  		<xi:include href="prefigure/y_axis.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -326,24 +351,16 @@
 	<figure xml:id="fig-vert_line">
 	  <caption>The graph of <m>x = \frac{2}{3}</m>.</caption>
 	  <image xml:id="img-vert_line">
-	    <latex-image label="tikz-vert_line">
-	      \begin{tikzpicture}
-	      \def\size{5}
-
-	      \path [draw, help lines, opacity=.5]  (-\size,-\size) grid (\size,\size);
-
-	      \foreach \i in {1,...,\size} 
-	      \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	      (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	      (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-	      (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-
-	      \draw [very thick,->] (-\size,0) -- (\size+.1,0) node [anchor=south] {$x$};
-	      \draw [very thick,->] (0,-\size) -- (0,\size+.1) node [anchor=west] {$y$};
-
-	      \draw [thick,blue] (2/3, -5) -- (2/3,5);
-	      \end{tikzpicture}
-	    </latex-image>
+	  	<shortdescription>A vertical line just to the right of the vertical axis.</shortdescription>
+	  	<description>
+	  		<p>
+	  			The graph of <m>x = \frac{2}{3}</m> is a vertical line drawn on a grid from -5 to 5 in both directions.
+	  			The line lies between 0 and 1 on the <m>x</m>-axis, closer to 1 than to 0, and it extends across the full height of the grid.
+	  		</p>
+	  	</description>
+	  	<prefigure xmlns="https://prefigure.org" label="tikz-vert_line">
+	  		<xi:include href="prefigure/graphing_eqs/vert_line.xml"/>
+	  	</prefigure>
 	  </image>
 	</figure>
       </solution>
@@ -358,9 +375,10 @@
 	      Graph the equation <m>x = 0</m>.
 	    </p>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-vert_example_grid_1">
+	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    	</prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -372,9 +390,10 @@
 	      Graph the equation <m>3x = 2</m>.
 	    </p>
 	    <image>
-	      <latex-image>
-		<xi:include parse="text" href="tex/5_5_grid.tex"/>
-	      </latex-image>
+	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
+	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-vert_example_grid_2">
+	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    	</prefigure>
 	    </image>
 	  </statement>
 	</example>
@@ -394,24 +413,17 @@
       <figure xml:id="fig-ex-graphing-setup">
 	<caption>Graph of <m>2x - 3y = 6</m>.</caption>
 	<image width="50%" xml:id="img-ex-graphing-setup">
-	  <latex-image label="tikz-ex-graphing-setup">
-	    \begin{tikzpicture}[domain=-5:5]
-	    \draw[very thin,color=gray] (-5,-5) grid (5,5);
-	    \draw[->,very thick] (0,-5) -- (0,5.1) node [above] {$y$};
-	    \draw[->,very thick](-5,0) -- (5.1,0) node [right] {$x$};
-	    \foreach \i in {1,...,5} 
-	    \draw [very thick] (\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$\i$}
-	    (-\i,2.5pt) -- +(0,-5pt) node [anchor=north, font=\small] {$-\i$} 
-	    (2.5pt,\i) -- +(-5pt,0) node [anchor=east, font=\small] {$\i$}
-	    (2.5pt,-\i) -- +(-5pt,0) node [anchor=east, font=\small] {$-\i$};
-
-	    \begin{scope}
-	    \clip (-5,-5) rectangle (5,5);
-	    \draw[smooth,color=blue,very thick] plot (\x, 2/3*\x - 2);
-	    \end{scope}
-	    
-	    \end{tikzpicture}
-	  </latex-image>
+		<shortdescription>A rising line with small positive slope that crosses the axes at (3,0) and (0,-2).</shortdescription>
+		<description>
+			<p>
+				The graph of <m>2x - 3y = 6</m> is a straight line that rises from left to right on a grid from -5 to 5 in both directions.
+				The line crosses the <m>y</m>-axis at <m>(0,-2)</m> and the <m>x</m>-axis at <m>(3,0)</m>.
+				It enters the grid at the bottom near <m>x = -4.5</m> and leaves at the right edge near <m>y = 1.3</m>.
+			</p>
+		</description>
+		<prefigure xmlns="https://prefigure.org" label="tikz-ex-graphing-setup">
+			<xi:include href="prefigure/graphing_eqs/ex_graphing_setup.xml"/>
+		</prefigure>
 	</image>
       </figure>
     </introduction>
