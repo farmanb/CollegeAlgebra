@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <definition>f(x)=1/x^2</definition>
+  <coordinates bbox="[-4.6,-4.6,4.6,4.6]">
+    <grid hspacing="(-4,1,4)" vspacing="(-4,1,4)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(1/2,4)" N="300" stroke="blue" thickness="2"/>
+    <graph function="f" domain="(-4,-1/2)" N="300" stroke="blue" thickness="2"/>
+    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se">
+      <m>(0,0)</m>
+    </point>
+  </coordinates>
+</diagram>

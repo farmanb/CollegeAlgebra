@@ -31,9 +31,21 @@
 	<caption>The graph of <m>y = x</m>.</caption>
 	
 	<image xml:id="img-line">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/line.tex"/>
-	  </latex-image>
+	  <shortdescription>A line through the origin that rises from left to right.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = x</m> is a straight line passing through the origin <m>(0, 0)</m> with slope 1.
+	    </p>
+	    <p>
+	      It rises at a 45 degree angle, passing through points such as <m>(-4, -4)</m>, <m>(-1, -1)</m>, <m>(1, 1)</m>, and <m>(4, 4)</m>.
+	    </p>
+	    <p>
+	      The line continues without bound in both directions, so there are no endpoints.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-line">
+	    <xi:include href="prefigure/basic_functions/line.xml"/>
+	  </prefigure>
 	</image>
       </figure>
       
@@ -41,9 +53,21 @@
 	<caption>The graph of <m>y = x^2</m>.</caption>
 
 	<image xml:id="img-parabola">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/parabola.tex"/>
-	  </latex-image>
+	  <shortdescription>A U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = x^2</m> is a parabola that opens upward with its vertex at the origin <m>(0, 0)</m>.
+	    </p>
+	    <p>
+	      The curve is symmetric about the y-axis and passes through <m>(-2, 4)</m>, <m>(-1, 1)</m>, <m>(1, 1)</m>, and <m>(2, 4)</m>.
+	    </p>
+	    <p>
+	      All <m>y</m>-values are nonnegative, and the curve rises without bound as <m>x</m> moves away from 0 in either direction.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-parabola">
+	    <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	  </prefigure>
 	</image>
 	
       </figure>
@@ -52,9 +76,21 @@
 	<title>the graph of <m>y = x^3</m></title>
 	<caption>The graph of <m>y = x^3</m>.</caption>
 	<image xml:id="img-cubic">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/cubic.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve that rises from left to right, flattening at the origin.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = x^3</m> passes through the origin <m>(0, 0)</m>, where it flattens briefly before continuing.
+	    </p>
+	    <p>
+	      It lies below the x-axis for negative <m>x</m> and above the x-axis for positive <m>x</m>.
+	    </p>
+	    <p>
+	      The curve passes through <m>(-1, -1)</m> and <m>(1, 1)</m>, and it rises steeply, falling without bound to the left and rising without bound to the right.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-cubic">
+	    <xi:include href="prefigure/basic_functions/cubic.xml"/>
+	  </prefigure>
 	</image>
 	
       </figure>
@@ -63,9 +99,21 @@
 	<caption>The graph of <m>y = x^4</m>.</caption>
 	
 	<image xml:id="img-quartic">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/quartic.tex"/>
-	  </latex-image>
+	  <shortdescription>A flat-bottomed U-shaped curve opening upward with its lowest point at the origin.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = x^4</m> has its lowest point at the origin <m>(0, 0)</m> and opens upward.
+	    </p>
+	    <p>
+	      The curve is symmetric about the y-axis and passes through <m>(-1, 1)</m> and <m>(1, 1)</m>.
+	    </p>
+	    <p>
+	      It is flatter than the parabola <m>y = x^2</m> near the origin and steeper away from it, and it rises without bound in both directions.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-quartic">
+	    <xi:include href="prefigure/basic_functions/quartic.xml"/>
+	  </prefigure>
 	</image>
 	
       </figure>
@@ -73,9 +121,21 @@
       <figure xml:id="fig-quintic">
 	<caption>The graph of <m>y = x^5</m>.</caption>
 	<image xml:id="img-quintic">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/quintic.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve that rises from left to right, very flat at the origin and steep away from it.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = x^5</m> passes through the origin <m>(0, 0)</m>, where it is very flat.
+	    </p>
+	    <p>
+	      It lies below the x-axis for negative <m>x</m> and above the x-axis for positive <m>x</m>, passing through <m>(-1, -1)</m> and <m>(1, 1)</m>.
+	    </p>
+	    <p>
+	      It is flatter than <m>y = x^3</m> near the origin and steeper away from it, falling without bound to the left and rising without bound to the right.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-quintic">
+	    <xi:include href="prefigure/basic_functions/quintic.xml"/>
+	  </prefigure>
 	</image>
 	
       </figure>
@@ -87,9 +147,21 @@
       <figure xml:id="fig-sq_root">
 	<caption>The graph of <m>y = \sqrt{x}</m>.</caption>
 	<image xml:id="img-sq_root">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/sq_root.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve starting at the origin and rising slowly to the right.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \sqrt{x}</m> starts at the origin <m>(0, 0)</m> and is defined only for <m>x</m> greater than or equal to 0.
+	    </p>
+	    <p>
+	      It rises to the right, passing through <m>(1, 1)</m> and <m>(4, 2)</m>, and it becomes less steep as <m>x</m> increases.
+	    </p>
+	    <p>
+	      The curve is vertical at the origin and rises without bound, though slowly.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-sq_root">
+	    <xi:include href="prefigure/basic_functions/sq_root.xml"/>
+	  </prefigure>
 	</image>
 	
       </figure>
@@ -98,9 +170,21 @@
 	<caption>The graph of <m>y = \sqrt[3]{x}</m>.</caption>
 	
 	<image xml:id="img-cube_root">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/cube_root.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve through the origin rising from left to right, steep at the origin and flattening out.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \sqrt[3]{x}</m> passes through the origin <m>(0, 0)</m> and is defined for all real numbers <m>x</m>.
+	    </p>
+	    <p>
+	      It passes through <m>(-1, -1)</m> and <m>(1, 1)</m>, so it lies below the x-axis for negative <m>x</m> and above it for positive <m>x</m>.
+	    </p>
+	    <p>
+	      The curve is vertical at the origin and becomes less steep as <m>x</m> moves away from 0 in either direction.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-cube_root">
+	    <xi:include href="prefigure/basic_functions/cube_root.xml"/>
+	  </prefigure>
 	</image>
       </figure>
 
@@ -108,18 +192,42 @@
 	<caption>The graph of <m>y = \sqrt[4]{x}</m>.</caption>
 
 	<image xml:id="img-fourth_root">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/fourth_root.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve starting at the origin and rising to the right, steeper than the square root.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \sqrt[4]{x}</m> starts at the origin <m>(0, 0)</m> and is defined only for <m>x</m> greater than or equal to 0.
+	    </p>
+	    <p>
+	      It passes through <m>(1, 1)</m>, and it rises to the right while becoming less steep as <m>x</m> increases.
+	    </p>
+	    <p>
+	      The curve is vertical at the origin and rises without bound, though very slowly.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-fourth_root">
+	    <xi:include href="prefigure/basic_functions/fourth_root.xml"/>
+	  </prefigure>
 	</image>
       </figure>
 
       <figure xml:id="fig-fifth_root">
 	<caption>The graph of <m>y = \sqrt[5]{x}</m>.</caption>
 	<image xml:id="img-fifth_root">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/fifth_root.tex"/>
-	  </latex-image>
+	  <shortdescription>A curve through the origin rising from left to right, steep at the origin and flattening out.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \sqrt[5]{x}</m> passes through the origin <m>(0, 0)</m> and is defined for all real numbers <m>x</m>.
+	    </p>
+	    <p>
+	      It passes through <m>(-1, -1)</m> and <m>(1, 1)</m>, so it lies below the x-axis for negative <m>x</m> and above it for positive <m>x</m>.
+	    </p>
+	    <p>
+	      The curve is vertical at the origin and becomes less steep as <m>x</m> moves away from 0 in either direction.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-fifth_root">
+	    <xi:include href="prefigure/basic_functions/fifth_root.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </section>
@@ -131,9 +239,24 @@
 	<caption>The graph of <m>y = \frac{1}{x}</m>.</caption>
 	
 	<image xml:id="img-1_x">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/1_x.tex"/>
-	  </latex-image>
+	  <shortdescription>Two curves, one in the first quadrant and one in the third, approaching both axes.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \frac{1}{x}</m> has two separate pieces, one in the first quadrant and one in the third quadrant.
+	    </p>
+	    <p>
+	      It passes through <m>(1, 1)</m> and <m>(-1, -1)</m>, and it has no <m>x</m>-intercept or <m>y</m>-intercept.
+	    </p>
+	    <p>
+	      The y-axis (the line <m>x = 0</m>) is a vertical asymptote and the x-axis (the line <m>y = 0</m>) is a horizontal asymptote.
+	    </p>
+	    <p>
+	      The right piece decreases from very large values near <m>x = 0</m> toward 0 as <m>x</m> grows, and the left piece falls from near 0 toward very negative values as <m>x</m> approaches 0 from the left.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-1_x">
+	    <xi:include href="prefigure/basic_functions/1_x.xml"/>
+	  </prefigure>
 	</image>
       </figure>
 
@@ -141,9 +264,21 @@
 	<caption>The graph of <m>y = \frac{1}{x^2}</m>.</caption>
 	
 	<image xml:id="img-1_x_2">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/1_x_2.tex"/>
-	  </latex-image>
+	  <shortdescription>Two curves above the x-axis, one on each side of the y-axis, both approaching the axes.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \frac{1}{x^2}</m> has two separate pieces that both lie above the x-axis, one for negative <m>x</m> and one for positive <m>x</m>.
+	    </p>
+	    <p>
+	      The curve is symmetric about the y-axis and passes through <m>(-1, 1)</m> and <m>(1, 1)</m>, and it has no <m>x</m>-intercept or <m>y</m>-intercept.
+	    </p>
+	    <p>
+	      The y-axis (the line <m>x = 0</m>) is a vertical asymptote, where the curve rises without bound on both sides, and the x-axis (the line <m>y = 0</m>) is a horizontal asymptote.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-1_x_2">
+	    <xi:include href="prefigure/basic_functions/1_x_2.xml"/>
+	  </prefigure>
 	</image>
       </figure>
 
@@ -151,9 +286,24 @@
 	<caption>The graph of <m>y = \frac{1}{x^3}</m>.</caption>
 	
 	<image xml:id="img-1_x_3">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/1_x_3.tex"/>
-	  </latex-image>
+	  <shortdescription>Two curves, one in the first quadrant and one in the third, approaching both axes.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \frac{1}{x^3}</m> has two separate pieces, one in the first quadrant and one in the third quadrant.
+	    </p>
+	    <p>
+	      It passes through <m>(1, 1)</m> and <m>(-1, -1)</m>, and it has no <m>x</m>-intercept or <m>y</m>-intercept.
+	    </p>
+	    <p>
+	      The y-axis (the line <m>x = 0</m>) is a vertical asymptote and the x-axis (the line <m>y = 0</m>) is a horizontal asymptote.
+	    </p>
+	    <p>
+	      The curve is closer to the axes than the graph of <m>y = \frac{1}{x}</m>, falling toward 0 more quickly as <m>x</m> moves away from 0.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-1_x_3">
+	    <xi:include href="prefigure/basic_functions/1_x_3.xml"/>
+	  </prefigure>
 	</image>
       </figure>
 
@@ -161,9 +311,24 @@
 	<caption>The graph of <m>y = \frac{1}{x^4}</m>.</caption>
 	
 	<image xml:id="img-1_x_4">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/1_x_4.tex"/>
-	  </latex-image>
+	  <shortdescription>Two curves above the x-axis, one on each side of the y-axis, both approaching the axes.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \frac{1}{x^4}</m> has two separate pieces that both lie above the x-axis, one for negative <m>x</m> and one for positive <m>x</m>.
+	    </p>
+	    <p>
+	      The curve is symmetric about the y-axis and passes through <m>(-1, 1)</m> and <m>(1, 1)</m>, and it has no <m>x</m>-intercept or <m>y</m>-intercept.
+	    </p>
+	    <p>
+	      The y-axis (the line <m>x = 0</m>) is a vertical asymptote, where the curve rises without bound on both sides, and the x-axis (the line <m>y = 0</m>) is a horizontal asymptote.
+	    </p>
+	    <p>
+	      The curve hugs the axes more tightly than the graph of <m>y = \frac{1}{x^2}</m>.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-1_x_4">
+	    <xi:include href="prefigure/basic_functions/1_x_4.xml"/>
+	  </prefigure>
 	</image>
       </figure>
 
@@ -171,9 +336,24 @@
 	<caption>The graph of <m>y = \frac{1}{x^5}</m>.</caption>
 	
 	<image xml:id="img-1_x_5">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/1_x_5.tex"/>
-	  </latex-image>
+	  <shortdescription>Two curves, one in the first quadrant and one in the third, approaching both axes.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \frac{1}{x^5}</m> has two separate pieces, one in the first quadrant and one in the third quadrant.
+	    </p>
+	    <p>
+	      It passes through <m>(1, 1)</m> and <m>(-1, -1)</m>, and it has no <m>x</m>-intercept or <m>y</m>-intercept.
+	    </p>
+	    <p>
+	      The y-axis (the line <m>x = 0</m>) is a vertical asymptote and the x-axis (the line <m>y = 0</m>) is a horizontal asymptote.
+	    </p>
+	    <p>
+	      The curve hugs the axes more tightly than the graph of <m>y = \frac{1}{x^3}</m>.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-1_x_5">
+	    <xi:include href="prefigure/basic_functions/1_x_5.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </section>
@@ -185,9 +365,21 @@
 	<caption>The graph of <m>y = \abs{x}</m>.</caption>
 	
 	<image xml:id="img-abs_val">
-	  <latex-image>
-	    <xi:include parse="text" href="tex/basic_functions/abs_val.tex"/>
-	  </latex-image>
+	  <shortdescription>A V-shaped graph with its corner at the origin.</shortdescription>
+	  <description>
+	    <p>
+	      The graph of <m>y = \abs{x}</m> is V-shaped with its lowest point, a sharp corner, at the origin <m>(0, 0)</m>.
+	    </p>
+	    <p>
+	      It consists of the line <m>y = -x</m> for <m>x</m> less than 0 and the line <m>y = x</m> for <m>x</m> greater than or equal to 0.
+	    </p>
+	    <p>
+	      The graph is symmetric about the y-axis, passes through <m>(-1, 1)</m> and <m>(1, 1)</m>, and all <m>y</m>-values are nonnegative.
+	    </p>
+	  </description>
+	  <prefigure xmlns="https://prefigure.org" label="prefig-abs_val">
+	    <xi:include href="prefigure/basic_functions/abs_val.xml"/>
+	  </prefigure>
 	</image>
       </figure>
     </section>
