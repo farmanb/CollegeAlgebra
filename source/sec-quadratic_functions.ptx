@@ -377,7 +377,7 @@
           </p>
         </description>
         <prefigure xmlns="https://prefigure.org" label="prefig-quadratic_functions-parabola">
-          <xi:include href="prefigure/basic_functions/parabola.xml"/>
+          <xi:include href="prefigure/basic_functions/parabola-wide.xml"/>
         </prefigure>
       </image>
     </figure>

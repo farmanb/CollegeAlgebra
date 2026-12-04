@@ -47,7 +47,7 @@
           </p>
         </description>
         <prefigure xmlns="https://prefigure.org" label="prefig-wksht-linear_functions-grid">
-          <xi:include href="../prefigure/10_10_grid.xml"/>
+          <xi:include href="../prefigure/10_10_grid-wide.xml"/>
         </prefigure>
       </image>
     </exercise>

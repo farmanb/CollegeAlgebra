@@ -410,7 +410,7 @@
 	      </p>
 	    </description>
 	    <prefigure xmlns="https://prefigure.org" label="tikz-kinematic">
-	      <xi:include href="prefigure/change/kinematic.xml"/>
+	      <xi:include href="prefigure/change/kinematic-wide.xml"/>
 	    </prefigure>
 	  </image>
 	</figure>

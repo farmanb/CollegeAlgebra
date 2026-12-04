@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A copy of kinematic.xml sized for display at full text width. Keep the two in step. -->
+<diagram xmlns="https://prefigure.org" dimensions="(600,550)" margins="5">
+  <definition>h(x)=-x^2+2*x</definition>
+  <coordinates bbox="[-0.55,-0.4,2.5,2.4]">
+    <grid hspacing="(0,1,2)" vspacing="(0,1,2)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="h" domain="(0,2)" N="300" stroke="blue" thickness="2"/>
+    <point p="(0,0)" size="3" fill="blue" stroke="blue" alignment="sw">
+      <m>(0,0)</m>
+    </point>
+    <point p="(2,0)" size="3" fill="blue" stroke="blue" alignment="se">
+      <m>(2,0)</m>
+    </point>
+    <point p="(1,1)" size="3" fill="blue" stroke="blue" alignment="n">
+      <m>(1,1)</m>
+    </point>
+  </coordinates>
+</diagram>

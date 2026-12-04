@@ -275,7 +275,7 @@
 	    <image xml:id="img-wksht-horizontal_lines_example-5_5_grid">
 	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
 	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-horiz_example_grid_1">
-	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    		<xi:include href="prefigure/5_5_grid-wide.xml"/>
 	    	</prefigure>
 	    </image>
 	  </statement>
@@ -290,7 +290,7 @@
 	    <image>
 	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
 	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-horiz_example_grid_2">
-	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    		<xi:include href="prefigure/5_5_grid-wide.xml"/>
 	    	</prefigure>
 	    </image>
 	  </statement>
@@ -377,7 +377,7 @@
 	    <image>
 	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
 	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-vert_example_grid_1">
-	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    		<xi:include href="prefigure/5_5_grid-wide.xml"/>
 	    	</prefigure>
 	    </image>
 	  </statement>
@@ -392,7 +392,7 @@
 	    <image>
 	    	<shortdescription>A blank coordinate grid from -5 to 5 on both axes.</shortdescription>
 	    	<prefigure xmlns="https://prefigure.org" label="prefig-graphing_eqs-vert_example_grid_2">
-	    		<xi:include href="prefigure/5_5_grid.xml"/>
+	    		<xi:include href="prefigure/5_5_grid-wide.xml"/>
 	    	</prefigure>
 	    </image>
 	  </statement>

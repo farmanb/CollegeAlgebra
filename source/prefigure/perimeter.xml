@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(340,340)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
   <coordinates bbox="[-2.5,-2.8,5.9,5.8]">
     <grid hspacing="(-2,1,5)" vspacing="(-2,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <line endpoints="[(-2,0),(5.1,0)]" stroke="black" thickness="2" arrows="1"/>

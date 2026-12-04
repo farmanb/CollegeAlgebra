@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A copy of sq_root.xml sized for display at full text width. Keep the two in step. -->
+<diagram xmlns="https://prefigure.org" dimensions="(600,654)" margins="5">
+  <definition>f(x)=sqrt(x)</definition>
+  <coordinates bbox="[-0.3,-0.8,5.2,5.2]">
+    <grid hspacing="(0,1,5)" vspacing="(0,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
+    <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
+    <graph function="f" domain="(0,5)" N="200" stroke="blue" thickness="2"/>
+    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se">
+      <m>(0,0)</m>
+    </point>
+  </coordinates>
+</diagram>

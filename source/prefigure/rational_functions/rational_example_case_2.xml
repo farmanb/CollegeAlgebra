@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(340,340)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,600)" margins="5">
   <coordinates bbox="[-12.3,-12.3,12.3,12.3]">
     <grid hspacing="(-12,1,12)" vspacing="(-12,1,12)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
@@ -7,7 +7,7 @@
     <graph function="f" domain="(-3.391,3.391)" N="200" stroke="blue" thickness="2"/>
     <line endpoints="[(-12,0),(-sqrt(11/2),0)]" stroke="red" thickness="3"/>
     <line endpoints="[(sqrt(11/2),0),(12,0)]" stroke="red" thickness="3"/>
-    <point p="(sqrt(11/2),0)" size="3" fill="black" stroke="black" alignment="ne">
+    <point p="(sqrt(11/2),0)" size="3" fill="black" stroke="black" alignment="ne" offset="(6,0)">
       <m>(\sqrt{\frac{11}{2}},0)</m>
     </point>
     <point p="(-sqrt(11/2),0)" size="3" fill="black" stroke="black" alignment="nw">

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(480,300)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,375)" margins="5">
   <coordinates bbox="[-1.5,-0.9,7.9,4.4]">
     <polygon closed="yes" points="[(2.8,2.72),(2.8,1.86),(4.3,1.86)]" stroke="black" thickness="0.5" fill="teal"/>
     <polygon closed="yes" points="[(4.3,1.86),(4.3,1),(5.8,1)]" stroke="black" thickness="0.5" fill="purple"/>
@@ -31,9 +31,9 @@
     <point p="(4.3,1)" size="3" fill="black" stroke="black"/>
     <point p="(2.8,1.86)" size="3" fill="black" stroke="black"/>
     <point p="(4.3,1.86)" size="3" fill="black" stroke="black"/>
-    <label anchor="(2.8,2.72)" alignment="n"><m>(x_1,y_1)</m></label>
+    <label anchor="(2.8,2.72)" alignment="n" offset="(-10,2)"><m>(x_1,y_1)</m></label>
     <label anchor="(5.8,1)" alignment="se"><m>(x_2,y_2)</m></label>
-    <label anchor="(2.8,1)" alignment="sw"><m>(x_1,y_2)</m></label>
+    <label anchor="(2.8,1)" alignment="sw" offset="(-2,-4)"><m>(x_1,y_2)</m></label>
     <path start="(2.8354,2.7554)" stroke="black" thickness="1">
       <cubic-bezier controls="[(2.899,2.819),(3.1394,2.7479),(3.6014,2.483)]"/>
       <lineto point="(4.0454,2.2285)"/>

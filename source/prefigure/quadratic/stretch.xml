@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(280,280)" margins="5">
   <coordinates bbox="[-4.4,-4.4,4.4,4.4]">
     <grid hspacing="(-4,1,4)" vspacing="(-4,1,4)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
@@ -9,6 +9,6 @@
     <graph function="h" domain="(-1-sqrt(2),-1+sqrt(2))" N="200" stroke="blue" thickness="2"/>
     <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="s"><m>(-1,0)</m></point>
     <point p="(0,2)" size="3" fill="black" stroke="black" alignment="w"><m>(0,2)</m></point>
-    <point p="(0,1)" size="3" fill="black" stroke="black" alignment="e"><m>(0,1)</m></point>
+    <point p="(0,1)" size="3" fill="black" stroke="black" alignment="e" offset="(1,0)"><m>(0,1)</m></point>
   </coordinates>
 </diagram>

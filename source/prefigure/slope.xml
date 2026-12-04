@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(385,300)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,468)" margins="5">
   <coordinates bbox="[-2.3,-1.3,7.6,6.4]">
     <grid hspacing="(-2,1,6)" vspacing="(-1,1,6)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
@@ -14,7 +14,23 @@
     <label anchor="(0,3)" alignment="w" offset="(-4,0)"><m>y_2</m></label>
     <point p="(3,2.2)" size="3" fill="black" stroke="black" alignment="nw"><m>(x_1, y_1)</m></point>
     <point p="(5,3)" size="3" fill="black" stroke="black" alignment="nw"><m>(x_2, y_2)</m></point>
-    <label anchor="(4,2.2)" alignment="s" offset="(0,-6)"><m>x_2 - x_1</m></label>
-    <label anchor="(5,2.6)" alignment="e" offset="(6,0)"><m>y_2 - y_1</m></label>
+    <path start="(5.0000,2.1500)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(5.0000,2.0600),(4.8680,2.0000),(4.5600,2.0000)]"/>
+      <lineto point="(4.2640,2.0000)"/>
+      <cubic-bezier controls="[(4.0880,2.0000),(4.0440,1.9100),(4.0000,1.8500)]"/>
+      <cubic-bezier controls="[(3.9560,1.9100),(3.9120,2.0000),(3.7360,2.0000)]"/>
+      <lineto point="(3.4400,2.0000)"/>
+      <cubic-bezier controls="[(3.1320,2.0000),(3.0000,2.0600),(3.0000,2.1500)]"/>
+    </path>
+    <path start="(5.0500,3.0000)" stroke="black" thickness="1">
+      <cubic-bezier controls="[(5.1400,3.0000),(5.2000,2.9472),(5.2000,2.8240)]"/>
+      <lineto point="(5.2000,2.7056)"/>
+      <cubic-bezier controls="[(5.2000,2.6352),(5.2900,2.6176),(5.3500,2.6000)]"/>
+      <cubic-bezier controls="[(5.2900,2.5824),(5.2000,2.5648),(5.2000,2.4944)]"/>
+      <lineto point="(5.2000,2.3760)"/>
+      <cubic-bezier controls="[(5.2000,2.2528),(5.1400,2.2000),(5.0500,2.2000)]"/>
+    </path>
+    <label anchor="(4,1.85)" alignment="s" offset="(0,-2)"><m>x_2 - x_1</m></label>
+    <label anchor="(5.35,2.6)" alignment="e" offset="(2,0)"><m>y_2 - y_1</m></label>
   </coordinates>
 </diagram>

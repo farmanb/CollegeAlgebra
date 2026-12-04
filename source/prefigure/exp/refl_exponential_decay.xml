@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(447,342)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,459)" margins="5">
   <definition>f0(x)=-log(x)/log(2)</definition>
   <definition>f1(x)=-log(x)</definition>
   <definition>f2(x)=-log(x)/log(3)</definition>
@@ -16,11 +16,11 @@
     <graph at="g0" function="f0" domain="(0.03125,5)" N="400" stroke="red" thickness="2"/>
     <graph at="g1" function="f1" domain="(0.006738,5)" N="400" stroke="orange" thickness="2"/>
     <graph at="g2" function="f2" domain="(0.004115,5)" N="400" stroke="gold" thickness="2"/>
-    <graph at="g3" function="f3" domain="(0.000977,5)" N="400" stroke="#00b200" thickness="2"/>
+    <graph at="g3" function="f3" domain="(0.000977,5)" N="400" stroke="green" thickness="2"/>
     <graph at="g4" function="f4" domain="(0.00032,5)" N="400" stroke="blue" thickness="2"/>
     <graph at="g5" function="f5" domain="(0.000129,5)" N="400" stroke="#8080ff" thickness="2"/>
-    <graph at="g6" function="f6" domain="(5.9e-05,5)" N="400" stroke="#800080" thickness="2"/>
-    <point p="(1,0)" size="3" fill="black" stroke="black" alignment="se">
+    <graph at="g6" function="f6" domain="(5.9e-05,5)" N="400" stroke="purple" thickness="2"/>
+    <point p="(1,0)" size="3" fill="black" stroke="black" alignment="ne">
       <m>(1,0)</m>
     </point>
     <legend anchor="(9.2,0)" alignment="nw" scale="0.7">

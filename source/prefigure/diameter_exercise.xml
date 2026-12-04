@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(400,260)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(300,195)" margins="5">
   <coordinates bbox="[-2,-1.3,2,1.3]">
     <circle center="(0,0)" radius="1" stroke="black" thickness="1"/>
     <line endpoints="[(0.7071,0.7071),(-0.7071,-0.7071)]" stroke="black" thickness="1"/>

@@ -20,7 +20,7 @@
 	<image>
 	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_1">
-	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	    <xi:include href="../prefigure/10_10_grid-wide.xml"/>
 	  </prefigure>
 	</image>
       </statement>
@@ -36,7 +36,7 @@
 	<image>
 	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_2">
-	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	    <xi:include href="../prefigure/10_10_grid-wide.xml"/>
 	  </prefigure>
 	</image>
       </statement>
@@ -178,7 +178,7 @@
 	<image>
 	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_3">
-	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	    <xi:include href="../prefigure/10_10_grid-wide.xml"/>
 	  </prefigure>
 	</image>
       </statement>
@@ -194,7 +194,7 @@
 	<image>
 	  <shortdescription>A blank coordinate grid from -10 to 10 on both axes.</shortdescription>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-linear_ineq-wksht_blank_4">
-	    <xi:include href="../prefigure/10_10_grid.xml"/>
+	    <xi:include href="../prefigure/10_10_grid-wide.xml"/>
 	  </prefigure>
 	</image>
       </statement>

@@ -5,7 +5,7 @@
     <grid hspacing="(-4,1,4)" vspacing="(0,1,4)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
     <graph function="f" domain="(-2,2)" N="200" stroke="blue" thickness="2"/>
-    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="s">
+    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se">
       <m>(0,0)</m>
     </point>
   </coordinates>

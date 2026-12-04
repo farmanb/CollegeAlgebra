@@ -66,7 +66,7 @@
 	    </p>
 	  </description>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-parabola">
-	    <xi:include href="prefigure/basic_functions/parabola.xml"/>
+	    <xi:include href="prefigure/basic_functions/parabola-wide.xml"/>
 	  </prefigure>
 	</image>
 	
@@ -89,7 +89,7 @@
 	    </p>
 	  </description>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-cubic">
-	    <xi:include href="prefigure/basic_functions/cubic.xml"/>
+	    <xi:include href="prefigure/basic_functions/cubic-wide.xml"/>
 	  </prefigure>
 	</image>
 	
@@ -160,7 +160,7 @@
 	    </p>
 	  </description>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-sq_root">
-	    <xi:include href="prefigure/basic_functions/sq_root.xml"/>
+	    <xi:include href="prefigure/basic_functions/sq_root-wide.xml"/>
 	  </prefigure>
 	</image>
 	
@@ -255,7 +255,7 @@
 	    </p>
 	  </description>
 	  <prefigure xmlns="https://prefigure.org" label="prefig-1_x">
-	    <xi:include href="prefigure/basic_functions/1_x.xml"/>
+	    <xi:include href="prefigure/basic_functions/1_x-wide.xml"/>
 	  </prefigure>
 	</image>
       </figure>

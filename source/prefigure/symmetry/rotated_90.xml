@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(288,288)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,600)" margins="5">
   <definition>f(x)=x^3</definition>
   <definition>g(x)=-cbrt(x)</definition>
   <coordinates bbox="[-4.4,-4.4,4.6,4.6]">
@@ -8,7 +8,7 @@
     <graph function="f" domain="(-1.5874,1.5874)" N="300" stroke="blue" thickness="2" dash="6 4"/>
     <graph function="g" domain="(-4,4)" N="300" stroke="blue" thickness="2"/>
     <arc center="(0,0)" radius="1.4142" range="(45,130)" degrees="yes" arrows="1" stroke="black" thickness="2"/>
-    <label anchor="(-0.5,2.3)" alignment="center"><m>90^\circ</m></label>
+    <label anchor="(-0.5,1.9)" alignment="center"><m>90^\circ</m></label>
     <point p="(1,1)" size="3" fill="black" stroke="black"/>
     <point p="(-1,1)" size="3" fill="black" stroke="black"/>
     <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se">

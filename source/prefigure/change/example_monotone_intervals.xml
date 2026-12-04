@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(330,330)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,600)" margins="5">
   <definition>f(x)=x^5-5*x^3+4*x</definition>
   <coordinates bbox="[-5.4,-5.4,5.6,5.6]">
     <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
@@ -8,13 +8,13 @@
     <point p="(-1.644,3.631)" size="3" fill="black" stroke="black" alignment="n">
       <m>(a,f(a))</m>
     </point>
-    <point p="(-0.544,-1.419)" size="3" fill="black" stroke="black" alignment="s">
+    <point p="(-0.544,-1.419)" size="3" fill="black" stroke="black" alignment="s" offset="(-10,0)">
       <m>(b,f(b))</m>
     </point>
-    <point p="(0.544,1.419)" size="3" fill="black" stroke="black" alignment="n">
+    <point p="(0.544,1.419)" size="3" fill="black" stroke="black" alignment="n" offset="(14,0)">
       <m>(c,f(c))</m>
     </point>
-    <point p="(1.644,-3.631)" size="3" fill="black" stroke="black" alignment="s">
+    <point p="(1.644,-3.631)" size="3" fill="black" stroke="black" alignment="s" offset="(-8,0)">
       <m>(d,f(d))</m>
     </point>
   </coordinates>

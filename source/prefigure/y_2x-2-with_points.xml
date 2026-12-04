@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,600)" margins="5">
   <coordinates bbox="[-5.3,-5.3,5.3,5.3]">
     <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <axes arrows="1" xlabel="x" ylabel="y" hlabels="(-5,1,5)" vlabels="(-5,1,5)" hticks="(-5,1,5)" vticks="(-5,1,5)" tick-size="(3,3)"/>
     <line endpoints="[(-1.5,-5),(3.5,5)]" stroke="blue" thickness="2"/>
     <point p="(-1,-4)" size="3" fill="black" stroke="black" alignment="w"><m>(-1,-4)</m></point>
     <point p="(0,-2)" size="3" fill="black" stroke="black" alignment="e"><m>(0,-2)</m></point>
-    <point p="(1,0)" size="3" fill="black" stroke="black" alignment="ne"><m>(1,0)</m></point>
+    <point p="(1,0)" size="3" fill="black" stroke="black" alignment="nw"><m>(1,0)</m></point>
     <point p="(2,2)" size="3" fill="black" stroke="black" alignment="e"><m>(2,2)</m></point>
     <point p="(3,4)" size="3" fill="black" stroke="black" alignment="e"><m>(3,4)</m></point>
     <point p="(2.5,3)" size="3" fill="black" stroke="black" alignment="w"><m>(x,2x-2)</m></point>

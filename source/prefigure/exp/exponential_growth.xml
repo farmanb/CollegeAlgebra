@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(447,198)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(600,266)" margins="5">
   <definition>f0(x)=2^x</definition>
   <definition>f1(x)=exp(x)</definition>
   <definition>f2(x)=3^x</definition>
@@ -16,11 +16,11 @@
     <graph at="g0" function="f0" domain="(-5,2.321928)" N="400" stroke="red" thickness="2"/>
     <graph at="g1" function="f1" domain="(-5,1.609438)" N="400" stroke="orange" thickness="2"/>
     <graph at="g2" function="f2" domain="(-5,1.464974)" N="400" stroke="gold" thickness="2"/>
-    <graph at="g3" function="f3" domain="(-5,1.160964)" N="400" stroke="#00b200" thickness="2"/>
+    <graph at="g3" function="f3" domain="(-5,1.160964)" N="400" stroke="green" thickness="2"/>
     <graph at="g4" function="f4" domain="(-5,1.0)" N="400" stroke="blue" thickness="2"/>
     <graph at="g5" function="f5" domain="(-5,0.898244)" N="400" stroke="#8080ff" thickness="2"/>
-    <graph at="g6" function="f6" domain="(-5,0.827087)" N="400" stroke="#800080" thickness="2"/>
-    <point p="(0,1)" size="3" fill="black" stroke="black" alignment="nw">
+    <graph at="g6" function="f6" domain="(-5,0.827087)" N="400" stroke="purple" thickness="2"/>
+    <point p="(0,1)" size="3" fill="black" stroke="black" alignment="nw" offset="(-4,0)">
       <m>(0,1)</m>
     </point>
     <legend anchor="(9.2,0)" alignment="nw" scale="0.7">
