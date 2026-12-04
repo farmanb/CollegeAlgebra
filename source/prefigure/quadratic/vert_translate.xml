@@ -8,7 +8,7 @@
     <graph function="k" domain="(-1-sqrt(2),-1+sqrt(2))" N="200" stroke="blue" thickness="2" dash="4 3"/>
     <graph function="m" domain="(-1-sqrt(5/2),-1+sqrt(5/2))" N="200" stroke="blue" thickness="2"/>
     <point p="(-1,1)" size="3" fill="black" stroke="black" alignment="n"><m>(-1,1)</m></point>
-    <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="s" offset="(0,-16)"><m>(-1,0)</m></point>
+    <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="sw" offset="(-9,-3)"><m>(-1,0)</m></point>
     <point p="(0,-1)" size="3" fill="black" stroke="black" alignment="e" offset="(1,0)"><m>(0,-1)</m></point>
     <point p="(0,-2)" size="3" fill="black" stroke="black" alignment="e" offset="(1,0)"><m>(0,-2)</m></point>
   </coordinates>

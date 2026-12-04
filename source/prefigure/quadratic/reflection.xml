@@ -7,7 +7,7 @@
     <definition>k(x)=-2*(x+1)^2</definition>
     <graph function="h" domain="(-1-sqrt(2),-1+sqrt(2))" N="200" stroke="blue" thickness="2" dash="4 3"/>
     <graph function="k" domain="(-1-sqrt(2),-1+sqrt(2))" N="200" stroke="blue" thickness="2"/>
-    <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="w" offset="(-6,10)"><m>(-1,0)</m></point>
+    <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="nw" offset="(-6,2)"><m>(-1,0)</m></point>
     <point p="(0,-2)" size="3" fill="black" stroke="black" alignment="e" offset="(1,0)"><m>(0,-2)</m></point>
   </coordinates>
 </diagram>

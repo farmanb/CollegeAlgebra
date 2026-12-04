@@ -9,6 +9,6 @@
     <graph function="g" domain="(-3,1)" N="200" stroke="blue" thickness="2"/>
     <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se"><m>(0,0)</m></point>
     <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="s"><m>(-1,0)</m></point>
-    <point p="(0,1)" size="3" fill="black" stroke="black" alignment="nw" offset="(-4,2)"><m>(0,1)</m></point>
+    <point p="(0,1)" size="3" fill="black" stroke="black" alignment="nw" offset="(3,4)"><m>(0,1)</m></point>
   </coordinates>
 </diagram>
