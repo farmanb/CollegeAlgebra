@@ -6,8 +6,5 @@
     <axes arrows="1" decorations="no" xlabel="x" ylabel="y"/>
     <graph function="f" domain="(4^(-1/5),4)" N="300" stroke="blue" thickness="2"/>
     <graph function="f" domain="(-4,-4^(-1/5))" N="300" stroke="blue" thickness="2"/>
-    <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se">
-      <m>(0,0)</m>
-    </point>
   </coordinates>
 </diagram>
