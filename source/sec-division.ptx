@@ -144,16 +144,6 @@
     </solution>
   </example>
 
-  <remark>
-    <p>
-      Note that if we evaluate each of the polynomials at <m>x = 10</m>, then we find
-      <md>f(10) = 6000 + 900 + 30 + 5 = 6935</md>
-      divided by <m>d(10) = 30</m> is
-      <md>q(10) = 200 + 30 + 1 = 231</md>
-      with remainder <m>r(10) = 5</m>.
-      Indeed, polynomial long division is a generalization of long division in base <m>10</m>.
-    </p>
-  </remark>
 
   </subsection>
 
@@ -221,6 +211,17 @@
   
   <subsection xml:id="subsec-roots_and_factors" label="subsec-roots_and_factors">
     <title>Roots and Factors</title>
+  <remark>
+    <p>
+      Note that if we evaluate each of the polynomials at <m>x = 10</m>, then we find
+      <md>f(10) = 6000 + 900 + 30 + 5 = 6935</md>
+      divided by <m>d(10) = 30</m> is
+      <md>q(10) = 200 + 30 + 1 = 231</md>
+      with remainder <m>r(10) = 5</m>.
+      Indeed, polynomial long division is a generalization of long division in base <m>10</m>.
+    </p>
+  </remark>
+
   <p>
     When paired with <xref ref="thm-rational_root" text="title"/>, polynomial long division is useful for factoring polynomials.
     The main tool is the following theorem.
