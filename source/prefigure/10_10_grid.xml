@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="(14,5,5,5)">
+<diagram xmlns="https://prefigure.org" dimensions="(250,250)" margins="(14,5,5,5)">
   <coordinates bbox="[-10.3,-10.3,10.3,10.3]">
     <grid hspacing="(-10,1,10)" vspacing="(-10,1,10)" stroke="gray" thickness="0.5" opacity="0.5"/>
     <axes arrows="1" xlabel="x" ylabel="y" hlabels="(-10,2,10)" vlabels="(-10,2,10)" hticks="(-10,1,10)" vticks="(-10,1,10)" tick-size="(3,3)"/>

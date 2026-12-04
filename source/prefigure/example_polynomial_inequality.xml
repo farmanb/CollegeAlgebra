@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(600,600)" margins="(14,5,5,5)">
+<diagram xmlns="https://prefigure.org" dimensions="(500,500)" margins="(14,5,5,5)">
   <definition>p(x)=x^2+x-6</definition>
   <coordinates bbox="[-7.4,-7.4,7.4,7.4]">
     <grid hspacing="(-7,1,7)" vspacing="(-7,1,7)" stroke="gray" thickness="0.5" opacity="0.5"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(600,542)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(500,452)" margins="5">
   <definition>f(x)=x^2</definition>
   <definition>g(x)=(2*x)^2</definition>
   <definition>h(x)=(2/3*x)^2</definition>

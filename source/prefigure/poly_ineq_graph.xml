@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(600,600)" margins="(14,5,5,5)">
+<diagram xmlns="https://prefigure.org" dimensions="(500,500)" margins="(14,5,5,5)">
   <definition>f(x)=x^5-5*x^4+6*x^3+4*x^2-8*x</definition>
   <coordinates bbox="[-5.3,-5.3,5.3,5.3]">
     <grid hspacing="(-5,1,5)" vspacing="(-5,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>
@@ -7,6 +7,6 @@
     <graph function="f" domain="(-1.5,3)" N="400" stroke="blue" thickness="2"/>
     <point p="(-1,0)" size="3" fill="black" stroke="black" alignment="nw"><m>(-1,0)</m></point>
     <point p="(0,0)" size="3" fill="black" stroke="black" alignment="ne"><m>(0,0)</m></point>
-    <point p="(2,0)" size="3" fill="black" stroke="black" alignment="nw"><m>(2,0)</m></point>
+    <point p="(2,0)" size="3" fill="black" stroke="black" alignment="se" offset="(2,-14)"><m>(2,0)</m></point>
   </coordinates>
 </diagram>

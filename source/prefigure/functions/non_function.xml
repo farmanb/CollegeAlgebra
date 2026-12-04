@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(600,576)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(500,480)" margins="5">
   <definition>f(x)=sqrt(x)</definition>
   <definition>g(x)=-sqrt(x)</definition>
   <coordinates bbox="[-0.4,-2.4,4.7,2.5]">

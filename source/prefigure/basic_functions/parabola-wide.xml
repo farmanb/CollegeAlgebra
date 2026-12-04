@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- A copy of parabola.xml sized for display at full text width. Keep the two in step. -->
-<diagram xmlns="https://prefigure.org" dimensions="(600,358)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(500,298)" margins="5">
   <definition>f(x)=x^2</definition>
   <coordinates bbox="[-4.2,-0.8,4.2,4.2]">
     <grid hspacing="(-4,1,4)" vspacing="(0,1,4)" stroke="gray" thickness="0.5" opacity="0.5"/>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- A copy of sq_root.xml sized for display at full text width. Keep the two in step. -->
-<diagram xmlns="https://prefigure.org" dimensions="(600,654)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(500,545)" margins="5">
   <definition>f(x)=sqrt(x)</definition>
   <coordinates bbox="[-0.3,-0.8,5.2,5.2]">
     <grid hspacing="(0,1,5)" vspacing="(0,1,5)" stroke="gray" thickness="0.5" opacity="0.5"/>

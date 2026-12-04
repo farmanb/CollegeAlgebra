@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<diagram xmlns="https://prefigure.org" dimensions="(600,343)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(500,286)" margins="5">
   <definition>f(x)=x^2</definition>
   <definition>a(x)=(x+3)^2</definition>
   <definition>b(x)=2*(x+3)^2</definition>
@@ -11,11 +11,11 @@
     <graph function="a" domain="(-5,-1)" N="200" stroke="green" thickness="2"/>
     <graph function="b" domain="(-4.41421356,-1.58578644)" N="200" stroke="red" thickness="2"/>
     <graph function="g" domain="(-4.73205081,-1.26794919)" N="200" stroke="orange" thickness="2"/>
-    <rectangle lower-left="(2.15,-3.85)" dimensions="(3.3,2.1)" fill="none" stroke="black" thickness="1"/>
-    <label anchor="(2.4,-2)" alignment="e" offset="(5,0)" color="blue"><m>y = f(x)</m></label>
-    <label anchor="(2.4,-2.5)" alignment="e" offset="(5,0)" color="green"><m>y = (x + 3)^2</m></label>
-    <label anchor="(2.4,-3)" alignment="e" offset="(5,0)" color="red"><m>y = 2(x+3)^2</m></label>
-    <label anchor="(2.4,-3.5)" alignment="e" offset="(5,0)" color="orange"><m>y = g(x)</m></label>
+    <rectangle lower-left="(2.15,-4.15)" dimensions="(4.4,3.0)" fill="none" stroke="black" thickness="1"/>
+    <label anchor="(2.4,-1.6)" alignment="e" offset="(5,0)" color="blue"><m>y = f(x)</m></label>
+    <label anchor="(2.4,-2.3)" alignment="e" offset="(5,0)" color="green"><m>y = (x + 3)^2</m></label>
+    <label anchor="(2.4,-3.0)" alignment="e" offset="(5,0)" color="red"><m>y = 2(x+3)^2</m></label>
+    <label anchor="(2.4,-3.7)" alignment="e" offset="(5,0)" color="orange"><m>y = g(x)</m></label>
     <point p="(0,0)" size="3" fill="black" stroke="black" alignment="se"><m>(0,0)</m></point>
     <point p="(-3,0)" size="3" fill="black" stroke="black" alignment="s"><m>(-3,0)</m></point>
     <point p="(-3,-2)" size="3" fill="black" stroke="black" alignment="s"><m>(-3,-2)</m></point>

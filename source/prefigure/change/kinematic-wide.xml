@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- A copy of kinematic.xml sized for display at full text width. Keep the two in step. -->
-<diagram xmlns="https://prefigure.org" dimensions="(600,550)" margins="5">
+<diagram xmlns="https://prefigure.org" dimensions="(500,458)" margins="5">
   <definition>h(x)=-x^2+2*x</definition>
   <coordinates bbox="[-0.55,-0.4,2.5,2.4]">
     <grid hspacing="(0,1,2)" vspacing="(0,1,2)" stroke="gray" thickness="0.5" opacity="0.5"/>
