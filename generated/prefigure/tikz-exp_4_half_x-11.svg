@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="tikz-exp_4_half_x-figure" width="240" height="148" viewBox="0 0 240 148">
+  <defs>
+    <clipPath id="tikz-exp_4_half_x-__clipPath-0">
+      <rect x="5.0" y="5.0" width="230.0" height="138.0"/>
+    </clipPath>
+    <clipPath id="tikz-exp_4_half_x-__clipPath-1">
+      <rect x="5.0" y="5.0" width="230.0" height="138.0"/>
+    </clipPath>
+    <marker id="tikz-exp_4_half_x-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="tikz-exp_4_half_x-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="tikz-exp_4_half_x-arrow-head-start-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="tikz-exp_4_half_x-arrow-head-start-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="tikz-exp_4_half_x-grid" stroke="gray" stroke-width="0.5">
+    <line x1="15.5" y1="143.0" x2="15.5" y2="5.0"/>
+    <line x1="36.4" y1="143.0" x2="36.4" y2="5.0"/>
+    <line x1="57.3" y1="143.0" x2="57.3" y2="5.0"/>
+    <line x1="78.2" y1="143.0" x2="78.2" y2="5.0"/>
+    <line x1="99.1" y1="143.0" x2="99.1" y2="5.0"/>
+    <line x1="120.0" y1="143.0" x2="120.0" y2="5.0"/>
+    <line x1="140.9" y1="143.0" x2="140.9" y2="5.0"/>
+    <line x1="161.8" y1="143.0" x2="161.8" y2="5.0"/>
+    <line x1="182.7" y1="143.0" x2="182.7" y2="5.0"/>
+    <line x1="203.6" y1="143.0" x2="203.6" y2="5.0"/>
+    <line x1="224.5" y1="143.0" x2="224.5" y2="5.0"/>
+    <line x1="5.0" y1="128.4" x2="235.0" y2="128.4"/>
+    <line x1="5.0" y1="107.5" x2="235.0" y2="107.5"/>
+    <line x1="5.0" y1="86.5" x2="235.0" y2="86.5"/>
+    <line x1="5.0" y1="65.6" x2="235.0" y2="65.6"/>
+    <line x1="5.0" y1="44.7" x2="235.0" y2="44.7"/>
+    <line x1="5.0" y1="23.8" x2="235.0" y2="23.8"/>
+  </g>
+  <g id="tikz-exp_4_half_x-axes" stroke="black" stroke-width="2">
+    <line id="tikz-exp_4_half_x-__line-17" x1="5.0" y1="128.4" x2="235.0" y2="128.4" stroke="black" stroke-width="2" marker-end="url(#tikz-exp_4_half_x-arrow-head-end-2_None_24_60-black)"/>
+    <line id="tikz-exp_4_half_x-__line-18" x1="120.0" y1="143.0" x2="120.0" y2="5.0" stroke="black" stroke-width="2" marker-end="url(#tikz-exp_4_half_x-arrow-head-end-2_None_24_60-black)"/>
+  </g>
+  <g id="tikz-exp_4_half_x-__label-0" transform="translate(229.0,122.4) translate(-10.4,-8.2)">
+    <g id="tikz-exp_4_half_x-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-exp_4_half_x-MJX-2-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#tikz-exp_4_half_x-MJX-2-TEX-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-exp_4_half_x-__label-1" transform="translate(126.0,11.0) translate(0.0,-0.0)">
+    <g id="tikz-exp_4_half_x-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-exp_4_half_x-MJX-3-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-exp_4_half_x-MJX-3-TEX-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="tikz-exp_4_half_x-__path-0" stroke="blue" stroke-width="2" fill="none" d="M 15.5 127.7 L 16.0 127.7 L 16.5 127.7 L 17.0 127.7 L 17.5 127.7 L 18.0 127.7 L 18.5 127.6 L 19.0 127.6 L 19.5 127.6 L 20.0 127.6 L 20.6 127.6 L 21.1 127.6 L 21.6 127.6 L 22.1 127.5 L 22.6 127.5 L 23.1 127.5 L 23.6 127.5 L 24.1 127.5 L 24.6 127.5 L 25.2 127.5 L 25.7 127.4 L 26.2 127.4 L 26.7 127.4 L 27.2 127.4 L 27.7 127.4 L 28.2 127.4 L 28.7 127.3 L 29.2 127.3 L 29.7 127.3 L 30.3 127.3 L 30.8 127.3 L 31.3 127.3 L 31.8 127.2 L 32.3 127.2 L 32.8 127.2 L 33.3 127.2 L 33.8 127.2 L 34.3 127.1 L 34.8 127.1 L 35.4 127.1 L 35.9 127.1 L 36.4 127.1 L 36.9 127.0 L 37.4 127.0 L 37.9 127.0 L 38.4 127.0 L 38.9 126.9 L 39.4 126.9 L 39.9 126.9 L 40.5 126.9 L 41.0 126.8 L 41.5 126.8 L 42.0 126.8 L 42.5 126.8 L 43.0 126.7 L 43.5 126.7 L 44.0 126.7 L 44.5 126.6 L 45.1 126.6 L 45.6 126.6 L 46.1 126.6 L 46.6 126.5 L 47.1 126.5 L 47.6 126.5 L 48.1 126.4 L 48.6 126.4 L 49.1 126.4 L 49.6 126.3 L 50.2 126.3 L 50.7 126.3 L 51.2 126.2 L 51.7 126.2 L 52.2 126.2 L 52.7 126.1 L 53.2 126.1 L 53.7 126.0 L 54.2 126.0 L 54.7 126.0 L 55.3 125.9 L 55.8 125.9 L 56.3 125.8 L 56.8 125.8 L 57.3 125.7 L 57.8 125.7 L 58.3 125.7 L 58.8 125.6 L 59.3 125.6 L 59.9 125.5 L 60.4 125.5 L 60.9 125.4 L 61.4 125.4 L 61.9 125.3 L 62.4 125.3 L 62.9 125.2 L 63.4 125.2 L 63.9 125.1 L 64.4 125.0 L 65.0 125.0 L 65.5 124.9 L 66.0 124.9 L 66.5 124.8 L 67.0 124.8 L 67.5 124.7 L 68.0 124.6 L 68.5 124.6 L 69.0 124.5 L 69.5 124.4 L 70.1 124.4 L 70.6 124.3 L 71.1 124.2 L 71.6 124.2 L 72.1 124.1 L 72.6 124.0 L 73.1 123.9 L 73.6 123.9 L 74.1 123.8 L 74.7 123.7 L 75.2 123.6 L 75.7 123.6 L 76.2 123.5 L 76.7 123.4 L 77.2 123.3 L 77.7 123.2 L 78.2 123.1 L 78.7 123.0 L 79.2 122.9 L 79.8 122.9 L 80.3 122.8 L 80.8 122.7 L 81.3 122.6 L 81.8 122.5 L 82.3 122.4 L 82.8 122.3 L 83.3 122.2 L 83.8 122.1 L 84.3 122.0 L 84.9 121.8 L 85.4 121.7 L 85.9 121.6 L 86.4 121.5 L 86.9 121.4 L 87.4 121.3 L 87.9 121.1 L 88.4 121.0 L 88.9 120.9 L 89.5 120.8 L 90.0 120.6 L 90.5 120.5 L 91.0 120.4 L 91.5 120.2 L 92.0 120.1 L 92.5 120.0 L 93.0 119.8 L 93.5 119.7 L 94.0 119.5 L 94.6 119.4 L 95.1 119.2 L 95.6 119.1 L 96.1 118.9 L 96.6 118.7 L 97.1 118.6 L 97.6 118.4 L 98.1 118.2 L 98.6 118.1 L 99.1 117.9 L 99.7 117.7 L 100.2 117.5 L 100.7 117.3 L 101.2 117.2 L 101.7 117.0 L 102.2 116.8 L 102.7 116.6 L 103.2 116.4 L 103.7 116.2 L 104.2 116.0 L 104.8 115.7 L 105.3 115.5 L 105.8 115.3 L 106.3 115.1 L 106.8 114.9 L 107.3 114.6 L 107.8 114.4 L 108.3 114.2 L 108.8 113.9 L 109.4 113.7 L 109.9 113.4 L 110.4 113.2 L 110.9 112.9 L 111.4 112.6 L 111.9 112.4 L 112.4 112.1 L 112.9 111.8 L 113.4 111.5 L 113.9 111.3 L 114.5 111.0 L 115.0 110.7 L 115.5 110.4 L 116.0 110.1 L 116.5 109.7 L 117.0 109.4 L 117.5 109.1 L 118.0 108.8 L 118.5 108.4 L 119.0 108.1 L 119.6 107.8 L 120.1 107.4 L 120.6 107.0 L 121.1 106.7 L 121.6 106.3 L 122.1 105.9 L 122.6 105.6 L 123.1 105.2 L 123.6 104.8 L 124.2 104.4 L 124.7 104.0 L 125.2 103.5 L 125.7 103.1 L 126.2 102.7 L 126.7 102.3 L 127.2 101.8 L 127.7 101.4 L 128.2 100.9 L 128.7 100.4 L 129.3 99.9 L 129.8 99.5 L 130.3 99.0 L 130.8 98.5 L 131.3 98.0 L 131.8 97.4 L 132.3 96.9 L 132.8 96.4 L 133.3 95.8 L 133.8 95.3 L 134.4 94.7 L 134.9 94.1 L 135.4 93.6 L 135.9 93.0 L 136.4 92.4 L 136.9 91.7 L 137.4 91.1 L 137.9 90.5 L 138.4 89.8 L 139.0 89.2 L 139.5 88.5 L 140.0 87.8 L 140.5 87.1 L 141.0 86.4 L 141.5 85.7 L 142.0 85.0 L 142.5 84.2 L 143.0 83.5 L 143.5 82.7 L 144.1 81.9 L 144.6 81.2 L 145.1 80.4 L 145.6 79.5 L 146.1 78.7 L 146.6 77.9 L 147.1 77.0 L 147.6 76.1 L 148.1 75.2 L 148.6 74.3 L 149.2 73.4 L 149.7 72.5 L 150.2 71.5 L 150.7 70.5 L 151.2 69.5 L 151.7 68.5 L 152.2 67.5 L 152.7 66.5 L 153.2 65.4 L 153.8 64.4 L 154.3 63.3 L 154.8 62.2 L 155.3 61.0 L 155.8 59.9 L 156.3 58.7 L 156.8 57.5 L 157.3 56.3 L 157.8 55.1 L 158.3 53.8 L 158.9 52.6 L 159.4 51.3 L 159.9 49.9 L 160.4 48.6 L 160.9 47.2 L 161.4 45.9 L 161.9 44.5 L 162.4 43.0 L 162.9 41.6 L 163.4 40.1 L 164.0 38.6 L 164.5 37.1 L 165.0 35.5 L 165.5 33.9 L 166.0 32.3 L 166.5 30.7 L 167.0 29.0 L 167.5 27.3 L 168.0 25.6 L 168.5 23.8" clip-path="url(#tikz-exp_4_half_x-__clipPath-1)"/>
+  <g id="tikz-exp_4_half_x-__g-0">
+    <g id="tikz-exp_4_half_x-__label-2" transform="translate(108.0,103.5) translate(-40.2,-18.1)">
+      <g id="tikz-exp_4_half_x-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px" width="40.232px" height="18.096px" role="img" focusable="false" viewBox="0 -750 2222.7 1000" x="0.0" y="0.0">
+          <defs>
+            <path id="tikz-exp_4_half_x-MJX-4-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+            <path id="tikz-exp_4_half_x-MJX-4-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+            <path id="tikz-exp_4_half_x-MJX-4-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+            <path id="tikz-exp_4_half_x-MJX-4-TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/>
+            <path id="tikz-exp_4_half_x-MJX-4-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="6" data-semantic-children="5" data-semantic-content="0,4" data-semantic-speech="left parenthesis 0 comma 1 right parenthesis">
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="0" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                <use data-c="28" xlink:href="#tikz-exp_4_half_x-MJX-4-TEX-N-28"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="punctuated" data-semantic-role="sequence" data-semantic-id="5" data-semantic-children="1,2,3" data-semantic-content="2" data-semantic-parent="6" data-semantic-speech="0 comma 1" transform="translate(389,0)">
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="1" data-semantic-parent="5" data-semantic-speech="0">
+                  <use data-c="30" xlink:href="#tikz-exp_4_half_x-MJX-4-TEX-N-30"/>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="comma" data-semantic-id="2" data-semantic-parent="5" data-semantic-operator="punctuated" data-semantic-speech="comma" transform="translate(500,0)">
+                  <use data-c="2C" xlink:href="#tikz-exp_4_half_x-MJX-4-TEX-N-2C"/>
+                </g>
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="3" data-semantic-parent="5" data-semantic-speech="1" transform="translate(944.7,0)">
+                  <use data-c="31" xlink:href="#tikz-exp_4_half_x-MJX-4-TEX-N-31"/>
+                </g>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="4" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(1833.7,0)">
+                <use data-c="29" xlink:href="#tikz-exp_4_half_x-MJX-4-TEX-N-29"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="120.0" cy="107.5" r="3" stroke="black" stroke-width="2" fill="black"/>
+  </g>
+</svg>

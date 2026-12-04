@@ -1,0 +1,410 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="tikz-example_graph_from_transformations-figure" width="510" height="296" viewBox="0 0 510 296">
+  <defs>
+    <clipPath id="tikz-example_graph_from_transformations-__clipPath-0">
+      <rect x="5.0" y="5.0" width="500.0" height="286.0"/>
+    </clipPath>
+    <clipPath id="tikz-example_graph_from_transformations-__clipPath-1">
+      <rect x="5.0" y="5.0" width="500.0" height="286.0"/>
+    </clipPath>
+    <marker id="tikz-example_graph_from_transformations-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="tikz-example_graph_from_transformations-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="tikz-example_graph_from_transformations-arrow-head-start-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="tikz-example_graph_from_transformations-arrow-head-start-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="tikz-example_graph_from_transformations-grid" stroke="gray" stroke-width="0.5">
+    <line x1="19.5" y1="291.0" x2="19.5" y2="5.0"/>
+    <line x1="55.7" y1="291.0" x2="55.7" y2="5.0"/>
+    <line x1="92.0" y1="291.0" x2="92.0" y2="5.0"/>
+    <line x1="128.2" y1="291.0" x2="128.2" y2="5.0"/>
+    <line x1="164.4" y1="291.0" x2="164.4" y2="5.0"/>
+    <line x1="200.7" y1="291.0" x2="200.7" y2="5.0"/>
+    <line x1="236.9" y1="291.0" x2="236.9" y2="5.0"/>
+    <line x1="273.1" y1="291.0" x2="273.1" y2="5.0"/>
+    <line x1="5.0" y1="278.0" x2="505.0" y2="278.0"/>
+    <line x1="5.0" y1="245.5" x2="505.0" y2="245.5"/>
+    <line x1="5.0" y1="213.0" x2="505.0" y2="213.0"/>
+    <line x1="5.0" y1="180.5" x2="505.0" y2="180.5"/>
+    <line x1="5.0" y1="148.0" x2="505.0" y2="148.0"/>
+    <line x1="5.0" y1="115.5" x2="505.0" y2="115.5"/>
+    <line x1="5.0" y1="83.0" x2="505.0" y2="83.0"/>
+    <line x1="5.0" y1="50.5" x2="505.0" y2="50.5"/>
+    <line x1="5.0" y1="18.0" x2="505.0" y2="18.0"/>
+  </g>
+  <g id="tikz-example_graph_from_transformations-axes" stroke="black" stroke-width="2">
+    <line id="tikz-example_graph_from_transformations-__line-17" x1="5.0" y1="148.0" x2="505.0" y2="148.0" stroke="black" stroke-width="2" marker-end="url(#tikz-example_graph_from_transformations-arrow-head-end-2_None_24_60-black)"/>
+    <line id="tikz-example_graph_from_transformations-__line-18" x1="200.7" y1="291.0" x2="200.7" y2="5.0" stroke="black" stroke-width="2" marker-end="url(#tikz-example_graph_from_transformations-arrow-head-end-2_None_24_60-black)"/>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__label-0" transform="translate(499.0,142.0) translate(-10.4,-8.2)">
+    <g id="tikz-example_graph_from_transformations-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-example_graph_from_transformations-MJX-2-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#tikz-example_graph_from_transformations-MJX-2-TEX-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__label-1" transform="translate(206.7,11.0) translate(0.0,-0.0)">
+    <g id="tikz-example_graph_from_transformations-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-example_graph_from_transformations-MJX-3-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-example_graph_from_transformations-MJX-3-TEX-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="tikz-example_graph_from_transformations-__path-0" stroke="blue" stroke-width="2" fill="none" d="M 128.2 18.0 L 128.9 20.6 L 129.6 23.1 L 130.4 25.7 L 131.1 28.2 L 131.8 30.7 L 132.5 33.1 L 133.3 35.6 L 134.0 38.0 L 134.7 40.3 L 135.4 42.7 L 136.2 45.0 L 136.9 47.3 L 137.6 49.6 L 138.3 51.9 L 139.1 54.1 L 139.8 56.3 L 140.5 58.4 L 141.2 60.6 L 142.0 62.7 L 142.7 64.8 L 143.4 66.9 L 144.1 68.9 L 144.9 70.9 L 145.6 72.9 L 146.3 74.9 L 147.0 76.8 L 147.8 78.7 L 148.5 80.6 L 149.2 82.5 L 149.9 84.3 L 150.7 86.1 L 151.4 87.9 L 152.1 89.6 L 152.8 91.4 L 153.6 93.1 L 154.3 94.8 L 155.0 96.4 L 155.7 98.0 L 156.4 99.6 L 157.2 101.2 L 157.9 102.7 L 158.6 104.3 L 159.3 105.8 L 160.1 107.2 L 160.8 108.7 L 161.5 110.1 L 162.2 111.5 L 163.0 112.8 L 163.7 114.2 L 164.4 115.5 L 165.1 116.8 L 165.9 118.0 L 166.6 119.3 L 167.3 120.5 L 168.0 121.7 L 168.8 122.8 L 169.5 124.0 L 170.2 125.1 L 170.9 126.1 L 171.7 127.2 L 172.4 128.2 L 173.1 129.2 L 173.8 130.2 L 174.6 131.2 L 175.3 132.1 L 176.0 133.0 L 176.7 133.8 L 177.5 134.7 L 178.2 135.5 L 178.9 136.3 L 179.6 137.1 L 180.4 137.8 L 181.1 138.5 L 181.8 139.2 L 182.5 139.9 L 183.3 140.5 L 184.0 141.1 L 184.7 141.7 L 185.4 142.3 L 186.2 142.8 L 186.9 143.3 L 187.6 143.8 L 188.3 144.2 L 189.1 144.7 L 189.8 145.1 L 190.5 145.5 L 191.2 145.8 L 192.0 146.1 L 192.7 146.4 L 193.4 146.7 L 194.1 146.9 L 194.9 147.2 L 195.6 147.4 L 196.3 147.5 L 197.0 147.7 L 197.8 147.8 L 198.5 147.9 L 199.2 147.9 L 199.9 148.0 L 200.7 148.0 L 201.4 148.0 L 202.1 147.9 L 202.8 147.9 L 203.6 147.8 L 204.3 147.7 L 205.0 147.5 L 205.7 147.4 L 206.4 147.2 L 207.2 146.9 L 207.9 146.7 L 208.6 146.4 L 209.3 146.1 L 210.1 145.8 L 210.8 145.5 L 211.5 145.1 L 212.2 144.7 L 213.0 144.2 L 213.7 143.8 L 214.4 143.3 L 215.1 142.8 L 215.9 142.3 L 216.6 141.7 L 217.3 141.1 L 218.0 140.5 L 218.8 139.9 L 219.5 139.2 L 220.2 138.5 L 220.9 137.8 L 221.7 137.1 L 222.4 136.3 L 223.1 135.5 L 223.8 134.7 L 224.6 133.8 L 225.3 133.0 L 226.0 132.1 L 226.7 131.2 L 227.5 130.2 L 228.2 129.2 L 228.9 128.2 L 229.6 127.2 L 230.4 126.1 L 231.1 125.1 L 231.8 124.0 L 232.5 122.8 L 233.3 121.7 L 234.0 120.5 L 234.7 119.3 L 235.4 118.0 L 236.2 116.8 L 236.9 115.5 L 237.6 114.2 L 238.3 112.8 L 239.1 111.5 L 239.8 110.1 L 240.5 108.7 L 241.2 107.2 L 242.0 105.8 L 242.7 104.3 L 243.4 102.7 L 244.1 101.2 L 244.9 99.6 L 245.6 98.0 L 246.3 96.4 L 247.0 94.8 L 247.8 93.1 L 248.5 91.4 L 249.2 89.6 L 249.9 87.9 L 250.7 86.1 L 251.4 84.3 L 252.1 82.5 L 252.8 80.6 L 253.6 78.7 L 254.3 76.8 L 255.0 74.9 L 255.7 72.9 L 256.4 70.9 L 257.2 68.9 L 257.9 66.9 L 258.6 64.8 L 259.3 62.7 L 260.1 60.6 L 260.8 58.4 L 261.5 56.3 L 262.2 54.1 L 263.0 51.9 L 263.7 49.6 L 264.4 47.3 L 265.1 45.0 L 265.9 42.7 L 266.6 40.3 L 267.3 38.0 L 268.0 35.6 L 268.8 33.1 L 269.5 30.7 L 270.2 28.2 L 270.9 25.7 L 271.7 23.1 L 272.4 20.6 L 273.1 18.0" clip-path="url(#tikz-example_graph_from_transformations-__clipPath-1)"/>
+  <path id="tikz-example_graph_from_transformations-__path-1" stroke="green" stroke-width="2" fill="none" d="M 19.5 18.0 L 20.2 20.6 L 20.9 23.1 L 21.7 25.7 L 22.4 28.2 L 23.1 30.7 L 23.8 33.1 L 24.6 35.6 L 25.3 38.0 L 26.0 40.3 L 26.7 42.7 L 27.5 45.0 L 28.2 47.3 L 28.9 49.6 L 29.6 51.9 L 30.4 54.1 L 31.1 56.3 L 31.8 58.4 L 32.5 60.6 L 33.3 62.7 L 34.0 64.8 L 34.7 66.9 L 35.4 68.9 L 36.2 70.9 L 36.9 72.9 L 37.6 74.9 L 38.3 76.8 L 39.1 78.7 L 39.8 80.6 L 40.5 82.5 L 41.2 84.3 L 42.0 86.1 L 42.7 87.9 L 43.4 89.6 L 44.1 91.4 L 44.9 93.1 L 45.6 94.8 L 46.3 96.4 L 47.0 98.0 L 47.8 99.6 L 48.5 101.2 L 49.2 102.7 L 49.9 104.3 L 50.7 105.8 L 51.4 107.2 L 52.1 108.7 L 52.8 110.1 L 53.6 111.5 L 54.3 112.8 L 55.0 114.2 L 55.7 115.5 L 56.4 116.8 L 57.2 118.0 L 57.9 119.3 L 58.6 120.5 L 59.3 121.7 L 60.1 122.8 L 60.8 124.0 L 61.5 125.1 L 62.2 126.1 L 63.0 127.2 L 63.7 128.2 L 64.4 129.2 L 65.1 130.2 L 65.9 131.2 L 66.6 132.1 L 67.3 133.0 L 68.0 133.8 L 68.8 134.7 L 69.5 135.5 L 70.2 136.3 L 70.9 137.1 L 71.7 137.8 L 72.4 138.5 L 73.1 139.2 L 73.8 139.9 L 74.6 140.5 L 75.3 141.1 L 76.0 141.7 L 76.7 142.3 L 77.5 142.8 L 78.2 143.3 L 78.9 143.8 L 79.6 144.2 L 80.4 144.7 L 81.1 145.1 L 81.8 145.5 L 82.5 145.8 L 83.3 146.1 L 84.0 146.4 L 84.7 146.7 L 85.4 146.9 L 86.2 147.2 L 86.9 147.4 L 87.6 147.5 L 88.3 147.7 L 89.1 147.8 L 89.8 147.9 L 90.5 147.9 L 91.2 148.0 L 92.0 148.0 L 92.7 148.0 L 93.4 147.9 L 94.1 147.9 L 94.9 147.8 L 95.6 147.7 L 96.3 147.5 L 97.0 147.4 L 97.8 147.2 L 98.5 146.9 L 99.2 146.7 L 99.9 146.4 L 100.7 146.1 L 101.4 145.8 L 102.1 145.5 L 102.8 145.1 L 103.6 144.7 L 104.3 144.2 L 105.0 143.8 L 105.7 143.3 L 106.4 142.8 L 107.2 142.3 L 107.9 141.7 L 108.6 141.1 L 109.3 140.5 L 110.1 139.9 L 110.8 139.2 L 111.5 138.5 L 112.2 137.8 L 113.0 137.1 L 113.7 136.3 L 114.4 135.5 L 115.1 134.7 L 115.9 133.8 L 116.6 133.0 L 117.3 132.1 L 118.0 131.2 L 118.8 130.2 L 119.5 129.2 L 120.2 128.2 L 120.9 127.2 L 121.7 126.1 L 122.4 125.1 L 123.1 124.0 L 123.8 122.8 L 124.6 121.7 L 125.3 120.5 L 126.0 119.3 L 126.7 118.0 L 127.5 116.8 L 128.2 115.5 L 128.9 114.2 L 129.6 112.8 L 130.4 111.5 L 131.1 110.1 L 131.8 108.7 L 132.5 107.2 L 133.3 105.8 L 134.0 104.3 L 134.7 102.7 L 135.4 101.2 L 136.2 99.6 L 136.9 98.0 L 137.6 96.4 L 138.3 94.8 L 139.1 93.1 L 139.8 91.4 L 140.5 89.6 L 141.2 87.9 L 142.0 86.1 L 142.7 84.3 L 143.4 82.5 L 144.1 80.6 L 144.9 78.7 L 145.6 76.8 L 146.3 74.9 L 147.0 72.9 L 147.8 70.9 L 148.5 68.9 L 149.2 66.9 L 149.9 64.8 L 150.7 62.7 L 151.4 60.6 L 152.1 58.4 L 152.8 56.3 L 153.6 54.1 L 154.3 51.9 L 155.0 49.6 L 155.7 47.3 L 156.4 45.0 L 157.2 42.7 L 157.9 40.3 L 158.6 38.0 L 159.3 35.6 L 160.1 33.1 L 160.8 30.7 L 161.5 28.2 L 162.2 25.7 L 163.0 23.1 L 163.7 20.6 L 164.4 18.0" clip-path="url(#tikz-example_graph_from_transformations-__clipPath-1)"/>
+  <path id="tikz-example_graph_from_transformations-__path-2" stroke="red" stroke-width="2" fill="none" d="M 40.7 18.0 L 41.2 20.6 L 41.7 23.1 L 42.3 25.7 L 42.8 28.2 L 43.3 30.7 L 43.8 33.1 L 44.3 35.6 L 44.8 38.0 L 45.3 40.3 L 45.8 42.7 L 46.4 45.0 L 46.9 47.3 L 47.4 49.6 L 47.9 51.9 L 48.4 54.1 L 48.9 56.3 L 49.4 58.4 L 49.9 60.6 L 50.5 62.7 L 51.0 64.8 L 51.5 66.9 L 52.0 68.9 L 52.5 70.9 L 53.0 72.9 L 53.5 74.9 L 54.0 76.8 L 54.6 78.7 L 55.1 80.6 L 55.6 82.5 L 56.1 84.3 L 56.6 86.1 L 57.1 87.9 L 57.6 89.6 L 58.1 91.4 L 58.7 93.1 L 59.2 94.8 L 59.7 96.4 L 60.2 98.0 L 60.7 99.6 L 61.2 101.2 L 61.7 102.7 L 62.2 104.3 L 62.7 105.8 L 63.3 107.2 L 63.8 108.7 L 64.3 110.1 L 64.8 111.5 L 65.3 112.8 L 65.8 114.2 L 66.3 115.5 L 66.8 116.8 L 67.4 118.0 L 67.9 119.3 L 68.4 120.5 L 68.9 121.7 L 69.4 122.8 L 69.9 124.0 L 70.4 125.1 L 70.9 126.1 L 71.5 127.2 L 72.0 128.2 L 72.5 129.2 L 73.0 130.2 L 73.5 131.2 L 74.0 132.1 L 74.5 133.0 L 75.0 133.8 L 75.6 134.7 L 76.1 135.5 L 76.6 136.3 L 77.1 137.1 L 77.6 137.8 L 78.1 138.5 L 78.6 139.2 L 79.1 139.9 L 79.7 140.5 L 80.2 141.1 L 80.7 141.7 L 81.2 142.3 L 81.7 142.8 L 82.2 143.3 L 82.7 143.8 L 83.2 144.2 L 83.8 144.7 L 84.3 145.1 L 84.8 145.5 L 85.3 145.8 L 85.8 146.1 L 86.3 146.4 L 86.8 146.7 L 87.3 146.9 L 87.9 147.2 L 88.4 147.4 L 88.9 147.5 L 89.4 147.7 L 89.9 147.8 L 90.4 147.9 L 90.9 147.9 L 91.4 148.0 L 92.0 148.0 L 92.5 148.0 L 93.0 147.9 L 93.5 147.9 L 94.0 147.8 L 94.5 147.7 L 95.0 147.5 L 95.5 147.4 L 96.1 147.2 L 96.6 146.9 L 97.1 146.7 L 97.6 146.4 L 98.1 146.1 L 98.6 145.8 L 99.1 145.5 L 99.6 145.1 L 100.2 144.7 L 100.7 144.2 L 101.2 143.8 L 101.7 143.3 L 102.2 142.8 L 102.7 142.3 L 103.2 141.7 L 103.7 141.1 L 104.3 140.5 L 104.8 139.9 L 105.3 139.2 L 105.8 138.5 L 106.3 137.8 L 106.8 137.1 L 107.3 136.3 L 107.8 135.5 L 108.4 134.7 L 108.9 133.8 L 109.4 133.0 L 109.9 132.1 L 110.4 131.2 L 110.9 130.2 L 111.4 129.2 L 111.9 128.2 L 112.5 127.2 L 113.0 126.1 L 113.5 125.1 L 114.0 124.0 L 114.5 122.8 L 115.0 121.7 L 115.5 120.5 L 116.0 119.3 L 116.6 118.0 L 117.1 116.8 L 117.6 115.5 L 118.1 114.2 L 118.6 112.8 L 119.1 111.5 L 119.6 110.1 L 120.1 108.7 L 120.7 107.2 L 121.2 105.8 L 121.7 104.3 L 122.2 102.7 L 122.7 101.2 L 123.2 99.6 L 123.7 98.0 L 124.2 96.4 L 124.7 94.8 L 125.3 93.1 L 125.8 91.4 L 126.3 89.6 L 126.8 87.9 L 127.3 86.1 L 127.8 84.3 L 128.3 82.5 L 128.8 80.6 L 129.4 78.7 L 129.9 76.8 L 130.4 74.9 L 130.9 72.9 L 131.4 70.9 L 131.9 68.9 L 132.4 66.9 L 132.9 64.8 L 133.5 62.7 L 134.0 60.6 L 134.5 58.4 L 135.0 56.3 L 135.5 54.1 L 136.0 51.9 L 136.5 49.6 L 137.0 47.3 L 137.6 45.0 L 138.1 42.7 L 138.6 40.3 L 139.1 38.0 L 139.6 35.6 L 140.1 33.1 L 140.6 30.7 L 141.1 28.2 L 141.7 25.7 L 142.2 23.1 L 142.7 20.6 L 143.2 18.0" clip-path="url(#tikz-example_graph_from_transformations-__clipPath-1)"/>
+  <path id="tikz-example_graph_from_transformations-__path-3" stroke="orange" stroke-width="2" fill="none" d="M 29.2 18.0 L 29.8 21.9 L 30.5 25.7 L 31.1 29.5 L 31.7 33.3 L 32.3 37.0 L 33.0 40.7 L 33.6 44.3 L 34.2 48.0 L 34.8 51.5 L 35.5 55.0 L 36.1 58.5 L 36.7 62.0 L 37.4 65.4 L 38.0 68.8 L 38.6 72.1 L 39.2 75.4 L 39.9 78.7 L 40.5 81.9 L 41.1 85.1 L 41.8 88.2 L 42.4 91.3 L 43.0 94.4 L 43.6 97.4 L 44.3 100.4 L 44.9 103.3 L 45.5 106.2 L 46.1 109.1 L 46.8 111.9 L 47.4 114.7 L 48.0 117.4 L 48.7 120.2 L 49.3 122.8 L 49.9 125.5 L 50.5 128.1 L 51.2 130.6 L 51.8 133.1 L 52.4 135.6 L 53.0 138.0 L 53.7 140.4 L 54.3 142.8 L 54.9 145.1 L 55.6 147.4 L 56.2 149.6 L 56.8 151.8 L 57.4 154.0 L 58.1 156.1 L 58.7 158.2 L 59.3 160.3 L 60.0 162.3 L 60.6 164.2 L 61.2 166.2 L 61.8 168.1 L 62.5 169.9 L 63.1 171.7 L 63.7 173.5 L 64.3 175.2 L 65.0 176.9 L 65.6 178.6 L 66.2 180.2 L 66.9 181.8 L 67.5 183.3 L 68.1 184.8 L 68.7 186.3 L 69.4 187.7 L 70.0 189.1 L 70.6 190.5 L 71.2 191.8 L 71.9 193.0 L 72.5 194.3 L 73.1 195.4 L 73.8 196.6 L 74.4 197.7 L 75.0 198.8 L 75.6 199.8 L 76.3 200.8 L 76.9 201.8 L 77.5 202.7 L 78.2 203.6 L 78.8 204.4 L 79.4 205.2 L 80.0 206.0 L 80.7 206.7 L 81.3 207.4 L 81.9 208.0 L 82.5 208.6 L 83.2 209.2 L 83.8 209.7 L 84.4 210.2 L 85.1 210.6 L 85.7 211.0 L 86.3 211.4 L 86.9 211.8 L 87.6 212.0 L 88.2 212.3 L 88.8 212.5 L 89.4 212.7 L 90.1 212.8 L 90.7 212.9 L 91.3 213.0 L 92.0 213.0 L 92.6 213.0 L 93.2 212.9 L 93.8 212.8 L 94.5 212.7 L 95.1 212.5 L 95.7 212.3 L 96.3 212.0 L 97.0 211.8 L 97.6 211.4 L 98.2 211.0 L 98.9 210.6 L 99.5 210.2 L 100.1 209.7 L 100.7 209.2 L 101.4 208.6 L 102.0 208.0 L 102.6 207.4 L 103.3 206.7 L 103.9 206.0 L 104.5 205.2 L 105.1 204.4 L 105.8 203.6 L 106.4 202.7 L 107.0 201.8 L 107.6 200.8 L 108.3 199.8 L 108.9 198.8 L 109.5 197.7 L 110.2 196.6 L 110.8 195.4 L 111.4 194.3 L 112.0 193.0 L 112.7 191.8 L 113.3 190.5 L 113.9 189.1 L 114.5 187.7 L 115.2 186.3 L 115.8 184.8 L 116.4 183.3 L 117.1 181.8 L 117.7 180.2 L 118.3 178.6 L 118.9 176.9 L 119.6 175.2 L 120.2 173.5 L 120.8 171.7 L 121.5 169.9 L 122.1 168.1 L 122.7 166.2 L 123.3 164.2 L 124.0 162.3 L 124.6 160.3 L 125.2 158.2 L 125.8 156.1 L 126.5 154.0 L 127.1 151.8 L 127.7 149.6 L 128.4 147.4 L 129.0 145.1 L 129.6 142.8 L 130.2 140.4 L 130.9 138.0 L 131.5 135.6 L 132.1 133.1 L 132.7 130.6 L 133.4 128.1 L 134.0 125.5 L 134.6 122.8 L 135.3 120.2 L 135.9 117.4 L 136.5 114.7 L 137.1 111.9 L 137.8 109.1 L 138.4 106.2 L 139.0 103.3 L 139.7 100.4 L 140.3 97.4 L 140.9 94.4 L 141.5 91.3 L 142.2 88.2 L 142.8 85.1 L 143.4 81.9 L 144.0 78.7 L 144.7 75.4 L 145.3 72.1 L 145.9 68.8 L 146.6 65.4 L 147.2 62.0 L 147.8 58.5 L 148.4 55.0 L 149.1 51.5 L 149.7 48.0 L 150.3 44.3 L 150.9 40.7 L 151.6 37.0 L 152.2 33.3 L 152.8 29.5 L 153.5 25.7 L 154.1 21.9 L 154.7 18.0" clip-path="url(#tikz-example_graph_from_transformations-__clipPath-1)"/>
+  <path id="tikz-example_graph_from_transformations-__path-4" d="M 278.6 282.9 L 438.0 282.9 L 438.0 185.4 L 278.6 185.4 Z" stroke="black" stroke-width="1" fill="none"/>
+  <g id="tikz-example_graph_from_transformations-__label-2" transform="translate(296.6,200.0) translate(0.0,-9.0)">
+    <g id="tikz-example_graph_from_transformations-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px; color:blue" width="67.392px" height="18.096px" role="img" focusable="false" viewBox="0 -750 3723.6 1000" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-N-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-I-1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-N-2061" d=""/>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-4-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math" data-semantic-type="relseq" data-semantic-role="equality" data-semantic-id="9" data-semantic-children="0,8" data-semantic-content="1" data-semantic-speech="y equals f left parenthesis x right parenthesis">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-parent="9" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-I-1D466"/>
+            </g>
+            <g data-mml-node="mo" data-semantic-type="relation" data-semantic-role="equality" data-semantic-id="1" data-semantic-parent="9" data-semantic-operator="relseq,=" data-semantic-speech="equals" transform="translate(767.8,0)">
+              <use data-c="3D" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-N-3D"/>
+            </g>
+            <g data-mml-node="mrow" data-semantic-type="appl" data-semantic-role="simple function" data-semantic-annotation="clearspeak:simple" data-semantic-id="8" data-semantic-children="2,6" data-semantic-content="7,2" data-semantic-parent="9" data-semantic-speech="f left parenthesis x right parenthesis" transform="translate(1823.6,0)">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="simple function" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="2" data-semantic-parent="8" data-semantic-operator="appl" data-semantic-speech="f">
+                <use data-c="1D453" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-I-1D453"/>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="application" data-semantic-id="7" data-semantic-parent="8" data-semantic-added="true" data-semantic-operator="appl" data-semantic-speech="of" transform="translate(550,0)">
+                <use data-c="2061" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-N-2061"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="6" data-semantic-children="4" data-semantic-content="3,5" data-semantic-parent="8" data-semantic-speech="left parenthesis x right parenthesis" transform="translate(550,0)">
+                <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="3" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                  <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-N-28"/>
+                </g>
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="4" data-semantic-parent="6" data-semantic-speech="x" transform="translate(389,0)">
+                  <use data-c="1D465" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-I-1D465"/>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="5" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(961,0)">
+                  <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-4-TEX-N-29"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__label-3" transform="translate(296.6,222.8) translate(0.0,-9.8)">
+    <g id="tikz-example_graph_from_transformations-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px; color:green" width="96.520px" height="19.616px" role="img" focusable="false" viewBox="0 -833.9 5332.6 1083.9" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-N-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-N-2B" d="M56 237T56 250T70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250T707 230H409V-68Q401 -82 391 -82H389H387Q375 -82 369 -68V230H70Q56 237 56 250Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-N-33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-5-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math" data-semantic-type="relseq" data-semantic-role="equality" data-semantic-id="11" data-semantic-children="0,8" data-semantic-content="1" data-semantic-speech="y equals left parenthesis x plus 3 right parenthesis squared">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-parent="11" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-I-1D466"/>
+            </g>
+            <g data-mml-node="mo" data-semantic-type="relation" data-semantic-role="equality" data-semantic-id="1" data-semantic-parent="11" data-semantic-operator="relseq,=" data-semantic-speech="equals" transform="translate(767.8,0)">
+              <use data-c="3D" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-N-3D"/>
+            </g>
+            <g data-mml-node="msup" data-semantic-type="superscript" data-semantic-role="leftright" data-semantic-fencepointer="6" data-semantic-id="8" data-semantic-children="10,7" data-semantic-parent="11" data-semantic-speech="left parenthesis x plus 3 right parenthesis squared" transform="translate(1823.6,0)">
+              <g data-mml-node="mrow" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="10" data-semantic-children="9" data-semantic-content="2,6" data-semantic-parent="8" data-semantic-speech="left parenthesis x plus 3 right parenthesis" data-semantic-prefix="Base">
+                <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="2" data-semantic-parent="10" data-semantic-speech="left parenthesis">
+                  <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-N-28"/>
+                </g>
+                <g data-mml-node="mrow" data-semantic-type="infixop" data-semantic-role="addition" data-semantic-id="9" data-semantic-children="3,5" data-semantic-content="4" data-semantic-parent="10" data-semantic-speech="x plus 3" transform="translate(389,0)">
+                  <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="3" data-semantic-parent="9" data-semantic-speech="x">
+                    <use data-c="1D465" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-I-1D465"/>
+                  </g>
+                  <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="addition" data-semantic-id="4" data-semantic-parent="9" data-semantic-operator="infixop,+" data-semantic-speech="plus" transform="translate(794.2,0)">
+                    <use data-c="2B" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-N-2B"/>
+                  </g>
+                  <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="5" data-semantic-parent="9" data-semantic-speech="3" transform="translate(1794.4,0)">
+                    <use data-c="33" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-N-33"/>
+                  </g>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="6" data-semantic-parent="10" data-semantic-speech="right parenthesis" transform="translate(2683.4,0)">
+                  <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-N-29"/>
+                </g>
+              </g>
+              <g data-mml-node="mn" transform="translate(3105.4,363) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="7" data-semantic-parent="8" data-semantic-speech="2" data-semantic-prefix="Exponent">
+                <use data-c="32" xlink:href="#tikz-example_graph_from_transformations-MJX-5-TEX-N-32"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__label-4" transform="translate(296.6,245.5) translate(0.0,-9.8)">
+    <g id="tikz-example_graph_from_transformations-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px; color:red" width="105.568px" height="19.616px" role="img" focusable="false" viewBox="0 -833.9 5832.6 1083.9" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-2062" d=""/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-2B" d="M56 237T56 250T70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250T707 230H409V-68Q401 -82 391 -82H389H387Q375 -82 369 -68V230H70Q56 237 56 250Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-6-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math" data-semantic-type="relseq" data-semantic-role="equality" data-semantic-id="14" data-semantic-children="0,13" data-semantic-content="1" data-semantic-speech="y equals 2 left parenthesis x plus 3 right parenthesis squared">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-parent="14" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-I-1D466"/>
+            </g>
+            <g data-mml-node="mo" data-semantic-type="relation" data-semantic-role="equality" data-semantic-id="1" data-semantic-parent="14" data-semantic-operator="relseq,=" data-semantic-speech="equals" transform="translate(767.8,0)">
+              <use data-c="3D" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-3D"/>
+            </g>
+            <g data-mml-node="mrow" data-semantic-type="infixop" data-semantic-role="implicit" data-semantic-annotation="clearspeak:unit" data-semantic-id="13" data-semantic-children="2,9" data-semantic-content="12" data-semantic-parent="14" data-semantic-speech="2 left parenthesis x plus 3 right parenthesis squared" transform="translate(1823.6,0)">
+              <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="2" data-semantic-parent="13" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-32"/>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="multiplication" data-semantic-id="12" data-semantic-parent="13" data-semantic-added="true" data-semantic-operator="infixop,⁢" data-semantic-speech="times" transform="translate(500,0)">
+                <use data-c="2062" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-2062"/>
+              </g>
+              <g data-mml-node="msup" data-semantic-type="superscript" data-semantic-role="leftright" data-semantic-fencepointer="7" data-semantic-id="9" data-semantic-children="11,8" data-semantic-parent="13" data-semantic-speech="left parenthesis x plus 3 right parenthesis squared" transform="translate(500,0)">
+                <g data-mml-node="mrow" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="11" data-semantic-children="10" data-semantic-content="3,7" data-semantic-parent="9" data-semantic-speech="left parenthesis x plus 3 right parenthesis" data-semantic-prefix="Base">
+                  <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="3" data-semantic-parent="11" data-semantic-speech="left parenthesis">
+                    <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-28"/>
+                  </g>
+                  <g data-mml-node="mrow" data-semantic-type="infixop" data-semantic-role="addition" data-semantic-id="10" data-semantic-children="4,6" data-semantic-content="5" data-semantic-parent="11" data-semantic-speech="x plus 3" transform="translate(389,0)">
+                    <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="4" data-semantic-parent="10" data-semantic-speech="x">
+                      <use data-c="1D465" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-I-1D465"/>
+                    </g>
+                    <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="addition" data-semantic-id="5" data-semantic-parent="10" data-semantic-operator="infixop,+" data-semantic-speech="plus" transform="translate(794.2,0)">
+                      <use data-c="2B" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-2B"/>
+                    </g>
+                    <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="6" data-semantic-parent="10" data-semantic-speech="3" transform="translate(1794.4,0)">
+                      <use data-c="33" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-33"/>
+                    </g>
+                  </g>
+                  <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="7" data-semantic-parent="11" data-semantic-speech="right parenthesis" transform="translate(2683.4,0)">
+                    <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-29"/>
+                  </g>
+                </g>
+                <g data-mml-node="mn" transform="translate(3105.4,363) scale(0.707)" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="8" data-semantic-parent="9" data-semantic-speech="2" data-semantic-prefix="Exponent">
+                  <use data-c="32" xlink:href="#tikz-example_graph_from_transformations-MJX-6-TEX-N-32"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__label-5" transform="translate(296.6,268.2) translate(0.0,-9.0)">
+    <g id="tikz-example_graph_from_transformations-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px; color:orange" width="66.072px" height="18.096px" role="img" focusable="false" viewBox="0 -750 3650.6 1000" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-N-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-I-1D454" d="M311 43Q296 30 267 15T206 0Q143 0 105 45T66 160Q66 265 143 353T314 442Q361 442 401 394L404 398Q406 401 409 404T418 412T431 419T447 422Q461 422 470 413T480 394Q480 379 423 152T363 -80Q345 -134 286 -169T151 -205Q10 -205 10 -137Q10 -111 28 -91T74 -71Q89 -71 102 -80T116 -111Q116 -121 114 -130T107 -144T99 -154T92 -162L90 -164H91Q101 -167 151 -167Q189 -167 211 -155Q234 -144 254 -122T282 -75Q288 -56 298 -13Q311 35 311 43ZM384 328L380 339Q377 350 375 354T369 368T359 382T346 393T328 402T306 405Q262 405 221 352Q191 313 171 233T151 117Q151 38 213 38Q269 38 323 108L331 118L384 328Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-N-2061" d=""/>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+          <path id="tikz-example_graph_from_transformations-MJX-7-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math" data-semantic-type="relseq" data-semantic-role="equality" data-semantic-id="9" data-semantic-children="0,8" data-semantic-content="1" data-semantic-speech="y equals g left parenthesis x right parenthesis">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-parent="9" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-I-1D466"/>
+            </g>
+            <g data-mml-node="mo" data-semantic-type="relation" data-semantic-role="equality" data-semantic-id="1" data-semantic-parent="9" data-semantic-operator="relseq,=" data-semantic-speech="equals" transform="translate(767.8,0)">
+              <use data-c="3D" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-N-3D"/>
+            </g>
+            <g data-mml-node="mrow" data-semantic-type="appl" data-semantic-role="simple function" data-semantic-annotation="clearspeak:simple" data-semantic-id="8" data-semantic-children="2,6" data-semantic-content="7,2" data-semantic-parent="9" data-semantic-speech="g left parenthesis x right parenthesis" transform="translate(1823.6,0)">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="simple function" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="2" data-semantic-parent="8" data-semantic-operator="appl" data-semantic-speech="g">
+                <use data-c="1D454" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-I-1D454"/>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="application" data-semantic-id="7" data-semantic-parent="8" data-semantic-added="true" data-semantic-operator="appl" data-semantic-speech="of" transform="translate(477,0)">
+                <use data-c="2061" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-N-2061"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="6" data-semantic-children="4" data-semantic-content="3,5" data-semantic-parent="8" data-semantic-speech="left parenthesis x right parenthesis" transform="translate(477,0)">
+                <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="3" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                  <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-N-28"/>
+                </g>
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="4" data-semantic-parent="6" data-semantic-speech="x" transform="translate(389,0)">
+                  <use data-c="1D465" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-I-1D465"/>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="5" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(961,0)">
+                  <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-7-TEX-N-29"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__g-0">
+    <g id="tikz-example_graph_from_transformations-__label-6" transform="translate(204.7,152.0) translate(0.0,-0.0)">
+      <g id="tikz-example_graph_from_transformations-__g-9">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px" width="40.232px" height="18.096px" role="img" focusable="false" viewBox="0 -750 2222.7 1000" x="0.0" y="0.0">
+          <defs>
+            <path id="tikz-example_graph_from_transformations-MJX-8-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-8-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-8-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-8-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="6" data-semantic-children="5" data-semantic-content="0,4" data-semantic-speech="left parenthesis 0 comma 0 right parenthesis">
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="0" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-8-TEX-N-28"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="punctuated" data-semantic-role="sequence" data-semantic-id="5" data-semantic-children="1,2,3" data-semantic-content="2" data-semantic-parent="6" data-semantic-speech="0 comma 0" transform="translate(389,0)">
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="1" data-semantic-parent="5" data-semantic-speech="0">
+                  <use data-c="30" xlink:href="#tikz-example_graph_from_transformations-MJX-8-TEX-N-30"/>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="comma" data-semantic-id="2" data-semantic-parent="5" data-semantic-operator="punctuated" data-semantic-speech="comma" transform="translate(500,0)">
+                  <use data-c="2C" xlink:href="#tikz-example_graph_from_transformations-MJX-8-TEX-N-2C"/>
+                </g>
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="3" data-semantic-parent="5" data-semantic-speech="0" transform="translate(944.7,0)">
+                  <use data-c="30" xlink:href="#tikz-example_graph_from_transformations-MJX-8-TEX-N-30"/>
+                </g>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="4" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(1833.7,0)">
+                <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-8-TEX-N-29"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="200.7" cy="148.0" r="3" stroke="black" stroke-width="2" fill="black"/>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__g-1">
+    <g id="tikz-example_graph_from_transformations-__label-7" transform="translate(92.0,155.0) translate(-27.2,-0.0)">
+      <g id="tikz-example_graph_from_transformations-__g-10">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px" width="54.312px" height="18.096px" role="img" focusable="false" viewBox="0 -750 3000.7 1000" x="0.0" y="0.0">
+          <defs>
+            <path id="tikz-example_graph_from_transformations-MJX-9-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-9-TEX-N-2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-9-TEX-N-33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-9-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-9-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-9-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="8" data-semantic-children="7" data-semantic-content="0,5" data-semantic-speech="left parenthesis negative 3 comma 0 right parenthesis">
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="0" data-semantic-parent="8" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-9-TEX-N-28"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="punctuated" data-semantic-role="sequence" data-semantic-id="7" data-semantic-children="6,3,4" data-semantic-content="3" data-semantic-parent="8" data-semantic-speech="negative 3 comma 0" transform="translate(389,0)">
+                <g data-mml-node="mrow" data-semantic-type="prefixop" data-semantic-role="negative" data-semantic-annotation="clearspeak:simple" data-semantic-id="6" data-semantic-children="2" data-semantic-content="1" data-semantic-parent="7" data-semantic-speech="negative 3">
+                  <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="subtraction" data-semantic-id="1" data-semantic-parent="6" data-semantic-operator="prefixop,−" data-semantic-speech="minus">
+                    <use data-c="2212" xlink:href="#tikz-example_graph_from_transformations-MJX-9-TEX-N-2212"/>
+                  </g>
+                  <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="2" data-semantic-parent="6" data-semantic-speech="3" transform="translate(778,0)">
+                    <use data-c="33" xlink:href="#tikz-example_graph_from_transformations-MJX-9-TEX-N-33"/>
+                  </g>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="comma" data-semantic-id="3" data-semantic-parent="7" data-semantic-operator="punctuated" data-semantic-speech="comma" transform="translate(1278,0)">
+                  <use data-c="2C" xlink:href="#tikz-example_graph_from_transformations-MJX-9-TEX-N-2C"/>
+                </g>
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="4" data-semantic-parent="7" data-semantic-speech="0" transform="translate(1722.7,0)">
+                  <use data-c="30" xlink:href="#tikz-example_graph_from_transformations-MJX-9-TEX-N-30"/>
+                </g>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="5" data-semantic-parent="8" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(2611.7,0)">
+                <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-9-TEX-N-29"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="92.0" cy="148.0" r="3" stroke="black" stroke-width="2" fill="black"/>
+  </g>
+  <g id="tikz-example_graph_from_transformations-__g-2">
+    <g id="tikz-example_graph_from_transformations-__label-8" transform="translate(92.0,220.0) translate(-34.2,-0.0)">
+      <g id="tikz-example_graph_from_transformations-__g-11">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px" width="68.392px" height="18.096px" role="img" focusable="false" viewBox="0 -750 3778.7 1000" x="0.0" y="0.0">
+          <defs>
+            <path id="tikz-example_graph_from_transformations-MJX-10-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-10-TEX-N-2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-10-TEX-N-33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-10-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-10-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+            <path id="tikz-example_graph_from_transformations-MJX-10-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="10" data-semantic-children="9" data-semantic-content="0,6" data-semantic-speech="left parenthesis negative 3 comma negative 2 right parenthesis">
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="0" data-semantic-parent="10" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                <use data-c="28" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-28"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="punctuated" data-semantic-role="sequence" data-semantic-id="9" data-semantic-children="7,3,8" data-semantic-content="3" data-semantic-parent="10" data-semantic-speech="negative 3 comma negative 2" transform="translate(389,0)">
+                <g data-mml-node="mrow" data-semantic-type="prefixop" data-semantic-role="negative" data-semantic-annotation="clearspeak:simple" data-semantic-id="7" data-semantic-children="2" data-semantic-content="1" data-semantic-parent="9" data-semantic-speech="negative 3">
+                  <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="subtraction" data-semantic-id="1" data-semantic-parent="7" data-semantic-operator="prefixop,−" data-semantic-speech="minus">
+                    <use data-c="2212" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-2212"/>
+                  </g>
+                  <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="2" data-semantic-parent="7" data-semantic-speech="3" transform="translate(778,0)">
+                    <use data-c="33" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-33"/>
+                  </g>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="comma" data-semantic-id="3" data-semantic-parent="9" data-semantic-operator="punctuated" data-semantic-speech="comma" transform="translate(1278,0)">
+                  <use data-c="2C" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-2C"/>
+                </g>
+                <g data-mml-node="mrow" data-semantic-type="prefixop" data-semantic-role="negative" data-semantic-annotation="clearspeak:simple" data-semantic-id="8" data-semantic-children="5" data-semantic-content="4" data-semantic-parent="9" data-semantic-speech="negative 2" transform="translate(1722.7,0)">
+                  <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="subtraction" data-semantic-id="4" data-semantic-parent="8" data-semantic-operator="prefixop,−" data-semantic-speech="minus">
+                    <use data-c="2212" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-2212"/>
+                  </g>
+                  <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="5" data-semantic-parent="8" data-semantic-speech="2" transform="translate(778,0)">
+                    <use data-c="32" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-32"/>
+                  </g>
+                </g>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="6" data-semantic-parent="10" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(3389.7,0)">
+                <use data-c="29" xlink:href="#tikz-example_graph_from_transformations-MJX-10-TEX-N-29"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="92.0" cy="213.0" r="3" stroke="black" stroke-width="2" fill="black"/>
+  </g>
+</svg>

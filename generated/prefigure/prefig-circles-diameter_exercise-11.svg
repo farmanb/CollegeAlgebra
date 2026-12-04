@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="prefig-circles-diameter_exercise-figure" width="260" height="172" viewBox="0 0 260 172">
+  <defs>
+    <clipPath id="prefig-circles-diameter_exercise-__clipPath-0">
+      <rect x="5.0" y="5.0" width="250.0" height="162.0"/>
+    </clipPath>
+    <clipPath id="prefig-circles-diameter_exercise-__clipPath-1">
+      <rect x="5.0" y="5.0" width="250.0" height="162.0"/>
+    </clipPath>
+  </defs>
+  <path id="prefig-circles-diameter_exercise-__path-0" d="M 192.5 86.0 L 192.4 82.1 L 192.0 78.2 L 191.4 74.3 L 190.5 70.5 L 189.4 66.7 L 188.1 63.1 L 186.6 59.5 L 184.8 56.0 L 182.8 52.6 L 180.6 49.4 L 178.2 46.3 L 175.6 43.3 L 172.8 40.6 L 169.8 38.0 L 166.7 35.6 L 163.5 33.4 L 160.1 31.4 L 156.6 29.6 L 153.0 28.1 L 149.3 26.7 L 145.5 25.6 L 141.7 24.8 L 137.8 24.2 L 133.9 23.8 L 130.0 23.7 L 126.1 23.8 L 122.2 24.2 L 118.3 24.8 L 114.5 25.6 L 110.7 26.7 L 107.0 28.1 L 103.4 29.6 L 99.9 31.4 L 96.5 33.4 L 93.3 35.6 L 90.2 38.0 L 87.2 40.6 L 84.4 43.3 L 81.8 46.3 L 79.4 49.4 L 77.2 52.6 L 75.2 56.0 L 73.4 59.5 L 71.9 63.1 L 70.6 66.7 L 69.5 70.5 L 68.6 74.3 L 68.0 78.2 L 67.6 82.1 L 67.5 86.0 L 67.6 89.9 L 68.0 93.8 L 68.6 97.7 L 69.5 101.5 L 70.6 105.3 L 71.9 108.9 L 73.4 112.5 L 75.2 116.0 L 77.2 119.4 L 79.4 122.6 L 81.8 125.7 L 84.4 128.7 L 87.2 131.4 L 90.2 134.0 L 93.3 136.4 L 96.5 138.6 L 99.9 140.6 L 103.4 142.4 L 107.0 143.9 L 110.7 145.3 L 114.5 146.4 L 118.3 147.2 L 122.2 147.8 L 126.1 148.2 L 130.0 148.3 L 133.9 148.2 L 137.8 147.8 L 141.7 147.2 L 145.5 146.4 L 149.3 145.3 L 153.0 143.9 L 156.6 142.4 L 160.1 140.6 L 163.5 138.6 L 166.7 136.4 L 169.8 134.0 L 172.8 131.4 L 175.6 128.7 L 178.2 125.7 L 180.6 122.6 L 182.8 119.4 L 184.8 116.0 L 186.6 112.5 L 188.1 108.9 L 189.4 105.3 L 190.5 101.5 L 191.4 97.7 L 192.0 93.8 L 192.4 89.9 L 192.5 86.0 Z" stroke="black" stroke-width="1" fill="none"/>
+  <line id="prefig-circles-diameter_exercise-__line-0" x1="174.2" y1="41.9" x2="85.8" y2="130.1" stroke="black" stroke-width="1" fill="none"/>
+  <g id="prefig-circles-diameter_exercise-__g-0">
+    <g id="prefig-circles-diameter_exercise-__label-0" transform="translate(181.2,41.9) translate(0.0,-9.0)">
+      <g id="prefig-circles-diameter_exercise-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px" width="40.232px" height="18.096px" role="img" focusable="false" viewBox="0 -750 2222.7 1000" x="0.0" y="0.0">
+          <defs>
+            <path id="prefig-circles-diameter_exercise-MJX-2-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+            <path id="prefig-circles-diameter_exercise-MJX-2-TEX-N-34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z"/>
+            <path id="prefig-circles-diameter_exercise-MJX-2-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+            <path id="prefig-circles-diameter_exercise-MJX-2-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="6" data-semantic-children="5" data-semantic-content="0,4" data-semantic-speech="left parenthesis 4 comma 4 right parenthesis">
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="0" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                <use data-c="28" xlink:href="#prefig-circles-diameter_exercise-MJX-2-TEX-N-28"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="punctuated" data-semantic-role="sequence" data-semantic-id="5" data-semantic-children="1,2,3" data-semantic-content="2" data-semantic-parent="6" data-semantic-speech="4 comma 4" transform="translate(389,0)">
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="1" data-semantic-parent="5" data-semantic-speech="4">
+                  <use data-c="34" xlink:href="#prefig-circles-diameter_exercise-MJX-2-TEX-N-34"/>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="comma" data-semantic-id="2" data-semantic-parent="5" data-semantic-operator="punctuated" data-semantic-speech="comma" transform="translate(500,0)">
+                  <use data-c="2C" xlink:href="#prefig-circles-diameter_exercise-MJX-2-TEX-N-2C"/>
+                </g>
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="3" data-semantic-parent="5" data-semantic-speech="4" transform="translate(944.7,0)">
+                  <use data-c="34" xlink:href="#prefig-circles-diameter_exercise-MJX-2-TEX-N-34"/>
+                </g>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="4" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(1833.7,0)">
+                <use data-c="29" xlink:href="#prefig-circles-diameter_exercise-MJX-2-TEX-N-29"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="174.2" cy="41.9" r="3" stroke="black" stroke-width="2" fill="black"/>
+  </g>
+  <g id="prefig-circles-diameter_exercise-__g-1">
+    <g id="prefig-circles-diameter_exercise-__label-1" transform="translate(78.8,130.1) translate(-40.2,-9.0)">
+      <g id="prefig-circles-diameter_exercise-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -4.528px" width="40.232px" height="18.096px" role="img" focusable="false" viewBox="0 -750 2222.7 1000" x="0.0" y="0.0">
+          <defs>
+            <path id="prefig-circles-diameter_exercise-MJX-3-TEX-N-28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/>
+            <path id="prefig-circles-diameter_exercise-MJX-3-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+            <path id="prefig-circles-diameter_exercise-MJX-3-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+            <path id="prefig-circles-diameter_exercise-MJX-3-TEX-N-29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math" data-semantic-type="fenced" data-semantic-role="leftright" data-semantic-id="6" data-semantic-children="5" data-semantic-content="0,4" data-semantic-speech="left parenthesis 2 comma 2 right parenthesis">
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="open" data-semantic-id="0" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="left parenthesis">
+                <use data-c="28" xlink:href="#prefig-circles-diameter_exercise-MJX-3-TEX-N-28"/>
+              </g>
+              <g data-mml-node="mrow" data-semantic-type="punctuated" data-semantic-role="sequence" data-semantic-id="5" data-semantic-children="1,2,3" data-semantic-content="2" data-semantic-parent="6" data-semantic-speech="2 comma 2" transform="translate(389,0)">
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="1" data-semantic-parent="5" data-semantic-speech="2">
+                  <use data-c="32" xlink:href="#prefig-circles-diameter_exercise-MJX-3-TEX-N-32"/>
+                </g>
+                <g data-mml-node="mo" data-semantic-type="punctuation" data-semantic-role="comma" data-semantic-id="2" data-semantic-parent="5" data-semantic-operator="punctuated" data-semantic-speech="comma" transform="translate(500,0)">
+                  <use data-c="2C" xlink:href="#prefig-circles-diameter_exercise-MJX-3-TEX-N-2C"/>
+                </g>
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple" data-semantic-id="3" data-semantic-parent="5" data-semantic-speech="2" transform="translate(944.7,0)">
+                  <use data-c="32" xlink:href="#prefig-circles-diameter_exercise-MJX-3-TEX-N-32"/>
+                </g>
+              </g>
+              <g data-mml-node="mo" data-semantic-type="fence" data-semantic-role="close" data-semantic-id="4" data-semantic-parent="6" data-semantic-operator="fenced" data-semantic-speech="right parenthesis" transform="translate(1833.7,0)">
+                <use data-c="29" xlink:href="#prefig-circles-diameter_exercise-MJX-3-TEX-N-29"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="85.8" cy="130.1" r="3" stroke="black" stroke-width="2" fill="black"/>
+  </g>
+</svg>

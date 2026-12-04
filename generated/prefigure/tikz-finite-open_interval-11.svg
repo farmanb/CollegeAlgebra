@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="tikz-finite-open_interval-figure" width="510" height="99" viewBox="0 0 510 99">
+  <defs>
+    <clipPath id="tikz-finite-open_interval-__clipPath-0">
+      <rect x="5.0" y="5.0" width="500.0" height="89.0"/>
+    </clipPath>
+    <clipPath id="tikz-finite-open_interval-__clipPath-1">
+      <rect x="5.0" y="5.0" width="500.0" height="89.0"/>
+    </clipPath>
+    <marker id="tikz-finite-open_interval-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="tikz-finite-open_interval-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="tikz-finite-open_interval-arrow-head-start-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="tikz-finite-open_interval-arrow-head-start-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <line id="tikz-finite-open_interval-__line-0" x1="25.9" y1="29.7" x2="484.1" y2="29.7" stroke="black" stroke-width="2" fill="none" marker-end="url(#tikz-finite-open_interval-arrow-head-end-2_None_24_60-black)" marker-start="url(#tikz-finite-open_interval-arrow-head-start-2_None_24_60-black)"/>
+  <line id="tikz-finite-open_interval-__line-1" x1="116.1" y1="29.7" x2="440.2" y2="29.7" stroke="blue" stroke-width="3" fill="none"/>
+  <circle id="tikz-finite-open_interval-__circle-0" cx="116.1" cy="29.7" r="3" stroke="blue" stroke-width="2" fill="white"/>
+  <g id="tikz-finite-open_interval-__label-0" transform="translate(116.1,37.7) translate(-4.8,-0.0)">
+    <g id="tikz-finite-open_interval-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.184px" width="9.576px" height="8.160px" role="img" focusable="false" viewBox="0 -441 529 451" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-finite-open_interval-MJX-2-TEX-I-1D44E" d="M33 157Q33 258 109 349T280 441Q331 441 370 392Q386 422 416 422Q429 422 439 414T449 394Q449 381 412 234T374 68Q374 43 381 35T402 26Q411 27 422 35Q443 55 463 131Q469 151 473 152Q475 153 483 153H487Q506 153 506 144Q506 138 501 117T481 63T449 13Q436 0 417 -8Q409 -10 393 -10Q359 -10 336 5T306 36L300 51Q299 52 296 50Q294 48 292 46Q233 -10 172 -10Q117 -10 75 30T33 157ZM351 328Q351 334 346 350T323 385T277 405Q242 405 210 374T160 293Q131 214 119 129Q119 126 119 118T118 106Q118 61 136 44T179 26Q217 26 254 59T298 110Q300 114 325 217T351 328Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="a">
+              <use data-c="1D44E" xlink:href="#tikz-finite-open_interval-MJX-2-TEX-I-1D44E"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <circle id="tikz-finite-open_interval-__circle-1" cx="440.2" cy="29.7" r="3" stroke="blue" stroke-width="2" fill="white"/>
+  <g id="tikz-finite-open_interval-__label-1" transform="translate(440.2,37.7) translate(-3.9,-0.0)">
+    <g id="tikz-finite-open_interval-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.768px" height="12.760px" role="img" focusable="false" viewBox="0 -694 429 705" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-finite-open_interval-MJX-3-TEX-I-1D44F" d="M73 647Q73 657 77 670T89 683Q90 683 161 688T234 694Q246 694 246 685T212 542Q204 508 195 472T180 418L176 399Q176 396 182 402Q231 442 283 442Q345 442 383 396T422 280Q422 169 343 79T173 -11Q123 -11 82 27T40 150V159Q40 180 48 217T97 414Q147 611 147 623T109 637Q104 637 101 637H96Q86 637 83 637T76 640T73 647ZM336 325V331Q336 405 275 405Q258 405 240 397T207 376T181 352T163 330L157 322L136 236Q114 150 114 114Q114 66 138 42Q154 26 178 26Q211 26 245 58Q270 81 285 114T318 219Q336 291 336 325Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="b">
+              <use data-c="1D44F" xlink:href="#tikz-finite-open_interval-MJX-3-TEX-I-1D44F"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

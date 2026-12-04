@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="tikz-pythagorean-figure" width="260" height="260" viewBox="0 0 260 260">
+  <defs>
+    <clipPath id="tikz-pythagorean-__clipPath-0">
+      <rect x="5.0" y="5.0" width="250.0" height="250.0"/>
+    </clipPath>
+    <clipPath id="tikz-pythagorean-__clipPath-1">
+      <rect x="5.0" y="5.0" width="250.0" height="250.0"/>
+    </clipPath>
+  </defs>
+  <path id="tikz-pythagorean-__path-0" d="M 186.8 147.0 L 158.4 147.0 L 158.4 175.5" stroke="black" stroke-width="1" fill="none" clip-path="url(#tikz-pythagorean-__clipPath-1)"/>
+  <path id="tikz-pythagorean-__path-1" d="M 73.2 175.5 L 186.8 175.5 L 186.8 61.8 Z" stroke="black" stroke-width="2" fill="none" clip-path="url(#tikz-pythagorean-__clipPath-1)"/>
+  <circle id="tikz-pythagorean-__circle-0" cx="73.2" cy="175.5" r="3" stroke="black" stroke-width="2" fill="black"/>
+  <circle id="tikz-pythagorean-__circle-1" cx="186.8" cy="175.5" r="3" stroke="black" stroke-width="2" fill="black"/>
+  <circle id="tikz-pythagorean-__circle-2" cx="186.8" cy="61.8" r="3" stroke="black" stroke-width="2" fill="black"/>
+  <path id="tikz-pythagorean-__path-2" d="M 73.2 181.1 C 73.2 188.0 80.7 192.5 98.2 192.5 L 115.0 192.5 C 125.0 192.5 127.5 199.3 130.0 203.9 C 132.5 199.3 135.0 192.5 145.0 192.5 L 161.8 192.5 C 179.3 192.5 186.8 188.0 186.8 181.1" stroke="black" stroke-width="1" fill="none" clip-path="url(#tikz-pythagorean-__clipPath-1)"/>
+  <path id="tikz-pythagorean-__path-3" d="M 192.5 175.5 C 199.3 175.5 203.9 168.0 203.9 150.5 L 203.9 133.6 C 203.9 123.6 210.7 121.1 215.2 118.6 C 210.7 116.1 203.9 113.6 203.9 103.6 L 203.9 86.8 C 203.9 69.3 199.3 61.8 192.5 61.8" stroke="black" stroke-width="1" fill="none" clip-path="url(#tikz-pythagorean-__clipPath-1)"/>
+  <path id="tikz-pythagorean-__path-4" d="M 182.8 57.8 C 178.0 53.0 167.3 57.3 149.8 74.8 L 132.9 91.6 C 122.9 101.6 115.6 99.3 109.9 98.5 C 110.6 104.3 112.9 111.6 102.9 121.6 L 86.1 138.4 C 68.6 155.9 64.3 166.6 69.2 171.4" stroke="black" stroke-width="1" fill="none" clip-path="url(#tikz-pythagorean-__clipPath-1)"/>
+  <g id="tikz-pythagorean-__label-0" transform="translate(130.0,212.4) translate(-4.8,-0.0)">
+    <g id="tikz-pythagorean-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.184px" width="9.576px" height="8.160px" role="img" focusable="false" viewBox="0 -441 529 451" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-pythagorean-MJX-2-TEX-I-1D44E" d="M33 157Q33 258 109 349T280 441Q331 441 370 392Q386 422 416 422Q429 422 439 414T449 394Q449 381 412 234T374 68Q374 43 381 35T402 26Q411 27 422 35Q443 55 463 131Q469 151 473 152Q475 153 483 153H487Q506 153 506 144Q506 138 501 117T481 63T449 13Q436 0 417 -8Q409 -10 393 -10Q359 -10 336 5T306 36L300 51Q299 52 296 50Q294 48 292 46Q233 -10 172 -10Q117 -10 75 30T33 157ZM351 328Q351 334 346 350T323 385T277 405Q242 405 210 374T160 293Q131 214 119 129Q119 126 119 118T118 106Q118 61 136 44T179 26Q217 26 254 59T298 110Q300 114 325 217T351 328Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="a">
+              <use data-c="1D44E" xlink:href="#tikz-pythagorean-MJX-2-TEX-I-1D44E"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-pythagorean-__label-1" transform="translate(223.8,118.6) translate(0.0,-6.4)">
+    <g id="tikz-pythagorean-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.768px" height="12.760px" role="img" focusable="false" viewBox="0 -694 429 705" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-pythagorean-MJX-3-TEX-I-1D44F" d="M73 647Q73 657 77 670T89 683Q90 683 161 688T234 694Q246 694 246 685T212 542Q204 508 195 472T180 418L176 399Q176 396 182 402Q231 442 283 442Q345 442 383 396T422 280Q422 169 343 79T173 -11Q123 -11 82 27T40 150V159Q40 180 48 217T97 414Q147 611 147 623T109 637Q104 637 101 637H96Q86 637 83 637T76 640T73 647ZM336 325V331Q336 405 275 405Q258 405 240 397T207 376T181 352T163 330L157 322L136 236Q114 150 114 114Q114 66 138 42Q154 26 178 26Q211 26 245 58Q270 81 285 114T318 219Q336 291 336 325Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="b">
+              <use data-c="1D44F" xlink:href="#tikz-pythagorean-MJX-3-TEX-I-1D44F"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-pythagorean-__label-2" transform="translate(102.7,91.3) translate(-7.8,-8.2)">
+    <g id="tikz-pythagorean-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.840px" height="8.200px" role="img" focusable="false" viewBox="0 -442 433 453" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-pythagorean-MJX-4-TEX-I-1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="c">
+              <use data-c="1D450" xlink:href="#tikz-pythagorean-MJX-4-TEX-I-1D450"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

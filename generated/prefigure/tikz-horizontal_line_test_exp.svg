@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="tikz-horizontal_line_test_exp-figure" width="510" height="310" viewBox="0 0 510 310">
+  <defs>
+    <clipPath id="tikz-horizontal_line_test_exp-__clipPath-0">
+      <rect x="5.0" y="5.0" width="500.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="tikz-horizontal_line_test_exp-__clipPath-1">
+      <rect x="5.0" y="5.0" width="500.0" height="300.0"/>
+    </clipPath>
+    <marker id="tikz-horizontal_line_test_exp-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="tikz-horizontal_line_test_exp-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+  </defs>
+  <g id="tikz-horizontal_line_test_exp-grid" stroke="gray" stroke-width="0.5">
+    <line x1="27.7" y1="305.0" x2="27.7" y2="5.0"/>
+    <line x1="73.2" y1="305.0" x2="73.2" y2="5.0"/>
+    <line x1="118.6" y1="305.0" x2="118.6" y2="5.0"/>
+    <line x1="164.1" y1="305.0" x2="164.1" y2="5.0"/>
+    <line x1="209.5" y1="305.0" x2="209.5" y2="5.0"/>
+    <line x1="255.0" y1="305.0" x2="255.0" y2="5.0"/>
+    <line x1="300.5" y1="305.0" x2="300.5" y2="5.0"/>
+    <line x1="345.9" y1="305.0" x2="345.9" y2="5.0"/>
+    <line x1="391.4" y1="305.0" x2="391.4" y2="5.0"/>
+    <line x1="436.8" y1="305.0" x2="436.8" y2="5.0"/>
+    <line x1="482.3" y1="305.0" x2="482.3" y2="5.0"/>
+    <line x1="5.0" y1="273.2" x2="505.0" y2="273.2"/>
+    <line x1="5.0" y1="227.7" x2="505.0" y2="227.7"/>
+    <line x1="5.0" y1="182.3" x2="505.0" y2="182.3"/>
+    <line x1="5.0" y1="136.8" x2="505.0" y2="136.8"/>
+    <line x1="5.0" y1="91.4" x2="505.0" y2="91.4"/>
+    <line x1="5.0" y1="45.9" x2="505.0" y2="45.9"/>
+  </g>
+  <g id="tikz-horizontal_line_test_exp-axes" stroke="black" stroke-width="2">
+    <line id="tikz-horizontal_line_test_exp-__line-17" x1="5.0" y1="273.2" x2="505.0" y2="273.2" stroke="black" stroke-width="2" marker-end="url(#tikz-horizontal_line_test_exp-arrow-head-end-2_None_24_60-black)"/>
+    <line id="tikz-horizontal_line_test_exp-__line-18" x1="255.0" y1="305.0" x2="255.0" y2="5.0" stroke="black" stroke-width="2" marker-end="url(#tikz-horizontal_line_test_exp-arrow-head-end-2_None_24_60-black)"/>
+  </g>
+  <g id="tikz-horizontal_line_test_exp-__label-0" transform="translate(499.0,267.2) translate(-10.4,-8.2)">
+    <g id="tikz-horizontal_line_test_exp-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-horizontal_line_test_exp-MJX-2-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#tikz-horizontal_line_test_exp-MJX-2-TEX-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-horizontal_line_test_exp-__label-1" transform="translate(261.0,11.0) translate(0.0,-0.0)">
+    <g id="tikz-horizontal_line_test_exp-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-horizontal_line_test_exp-MJX-3-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-horizontal_line_test_exp-MJX-3-TEX-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="tikz-horizontal_line_test_exp-__path-0" stroke="blue" stroke-width="2" fill="none" d="M 27.7 272.9 L 28.7 272.9 L 29.7 272.9 L 30.7 272.9 L 31.7 272.8 L 32.7 272.8 L 33.7 272.8 L 34.7 272.8 L 35.7 272.8 L 36.7 272.8 L 37.7 272.8 L 38.7 272.8 L 39.7 272.8 L 40.7 272.8 L 41.7 272.8 L 42.7 272.8 L 43.8 272.7 L 44.8 272.7 L 45.8 272.7 L 46.8 272.7 L 47.8 272.7 L 48.8 272.7 L 49.8 272.7 L 50.8 272.7 L 51.8 272.7 L 52.8 272.7 L 53.8 272.6 L 54.8 272.6 L 55.8 272.6 L 56.8 272.6 L 57.8 272.6 L 58.8 272.6 L 59.8 272.6 L 60.8 272.5 L 61.8 272.5 L 62.8 272.5 L 63.8 272.5 L 64.8 272.5 L 65.8 272.5 L 66.8 272.5 L 67.8 272.4 L 68.8 272.4 L 69.8 272.4 L 70.8 272.4 L 71.8 272.4 L 72.8 272.4 L 73.8 272.3 L 74.8 272.3 L 75.8 272.3 L 76.8 272.3 L 77.8 272.3 L 78.8 272.2 L 79.8 272.2 L 80.8 272.2 L 81.8 272.2 L 82.8 272.2 L 83.8 272.1 L 84.8 272.1 L 85.8 272.1 L 86.8 272.1 L 87.8 272.0 L 88.8 272.0 L 89.8 272.0 L 90.8 272.0 L 91.8 271.9 L 92.8 271.9 L 93.8 271.9 L 94.8 271.8 L 95.8 271.8 L 96.8 271.8 L 97.8 271.8 L 98.8 271.7 L 99.8 271.7 L 100.8 271.7 L 101.8 271.6 L 102.8 271.6 L 103.8 271.5 L 104.8 271.5 L 105.8 271.5 L 106.8 271.4 L 107.8 271.4 L 108.8 271.4 L 109.8 271.3 L 110.8 271.3 L 111.8 271.2 L 112.8 271.2 L 113.9 271.1 L 114.9 271.1 L 115.9 271.1 L 116.9 271.0 L 117.9 271.0 L 118.9 270.9 L 119.9 270.9 L 120.9 270.8 L 121.9 270.8 L 122.9 270.7 L 123.9 270.6 L 124.9 270.6 L 125.9 270.5 L 126.9 270.5 L 127.9 270.4 L 128.9 270.3 L 129.9 270.3 L 130.9 270.2 L 131.9 270.2 L 132.9 270.1 L 133.9 270.0 L 134.9 269.9 L 135.9 269.9 L 136.9 269.8 L 137.9 269.7 L 138.9 269.6 L 139.9 269.6 L 140.9 269.5 L 141.9 269.4 L 142.9 269.3 L 143.9 269.2 L 144.9 269.1 L 145.9 269.1 L 146.9 269.0 L 147.9 268.9 L 148.9 268.8 L 149.9 268.7 L 150.9 268.6 L 151.9 268.5 L 152.9 268.4 L 153.9 268.3 L 154.9 268.2 L 155.9 268.0 L 156.9 267.9 L 157.9 267.8 L 158.9 267.7 L 159.9 267.6 L 160.9 267.4 L 161.9 267.3 L 162.9 267.2 L 163.9 267.1 L 164.9 266.9 L 165.9 266.8 L 166.9 266.6 L 167.9 266.5 L 168.9 266.3 L 169.9 266.2 L 170.9 266.0 L 171.9 265.9 L 172.9 265.7 L 173.9 265.5 L 174.9 265.4 L 175.9 265.2 L 176.9 265.0 L 177.9 264.8 L 178.9 264.7 L 179.9 264.5 L 180.9 264.3 L 181.9 264.1 L 182.9 263.9 L 184.0 263.7 L 185.0 263.4 L 186.0 263.2 L 187.0 263.0 L 188.0 262.8 L 189.0 262.6 L 190.0 262.3 L 191.0 262.1 L 192.0 261.8 L 193.0 261.6 L 194.0 261.3 L 195.0 261.0 L 196.0 260.8 L 197.0 260.5 L 198.0 260.2 L 199.0 259.9 L 200.0 259.6 L 201.0 259.3 L 202.0 259.0 L 203.0 258.7 L 204.0 258.4 L 205.0 258.1 L 206.0 257.7 L 207.0 257.4 L 208.0 257.0 L 209.0 256.7 L 210.0 256.3 L 211.0 255.9 L 212.0 255.5 L 213.0 255.1 L 214.0 254.7 L 215.0 254.3 L 216.0 253.9 L 217.0 253.5 L 218.0 253.0 L 219.0 252.6 L 220.0 252.1 L 221.0 251.7 L 222.0 251.2 L 223.0 250.7 L 224.0 250.2 L 225.0 249.7 L 226.0 249.2 L 227.0 248.6 L 228.0 248.1 L 229.0 247.5 L 230.0 246.9 L 231.0 246.4 L 232.0 245.8 L 233.0 245.2 L 234.0 244.5 L 235.0 243.9 L 236.0 243.2 L 237.0 242.6 L 238.0 241.9 L 239.0 241.2 L 240.0 240.5 L 241.0 239.8 L 242.0 239.0 L 243.0 238.2 L 244.0 237.5 L 245.0 236.7 L 246.0 235.9 L 247.0 235.0 L 248.0 234.2 L 249.0 233.3 L 250.0 232.4 L 251.0 231.5 L 252.0 230.6 L 253.0 229.6 L 254.1 228.7 L 255.1 227.7 L 256.1 226.7 L 257.1 225.6 L 258.1 224.6 L 259.1 223.5 L 260.1 222.4 L 261.1 221.2 L 262.1 220.1 L 263.1 218.9 L 264.1 217.7 L 265.1 216.5 L 266.1 215.2 L 267.1 213.9 L 268.1 212.6 L 269.1 211.2 L 270.1 209.9 L 271.1 208.4 L 272.1 207.0 L 273.1 205.5 L 274.1 204.0 L 275.1 202.5 L 276.1 200.9 L 277.1 199.3 L 278.1 197.6 L 279.1 196.0 L 280.1 194.2 L 281.1 192.5 L 282.1 190.7 L 283.1 188.9 L 284.1 187.0 L 285.1 185.1 L 286.1 183.1 L 287.1 181.1 L 288.1 179.0 L 289.1 176.9 L 290.1 174.8 L 291.1 172.6 L 292.1 170.4 L 293.1 168.1 L 294.1 165.7 L 295.1 163.3 L 296.1 160.9 L 297.1 158.4 L 298.1 155.8 L 299.1 153.2 L 300.1 150.5 L 301.1 147.8 L 302.1 145.0 L 303.1 142.2 L 304.1 139.2 L 305.1 136.3 L 306.1 133.2 L 307.1 130.1 L 308.1 126.9 L 309.1 123.6 L 310.1 120.3 L 311.1 116.9 L 312.1 113.4 L 313.1 109.9 L 314.1 106.2 L 315.1 102.5 L 316.1 98.7 L 317.1 94.8 L 318.1 90.8 L 319.1 86.8 L 320.1 82.6 L 321.1 78.4 L 322.1 74.1 L 323.1 69.6 L 324.2 65.1 L 325.2 60.4 L 326.2 55.7 L 327.2 50.9 L 328.2 45.9" clip-path="url(#tikz-horizontal_line_test_exp-__clipPath-1)"/>
+  <line id="tikz-horizontal_line_test_exp-__line-19" x1="27.7" y1="136.8" x2="482.3" y2="136.8" stroke="black" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <circle id="tikz-horizontal_line_test_exp-__circle-0" cx="304.9" cy="136.8" r="3" stroke="black" stroke-width="2" fill="black"/>
+</svg>

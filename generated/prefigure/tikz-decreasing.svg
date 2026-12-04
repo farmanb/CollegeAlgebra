@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="tikz-decreasing-figure" width="240" height="137" viewBox="0 0 240 137">
+  <defs>
+    <clipPath id="tikz-decreasing-__clipPath-0">
+      <rect x="5.0" y="5.0" width="230.0" height="127.0"/>
+    </clipPath>
+    <clipPath id="tikz-decreasing-__clipPath-1">
+      <rect x="5.0" y="5.0" width="230.0" height="127.0"/>
+    </clipPath>
+    <marker id="tikz-decreasing-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="tikz-decreasing-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+  </defs>
+  <g id="tikz-decreasing-grid" stroke="gray" stroke-width="0.5">
+    <line x1="13.4" y1="132.0" x2="13.4" y2="5.0"/>
+    <line x1="34.3" y1="132.0" x2="34.3" y2="5.0"/>
+    <line x1="55.2" y1="132.0" x2="55.2" y2="5.0"/>
+    <line x1="76.1" y1="132.0" x2="76.1" y2="5.0"/>
+    <line x1="97.0" y1="132.0" x2="97.0" y2="5.0"/>
+    <line x1="117.9" y1="132.0" x2="117.9" y2="5.0"/>
+    <line x1="138.8" y1="132.0" x2="138.8" y2="5.0"/>
+    <line x1="159.7" y1="132.0" x2="159.7" y2="5.0"/>
+    <line x1="180.6" y1="132.0" x2="180.6" y2="5.0"/>
+    <line x1="201.5" y1="132.0" x2="201.5" y2="5.0"/>
+    <line x1="222.5" y1="132.0" x2="222.5" y2="5.0"/>
+    <line x1="5.0" y1="119.5" x2="235.0" y2="119.5"/>
+    <line x1="5.0" y1="98.7" x2="235.0" y2="98.7"/>
+    <line x1="5.0" y1="77.9" x2="235.0" y2="77.9"/>
+    <line x1="5.0" y1="57.0" x2="235.0" y2="57.0"/>
+    <line x1="5.0" y1="36.2" x2="235.0" y2="36.2"/>
+    <line x1="5.0" y1="15.4" x2="235.0" y2="15.4"/>
+  </g>
+  <g id="tikz-decreasing-axes" stroke="black" stroke-width="2">
+    <line id="tikz-decreasing-__line-17" x1="5.0" y1="119.5" x2="235.0" y2="119.5" stroke="black" stroke-width="2" marker-end="url(#tikz-decreasing-arrow-head-end-2_None_24_60-black)"/>
+    <line id="tikz-decreasing-__line-18" x1="117.9" y1="132.0" x2="117.9" y2="5.0" stroke="black" stroke-width="2" marker-end="url(#tikz-decreasing-arrow-head-end-2_None_24_60-black)"/>
+  </g>
+  <g id="tikz-decreasing-__label-0" transform="translate(229.0,113.5) translate(-10.4,-8.2)">
+    <g id="tikz-decreasing-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-decreasing-MJX-2-TEX-I-1D465" d="M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#tikz-decreasing-MJX-2-TEX-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="tikz-decreasing-__label-1" transform="translate(123.9,11.0) translate(0.0,-0.0)">
+    <g id="tikz-decreasing-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="tikz-decreasing-MJX-3-TEX-I-1D466" d="M21 287Q21 301 36 335T84 406T158 442Q199 442 224 419T250 355Q248 336 247 334Q247 331 231 288T198 191T182 105Q182 62 196 45T238 27Q261 27 281 38T312 61T339 94Q339 95 344 114T358 173T377 247Q415 397 419 404Q432 431 462 431Q475 431 483 424T494 412T496 403Q496 390 447 193T391 -23Q363 -106 294 -155T156 -205Q111 -205 77 -183T43 -117Q43 -95 50 -80T69 -58T89 -48T106 -45Q150 -45 150 -87Q150 -107 138 -122T115 -142T102 -147L99 -148Q101 -153 118 -160T152 -167H160Q177 -167 186 -165Q219 -156 247 -127T290 -65T313 -9T321 21L315 17Q309 13 296 6T270 -6Q250 -11 231 -11Q185 -11 150 11T104 82Q103 89 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#tikz-decreasing-MJX-3-TEX-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="tikz-decreasing-__path-0" stroke="blue" stroke-width="2" fill="none" d="M 71.2 15.4 L 71.3 16.1 L 71.5 16.8 L 71.6 17.5 L 71.8 18.2 L 71.9 18.8 L 72.1 19.5 L 72.2 20.2 L 72.4 20.9 L 72.6 21.6 L 72.7 22.2 L 72.9 22.9 L 73.0 23.6 L 73.2 24.2 L 73.3 24.9 L 73.5 25.6 L 73.6 26.2 L 73.8 26.9 L 74.0 27.5 L 74.1 28.2 L 74.3 28.8 L 74.4 29.5 L 74.6 30.1 L 74.7 30.8 L 74.9 31.4 L 75.1 32.0 L 75.2 32.7 L 75.4 33.3 L 75.5 33.9 L 75.7 34.6 L 75.8 35.2 L 76.0 35.8 L 76.1 36.4 L 76.3 37.0 L 76.5 37.7 L 76.6 38.3 L 76.8 38.9 L 76.9 39.5 L 77.1 40.1 L 77.2 40.7 L 77.4 41.3 L 77.5 41.9 L 77.7 42.5 L 77.9 43.1 L 78.0 43.7 L 78.2 44.3 L 78.3 44.9 L 78.5 45.5 L 78.6 46.1 L 78.8 46.6 L 78.9 47.2 L 79.1 47.8 L 79.3 48.4 L 79.4 48.9 L 79.6 49.5 L 79.7 50.1 L 79.9 50.6 L 80.0 51.2 L 80.2 51.8 L 80.3 52.3 L 80.5 52.9 L 80.7 53.4 L 80.8 54.0 L 81.0 54.5 L 81.1 55.1 L 81.3 55.6 L 81.4 56.2 L 81.6 56.7 L 81.8 57.3 L 81.9 57.8 L 82.1 58.3 L 82.2 58.9 L 82.4 59.4 L 82.5 59.9 L 82.7 60.4 L 82.8 61.0 L 83.0 61.5 L 83.2 62.0 L 83.3 62.5 L 83.5 63.0 L 83.6 63.5 L 83.8 64.0 L 83.9 64.5 L 84.1 65.0 L 84.2 65.5 L 84.4 66.0 L 84.6 66.5 L 84.7 67.0 L 84.9 67.5 L 85.0 68.0 L 85.2 68.5 L 85.3 69.0 L 85.5 69.5 L 85.6 69.9 L 85.8 70.4 L 86.0 70.9 L 86.1 71.4 L 86.3 71.8 L 86.4 72.3 L 86.6 72.8 L 86.7 73.2 L 86.9 73.7 L 87.1 74.2 L 87.2 74.6 L 87.4 75.1 L 87.5 75.5 L 87.7 76.0 L 87.8 76.4 L 88.0 76.9 L 88.1 77.3 L 88.3 77.8 L 88.5 78.2 L 88.6 78.6 L 88.8 79.1 L 88.9 79.5 L 89.1 79.9 L 89.2 80.3 L 89.4 80.8 L 89.5 81.2 L 89.7 81.6 L 89.9 82.0 L 90.0 82.4 L 90.2 82.9 L 90.3 83.3 L 90.5 83.7 L 90.6 84.1 L 90.8 84.5 L 90.9 84.9 L 91.1 85.3 L 91.3 85.7 L 91.4 86.1 L 91.6 86.5 L 91.7 86.9 L 91.9 87.2 L 92.0 87.6 L 92.2 88.0 L 92.3 88.4 L 92.5 88.8 L 92.7 89.2 L 92.8 89.5 L 93.0 89.9 L 93.1 90.3 L 93.3 90.6 L 93.4 91.0 L 93.6 91.4 L 93.8 91.7 L 93.9 92.1 L 94.1 92.4 L 94.2 92.8 L 94.4 93.1 L 94.5 93.5 L 94.7 93.8 L 94.8 94.2 L 95.0 94.5 L 95.2 94.9 L 95.3 95.2 L 95.5 95.5 L 95.6 95.9 L 95.8 96.2 L 95.9 96.5 L 96.1 96.8 L 96.2 97.2 L 96.4 97.5 L 96.6 97.8 L 96.7 98.1 L 96.9 98.4 L 97.0 98.7 L 97.2 99.0 L 97.3 99.4 L 97.5 99.7 L 97.6 100.0 L 97.8 100.3 L 98.0 100.6 L 98.1 100.9 L 98.3 101.1 L 98.4 101.4 L 98.6 101.7 L 98.7 102.0 L 98.9 102.3 L 99.1 102.6 L 99.2 102.9 L 99.4 103.1 L 99.5 103.4 L 99.7 103.7 L 99.8 103.9 L 100.0 104.2 L 100.1 104.5 L 100.3 104.7 L 100.5 105.0 L 100.6 105.3 L 100.8 105.5 L 100.9 105.8 L 101.1 106.0 L 101.2 106.3 L 101.4 106.5 L 101.5 106.8 L 101.7 107.0 L 101.9 107.2 L 102.0 107.5 L 102.2 107.7 L 102.3 107.9 L 102.5 108.2 L 102.6 108.4 L 102.8 108.6 L 102.9 108.8 L 103.1 109.1 L 103.3 109.3 L 103.4 109.5 L 103.6 109.7 L 103.7 109.9 L 103.9 110.1 L 104.0 110.3 L 104.2 110.6 L 104.4 110.8 L 104.5 111.0 L 104.7 111.2 L 104.8 111.3 L 105.0 111.5 L 105.1 111.7 L 105.3 111.9 L 105.4 112.1 L 105.6 112.3 L 105.8 112.5 L 105.9 112.7 L 106.1 112.8 L 106.2 113.0 L 106.4 113.2 L 106.5 113.3 L 106.7 113.5 L 106.8 113.7 L 107.0 113.8 L 107.2 114.0 L 107.3 114.2 L 107.5 114.3 L 107.6 114.5 L 107.8 114.6 L 107.9 114.8 L 108.1 114.9 L 108.2 115.1 L 108.4 115.2 L 108.6 115.3 L 108.7 115.5 L 108.9 115.6 L 109.0 115.8 L 109.2 115.9 L 109.3 116.0 L 109.5 116.1 L 109.6 116.3 L 109.8 116.4 L 110.0 116.5 L 110.1 116.6 L 110.3 116.7 L 110.4 116.8 L 110.6 117.0 L 110.7 117.1 L 110.9 117.2 L 111.1 117.3 L 111.2 117.4 L 111.4 117.5 L 111.5 117.6 L 111.7 117.7 L 111.8 117.7 L 112.0 117.8 L 112.1 117.9 L 112.3 118.0 L 112.5 118.1 L 112.6 118.2 L 112.8 118.2 L 112.9 118.3 L 113.1 118.4 L 113.2 118.5 L 113.4 118.5 L 113.5 118.6 L 113.7 118.7 L 113.9 118.7 L 114.0 118.8 L 114.2 118.8 L 114.3 118.9 L 114.5 118.9 L 114.6 119.0 L 114.8 119.0 L 114.9 119.1 L 115.1 119.1 L 115.3 119.2 L 115.4 119.2 L 115.6 119.2 L 115.7 119.3 L 115.9 119.3 L 116.0 119.3 L 116.2 119.4 L 116.4 119.4 L 116.5 119.4 L 116.7 119.4 L 116.8 119.5 L 117.0 119.5 L 117.1 119.5 L 117.3 119.5 L 117.4 119.5 L 117.6 119.5 L 117.8 119.5 L 117.9 119.5" clip-path="url(#tikz-decreasing-__clipPath-1)"/>
+</svg>
