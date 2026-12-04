@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-inequalities" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-inequalities" label="sec-inequalities" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Polynomial Inequalities</title>
 
   <introduction xml:id="inequalities-intro">
@@ -40,7 +40,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-solutions_to_inequalities">
+  <subsection xml:id="subsec-solutions_to_inequalities" label="subsec-solutions_to_inequalities">
     <title>Solutions to Inequalities</title>
     <p>
       First we start with what it means to be a solution to an inequality.
@@ -88,7 +88,7 @@
     </p>
   </subsection>
 
-  <subsection xml:id="subsec-alg_solutions_polynomial_ineq">
+  <subsection xml:id="subsec-alg_solutions_polynomial_ineq" label="subsec-alg_solutions_polynomial_ineq">
     <title>Solving Polynomial Inequalities Algebraically</title>
     <p>
       The first method is purely algebraic.
@@ -258,7 +258,7 @@
     
   </subsection>
 
-  <subsection xml:id="subsec-solving_polynomial_ineq_graphically">
+  <subsection xml:id="subsec-solving_polynomial_ineq_graphically" label="subsec-solving_polynomial_ineq_graphically">
     <title>Solving Polynomial Inequalities Graphically</title>
     <p>
       Solving polynomial inequalities graphically is significantly simpler.
@@ -318,7 +318,7 @@
 
   <xi:include href="./worksheets/wksht-inequalities.ptx"/>
 
-  <exercises xml:id="exercises-inequalities" component="web">
+  <exercises xml:id="exercises-inequalities" label="exercises-inequalities" component="web">
     <exercisegroup>
       <title>Solving Polynomial Inequalities Algebraically</title>
       <introduction>

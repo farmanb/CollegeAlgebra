@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-cartesian_coordinates" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-cartesian_coordinates" label="sec-cartesian_coordinates" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Cartesian Coordinates</title>
 
   <introduction xml:id="cartesian_coordinates-intro">
@@ -14,7 +14,7 @@
   <!-- Preview Activity -->
   <!-- <xi:include href="previews/city.ptx"/> -->
 
-  <subsection xml:id="subsec-the_cartesian_plane">
+  <subsection xml:id="subsec-the_cartesian_plane" label="subsec-the_cartesian_plane">
     <title>The Cartesian Plane</title>
     <definition xml:id="def-cartesian_plane">
       <statement>
@@ -112,7 +112,7 @@
     <xi:include href="worksheets/wksht-cartesian_coordinates.ptx"/>
   </subsection>
 
-  <exercises xml:id="exercises-cartesian_coordinates" component="web">
+  <exercises xml:id="exercises-cartesian_coordinates" label="exercises-cartesian_coordinates" component="web">
     <exercise xml:id="exercise-cartesian_coordinates-plot_points">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

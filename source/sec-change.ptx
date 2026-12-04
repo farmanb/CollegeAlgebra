@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-avg_roc" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-avg_roc" label="sec-avg_roc" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Measures of Change</title>
   <introduction>
     <p>
@@ -11,7 +11,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-intervals_of_increase_and_decrease">
+  <subsection xml:id="subsec-intervals_of_increase_and_decrease" label="subsec-intervals_of_increase_and_decrease">
     <title>Intervals of Increase and Decrease</title>
 
     <p>
@@ -320,7 +320,7 @@
     </worksheet>
   </subsection>
   
-  <subsection xml:id="subsec-average_rate_of_change">
+  <subsection xml:id="subsec-average_rate_of_change" label="subsec-average_rate_of_change">
     <title>Average Rate of Change</title>
 
     <p>
@@ -527,7 +527,7 @@
 
   <xi:include href="worksheets/wksht-change.ptx"/>
 
-  <exercises xml:id="exercises-avg_roc" component="web">
+  <exercises xml:id="exercises-avg_roc" label="exercises-avg_roc" component="web">
     <introduction>
       <p>
 	Find the average rate of change for the given function over the given interval.

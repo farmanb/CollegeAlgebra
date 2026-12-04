@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-perp_parallel" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-perp_parallel" label="sec-perp_parallel" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Parallel and Perpendicular Lines</title>
 
   <introduction>
@@ -10,7 +10,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-parallel">
+  <subsection xml:id="subsec-parallel" label="subsec-parallel">
     <title>Parallel Lines</title>
     <definition xml:id="def-parallel">
       <title>Parallel Lines</title>
@@ -160,7 +160,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-perpendicular">
+  <subsection xml:id="subsec-perpendicular" label="subsec-perpendicular">
     <title>Perpendicular Lines</title>
 
     <definition xml:id="def-perpendicular">
@@ -320,7 +320,7 @@
   
   <xi:include href="worksheets/wksht-perp_parallel.ptx"/>
 
-  <exercises xml:id="exercises-perp_parallel" component="web">
+  <exercises xml:id="exercises-perp_parallel" label="exercises-perp_parallel" component="web">
     <exercise>
       <introduction>
 	<p>

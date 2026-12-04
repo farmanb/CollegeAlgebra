@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-roots_quadratics" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-roots_quadratics" label="sec-roots_quadratics" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Roots of Quadratic Functions</title>
 
   <introduction>
@@ -12,7 +12,7 @@
     </p>
   </introduction>
   
-  <subsection xml:id="subsec-the_quadratic_formula">
+  <subsection xml:id="subsec-the_quadratic_formula" label="subsec-the_quadratic_formula">
     <title>The Quadratic Formula</title>
     
     <definition>
@@ -171,7 +171,7 @@
 
   </subsection>
 
-    <worksheet xml:id="wksht-roots_quadratics-factoring" component="notes">
+    <worksheet xml:id="wksht-roots_quadratics-factoring" label="wksht-roots_quadratics-factoring" component="notes">
       <title>Factoring with the Quadratic Formula</title>
       <example>
 	<task workspace="4in">
@@ -193,7 +193,7 @@
     </worksheet>
     
     
-  <subsection xml:id="subsec-the_discriminant_and_x_intercepts">
+  <subsection xml:id="subsec-the_discriminant_and_x_intercepts" label="subsec-the_discriminant_and_x_intercepts">
     <title>The Discriminant and <m>x</m>-Intercepts</title>
     <p>
       On the geometric side, the discriminant tells us how many <m>x</m>-intercepts the graph of <m>y = ax^2 + bx + c</m> has.
@@ -267,7 +267,7 @@
 
   </subsection>
 
-    <worksheet xml:id="wksht-roots_quadratics-x_intercepts" component="notes">
+    <worksheet xml:id="wksht-roots_quadratics-x_intercepts" label="wksht-roots_quadratics-x_intercepts" component="notes">
       <title>Finding <m>x</m>-Intercepts</title>
       <example>
 	<task workspace="4in">
@@ -289,7 +289,7 @@
     </worksheet>
 
 
-<subsection xml:id="subsec-graphing_quadratics">
+<subsection xml:id="subsec-graphing_quadratics" label="subsec-graphing_quadratics">
   <title>Graphing Quadratics</title>
 
   <p>
@@ -339,7 +339,7 @@
 
 <xi:include href="worksheets/wksht-roots_quadratics.ptx"/>
 
-<exercises xml:id="exercises-roots_quadratics" component="web">
+<exercises xml:id="exercises-roots_quadratics" label="exercises-roots_quadratics" component="web">
   <introduction>
     <p>
       Sketch a graph of each of the quadratic functions below.

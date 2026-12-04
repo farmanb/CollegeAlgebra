@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-alg_comb_functions"  xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-alg_comb_functions" label="sec-alg_comb_functions"  xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Algebraic Combinations of Functions</title>
   <introduction xml:id="alg_comb_functions-intro">
     <p>
@@ -8,7 +8,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-sum_diff_functions">
+  <subsection xml:id="subsec-sum_diff_functions" label="subsec-sum_diff_functions">
     <title>Sums and Differences of Functions</title>
 
     <definition xml:id="def-sum_functions">
@@ -183,7 +183,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-products_and_ratios_of_functions">
+  <subsection xml:id="subsec-products_and_ratios_of_functions" label="subsec-products_and_ratios_of_functions">
     <title>Products and Ratios of Functions</title>
 
     <definition xml:id="def-product_functions">
@@ -364,7 +364,7 @@
 
   <xi:include href="worksheets/wksht-algebraic_function_ops.ptx"/>
 
-  <exercises xml:id="exercises-alg_comb_functions" component="web">
+  <exercises xml:id="exercises-alg_comb_functions" label="exercises-alg_comb_functions" component="web">
     <introduction>
       <p>
 	For each of the functions below, find an expression for the algebraic combination.

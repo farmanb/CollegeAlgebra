@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<section xml:id="sec-midpoint" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-midpoint" label="sec-midpoint" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>The Midpoint Formula</title>
 
   <introduction xml:id="midpoint-intro">
@@ -9,7 +9,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-midpoint_one_dimension">
+  <subsection xml:id="subsec-midpoint_one_dimension" label="subsec-midpoint_one_dimension">
     <title>Midpoint in One Dimension</title>
     <definition xml:id="def-1_midpoint">
       <statement>
@@ -62,7 +62,7 @@
     </remark>
   </subsection>
 
-  <subsection xml:id="subsec-midpoint_in_two_dimensions">
+  <subsection xml:id="subsec-midpoint_in_two_dimensions" label="subsec-midpoint_in_two_dimensions">
     <title>Midpoint in Two Dimensions</title>
     <p>
       Similar to the distance formula, we can find the midpoint of a line segment between the points <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> in the Cartesian plane using a triangle.
@@ -184,7 +184,7 @@
 
   <xi:include href="worksheets/wksht-midpoint.ptx"/>
 
-  <exercises xml:id="exercises-midpoint" component="web">
+  <exercises xml:id="exercises-midpoint" label="exercises-midpoint" component="web">
     <exercise xml:id="exercise-midpoint-1">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

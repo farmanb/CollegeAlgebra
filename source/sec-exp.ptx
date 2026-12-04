@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<section xml:id="sec-exponentials" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-exponentials" label="sec-exponentials" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>The Exponential Function</title>
 
   <introduction>
@@ -16,7 +16,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-properties_of_the_exponential_function">
+  <subsection xml:id="subsec-properties_of_the_exponential_function" label="subsec-properties_of_the_exponential_function">
     <title>Properties of the Exponential Function</title>
 
     <p>
@@ -144,7 +144,7 @@
     </theorem>
   </subsection>
 
-  <subsection xml:id="subsec-the_graph_of_the_exponential_function">
+  <subsection xml:id="subsec-the_graph_of_the_exponential_function" label="subsec-the_graph_of_the_exponential_function">
     <title>The Graph of the Exponential Function</title>
     <p>
       The graph of the exponential function is provided below.
@@ -174,7 +174,7 @@
 
   <xi:include href="worksheets/wksht-exp.ptx"/>
 
-  <exercises xml:id="exercises-exponentials" component="web">
+  <exercises xml:id="exercises-exponentials" label="exercises-exponentials" component="web">
     <introduction>
       <p>
 	Use the <xref ref="thm-properties_exp" text="title"/> to rewrite each equation so there is only <alert>one</alert> exponential term.

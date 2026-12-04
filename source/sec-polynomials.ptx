@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-polynomial_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-polynomial_functions" label="sec-polynomial_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Polynomial Functions</title>
 
   <introduction>
@@ -12,7 +12,7 @@
     </p>
   </introduction>
   
-  <subsection xml:id="subsec-roots_of_polynomials">
+  <subsection xml:id="subsec-roots_of_polynomials" label="subsec-roots_of_polynomials">
     <title>Roots of Polynomials</title>
     <definition>
       <title>Polynomial Function</title>
@@ -146,7 +146,7 @@
 
   </subsection>
 
-    <worksheet xml:id="wksht-polynomials-factoring_from_roots" component="notes">
+    <worksheet xml:id="wksht-polynomials-factoring_from_roots" label="wksht-polynomials-factoring_from_roots" component="notes">
       <title>Factoring from Roots</title>
       <page>
 	<example>
@@ -160,7 +160,7 @@
       </page>
     </worksheet>
     
-  <subsection xml:id="subsec-multiplicity_of_roots">
+  <subsection xml:id="subsec-multiplicity_of_roots" label="subsec-multiplicity_of_roots">
     <title>Multiplicity of Roots</title>
     <p>
       Another important observation is the roots in the list <m>r_1, r_2, \ldots, r_n</m> may not necessarily be distinct.
@@ -200,7 +200,7 @@
 
   </subsection>
 
-    <worksheet xml:id="wksht-polynomials-finding_multiplicities" component="notes">
+    <worksheet xml:id="wksht-polynomials-finding_multiplicities" label="wksht-polynomials-finding_multiplicities" component="notes">
       <title>Finding Multiplicities</title>
       <page>
 	<example>
@@ -219,7 +219,7 @@
       </page>
     </worksheet>
     
-  <subsection xml:id="subsec-complex_roots">
+  <subsection xml:id="subsec-complex_roots" label="subsec-complex_roots">
     <title>Complex Roots</title>
     <p>
       Finally, we note the roots of a polynomial may not always be real numbers.
@@ -285,7 +285,7 @@
     
   </subsection>
 
-  <subsection xml:id="subsec-rational_roots">
+  <subsection xml:id="subsec-rational_roots" label="subsec-rational_roots">
     <title>Rational Roots</title>
     <question>
       <p>
@@ -343,7 +343,7 @@
 
   </subsection>
 
-    <worksheet xml:id="wksht-polynomials-finding_rational_roots" component="notes">
+    <worksheet xml:id="wksht-polynomials-finding_rational_roots" label="wksht-polynomials-finding_rational_roots" component="notes">
       <title>Finding Rational Roots</title>
       <page>
 	<example xml:id="example-rational_root-notes">
@@ -364,7 +364,7 @@
 
   <xi:include href="worksheets/wksht-polynomials.ptx"/>
 
-  <exercises xml:id="exercises-polynomial_functions" component="web">
+  <exercises xml:id="exercises-polynomial_functions" label="exercises-polynomial_functions" component="web">
     <introduction>
       <p>
 	Use the <xref ref="thm-rational_root" text="title"/> to find all rational roots of the following polynomials.

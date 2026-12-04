@@ -3,7 +3,7 @@
 <!-- It omits the license statement of the book, since the manual -->
 <!-- is not distributed under that license.                       -->
 
-<frontmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="frontmatter">
+<frontmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="frontmatter" label="frontmatter">
   <bibinfo>
     <author>
       <personname>Blake Farman</personname>
@@ -26,7 +26,7 @@
     <titlepage-items/>
   </titlepage>
 
-  <colophon xml:id="frontmatter-colophon">
+  <colophon xml:id="frontmatter-colophon" label="frontmatter-colophon">
     <colophon-items/>
   </colophon>
 </frontmatter>

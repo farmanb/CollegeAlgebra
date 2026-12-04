@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-circles" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-circles" label="sec-circles" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Circles</title>
 
   <p>
@@ -97,7 +97,7 @@
 
   <xi:include href="worksheets/wksht-circles.ptx"/>
 
-  <exercises xml:id="exercises-circles" component="web">
+  <exercises xml:id="exercises-circles" label="exercises-circles" component="web">
     <exercise xml:id="exercise-circles-equation_from_radius_and_center">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

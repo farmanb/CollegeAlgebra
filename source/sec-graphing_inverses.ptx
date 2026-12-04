@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-graphing_inverse_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-graphing_inverse_functions" label="sec-graphing_inverse_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Graphing Inverse Functions</title>
   
-  <subsection xml:id="subsec-a_little_symmetry">
+  <subsection xml:id="subsec-a_little_symmetry" label="subsec-a_little_symmetry">
     <title>A Little Symmetry</title>
     <p>
       Assume <m>A, B \subseteq \R</m> and <m>f \colon A \to B</m> is a function with inverse <m>f^{-1} \colon B \to A</m>.
@@ -45,7 +45,7 @@
     </theorem>
   </subsection>
 
-  <subsection xml:id="subsec-horizontal_line_test">
+  <subsection xml:id="subsec-horizontal_line_test" label="subsec-horizontal_line_test">
     <title>The Horizontal Line Test</title>
     <p>
       The importance of <xref ref="thm-graph_of_inverse"/> is that it provides a geometric condition for testing whether a function is invertible.
@@ -195,7 +195,7 @@
     </example>
   </subsection>
 
-  <subsection xml:id="subsec-root_functions">
+  <subsection xml:id="subsec-root_functions" label="subsec-root_functions">
     <title>Root Functions</title>
     <p>
       A useful consequence of <xref ref="thm-horizontal_line_test" text="title"/> is that we may define functions with rational exponents.
@@ -236,7 +236,7 @@
 
   <xi:include href="./worksheets/wksht-graphing_inverses.ptx"/>
 
-  <exercises xml:id="exercises-graphing_inverse_functions" component="web">
+  <exercises xml:id="exercises-graphing_inverse_functions" label="exercises-graphing_inverse_functions" component="web">
     <introduction>
       <p>
 	For each function below, graph the inverse.

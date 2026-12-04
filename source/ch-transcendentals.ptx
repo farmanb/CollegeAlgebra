@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<chapter xml:id="ch-transcendentals" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="ch-transcendentals" label="ch-transcendentals" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Transcendental Functions</title>
 
   <xi:include href="sec-exp.ptx"/>

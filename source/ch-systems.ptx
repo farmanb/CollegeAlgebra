@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<chapter xml:id="ch-systems" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="ch-systems" label="ch-systems" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Linear Systems</title>
 
   <xi:include href="sec-systems_of_lines.ptx"/>

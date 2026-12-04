@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<section xml:id="sec-symmetry" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-symmetry" label="sec-symmetry" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Symmetry</title>
 
   <introduction xml:id="symmetry-intro">
@@ -9,7 +9,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-y_axis_symmetry">
+  <subsection xml:id="subsec-y_axis_symmetry" label="subsec-y_axis_symmetry">
     <title>Symmetry about the <m>y</m>-axis</title>
     <p>
       The first type of symmetry we are interested in is symmetry about the <m>y</m>-axis in the plane.
@@ -213,7 +213,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-origin_symmetry">
+  <subsection xml:id="subsec-origin_symmetry" label="subsec-origin_symmetry">
     <title>Origin Symmetry</title>
     <p>
       The second type of symmetry we consider is slightly more subtle than <m>y</m>-axis symmetry.
@@ -541,7 +541,7 @@
 
   <xi:include href="worksheets/wksht-symmetry.ptx"/>
 
-  <exercises xml:id="exercises-symmetry" component="web">
+  <exercises xml:id="exercises-symmetry" label="exercises-symmetry" component="web">
     <introduction>
       <p>
 	Determine whether the following functions have <m>y</m>-axis symmetry, origin symmetry, or neither.

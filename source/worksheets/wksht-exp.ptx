@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="wksht-exp" component="notes">
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="wksht-exp" label="wksht-exp" component="notes">
   <title>Worksheet: The Exponential Function</title>
   <objectives>
     <ul>

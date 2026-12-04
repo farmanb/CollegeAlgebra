@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-division" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-division" label="sec-division" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Polynomial Division</title>
-  <subsection xml:id="subsec-polynomial_long_division">
+  <subsection xml:id="subsec-polynomial_long_division" label="subsec-polynomial_long_division">
     <title>Polynomial Long Division</title>
   <p>
     Another method for finding roots that is often paired with <xref ref="thm-rational_root" text="title"/> is polynomial division.
@@ -157,7 +157,7 @@
 
   </subsection>
 
-  <worksheet xml:id="wksht-division-dividing_polynomials" component="notes">
+  <worksheet xml:id="wksht-division-dividing_polynomials" label="wksht-division-dividing_polynomials" component="notes">
     <title>Dividing Polynomials</title>
     <introduction>
       <p>
@@ -219,7 +219,7 @@
     </example>
   </worksheet>
   
-  <subsection xml:id="subsec-roots_and_factors">
+  <subsection xml:id="subsec-roots_and_factors" label="subsec-roots_and_factors">
     <title>Roots and Factors</title>
   <p>
     When paired with <xref ref="thm-rational_root" text="title"/>, polynomial long division is useful for factoring polynomials.
@@ -282,7 +282,7 @@
 
   </subsection>
 
-  <worksheet xml:id="wksht-division-factoring_with_division" component="notes">
+  <worksheet xml:id="wksht-division-factoring_with_division" label="wksht-division-factoring_with_division" component="notes">
     <title>Factoring with Division</title>
     <example>
       <introduction>
@@ -316,7 +316,7 @@
 
   <xi:include href="worksheets/wksht-division.ptx"/>
 
-  <exercises xml:id="exercises-division" component="web">
+  <exercises xml:id="exercises-division" label="exercises-division" component="web">
     <exercise>
       <introduction>
 	<p>

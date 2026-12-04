@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<chapter xml:id="ch-cartesian_plane" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="ch-cartesian_plane" label="ch-cartesian_plane" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>The Cartesian Plane</title>
 
   <!-- include sections -->

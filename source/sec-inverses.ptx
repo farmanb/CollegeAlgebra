@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-inverses" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-inverses" label="sec-inverses" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Composition Inverses</title>
   <introduction xml:id="inverses-intro">
     <p>
@@ -24,7 +24,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-identities">
+  <subsection xml:id="subsec-identities" label="subsec-identities">
     <title>Identities</title>
     <p>
       We introduced the idea of an <em>identity</em> using two familiar operations to highlight that the <alert>identity element depends on the operation.</alert>
@@ -70,7 +70,7 @@
     </p>
   </subsection>
 
-  <subsection xml:id="subsec-comp_inverses">
+  <subsection xml:id="subsec-comp_inverses" label="subsec-comp_inverses">
     <title>Composition Inverses</title>
     <p>
       The identity elements for these operations are important because they provide a method for "undoing" the operation.
@@ -183,7 +183,7 @@
     </warning>
   </subsection>
 
-  <subsection xml:id="subsec-props_invertible">
+  <subsection xml:id="subsec-props_invertible" label="subsec-props_invertible">
     <title>Properties of Invertible Functions</title>
     <p>
       For a function <m>f \colon A \to B</m> with a composition inverse, the codomain of <m>f</m> and the domain of <m>f^{-1}</m> agree.
@@ -436,7 +436,7 @@
 
   <xi:include href="./worksheets/wksht-inverses.ptx"/>
 
-  <exercises xml:id="exercises-inverses" component="web">
+  <exercises xml:id="exercises-inverses" label="exercises-inverses" component="web">
     <introduction>
       <p>
 	For each function below, determine a subset of the domain where the function is invertible.

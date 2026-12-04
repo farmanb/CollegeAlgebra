@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-linear_ineq" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-linear_ineq" label="sec-linear_ineq" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Linear and Absolute Value Inequalities</title>
 
   <introduction>
@@ -10,7 +10,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-linear_inequalities">
+  <subsection xml:id="subsec-linear_inequalities" label="subsec-linear_inequalities">
     <title>Linear Inequalities</title>
     <definition xml:id="def-linear_inequality">
       <title>Linear Inequality</title>
@@ -303,7 +303,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-absolute_value_and_inequality">
+  <subsection xml:id="subsec-absolute_value_and_inequality" label="subsec-absolute_value_and_inequality">
     <title>Absolute Value and Inequality</title>
 
     <definition xml:id="def-linear_absolute_value_inequality">
@@ -641,7 +641,7 @@
 
   <xi:include href="worksheets/wksht-linear_ineq.ptx"/>
 
-  <exercises xml:id="exercises-linear_ineq" component="web">
+  <exercises xml:id="exercises-linear_ineq" label="exercises-linear_ineq" component="web">
     <exercise>
       <statement>
 	<p>

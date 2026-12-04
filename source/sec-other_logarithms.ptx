@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-other_logarithms" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-other_logarithms" label="sec-other_logarithms" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Other Logarithmic Functions</title>
   <introduction>
     <p>
@@ -14,7 +14,7 @@
     </p>
   </introduction>
   
-  <subsection xml:id="subsec-changing_the_base_of_the_logarithm">
+  <subsection xml:id="subsec-changing_the_base_of_the_logarithm" label="subsec-changing_the_base_of_the_logarithm">
     <title>Changing the Base of the Logarithm</title>
     <definition xml:id="def-log_base_a">
       <title>The Logarithm with Base <m>a</m></title>
@@ -175,7 +175,7 @@
 
   <xi:include href="worksheets/wksht-other_logarithms.ptx"/>
 
-  <exercises xml:id="exercises-other_logarithms" component="web">
+  <exercises xml:id="exercises-other_logarithms" label="exercises-other_logarithms" component="web">
     <exercisegroup>
       <title>Solving Equations with Exponential Functions</title>
       

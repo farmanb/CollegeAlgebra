@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-sytems_of_planes" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-sytems_of_planes" label="sec-sytems_of_planes" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Three Dimensions</title>
 
   <introduction>
@@ -15,7 +15,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-systems_of_linear_equations_in_three_variables">
+  <subsection xml:id="subsec-systems_of_linear_equations_in_three_variables" label="subsec-systems_of_linear_equations_in_three_variables">
     <title>Systems of Linear Equations in Three Variables</title>
     <p>
       The same terminology and intuition from linear systems in two variables apply to systems of linear equations in three variables.
@@ -110,7 +110,7 @@
     </definition>
   </subsection>
   
-  <subsection xml:id="subsec-solving_linear_systems_with_three_equations">
+  <subsection xml:id="subsec-solving_linear_systems_with_three_equations" label="subsec-solving_linear_systems_with_three_equations">
     <title>Solving Linear Systems with Three Equations</title>
     <p>
       Fortunately, the method of substitution also generalizes naturally.
@@ -225,7 +225,7 @@
 
   <xi:include href="worksheets/wksht-systems_of_planes.ptx"/>
 
-  <exercises xml:id="exercises-sytems_of_planes" component="web">
+  <exercises xml:id="exercises-sytems_of_planes" label="exercises-sytems_of_planes" component="web">
     <introduction>
       <p>
 	Solve each system below.

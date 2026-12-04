@@ -5,7 +5,7 @@
 <!-- excercies appear in a section, and then their        -->
 <!-- solutions in the next.  Then there is an appendix    -->
 <!-- with all notation generated, and finally the index.  -->
-<backmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="meta_backmatter">
+<backmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="meta_backmatter" label="meta_backmatter">
   <title>Backmatter</title>
   
   <!-- <solutions divisional="hint"> -->
@@ -16,15 +16,15 @@
   <!--   <title>Selected Solutions</title> -->
   <!-- </solutions> -->
   
-  <appendix xml:id="appendix-list_of_symbols">
+  <appendix xml:id="appendix-list_of_symbols" label="appendix-list_of_symbols">
     <title>List of Symbols</title>
     <notation-list/>
   </appendix>
 
-  <appendix xml:id="appendix-graphs_of_basic_functions">
+  <appendix xml:id="appendix-graphs_of_basic_functions" label="appendix-graphs_of_basic_functions">
     <title>Graphs of Basic Functions</title>
 
-    <section xml:id="sec-graphs-polynomials">
+    <section xml:id="sec-graphs-polynomials" label="sec-graphs-polynomials">
       <title>Polynomials</title>
 
       <figure xml:id="fig-line">
@@ -141,7 +141,7 @@
       </figure>
     </section>
 
-    <section xml:id="sec-graphs-roots">
+    <section xml:id="sec-graphs-roots" label="sec-graphs-roots">
       <title>Roots</title>
 
       <figure xml:id="fig-sq_root">
@@ -232,7 +232,7 @@
       </figure>
     </section>
 
-    <section xml:id="sec-graphs-rational_functions">
+    <section xml:id="sec-graphs-rational_functions" label="sec-graphs-rational_functions">
       <title>Rational Functions</title>
 
       <figure xml:id="fig-1_x">
@@ -358,7 +358,7 @@
       </figure>
     </section>
     
-    <section xml:id="sec-graphs-miscellaneous_functions">
+    <section xml:id="sec-graphs-miscellaneous_functions" label="sec-graphs-miscellaneous_functions">
       <title>Miscellaneous Functions</title>
 
       <figure xml:id="fig-abs_val">
@@ -385,16 +385,16 @@
     </section>
   </appendix>
 
-  <references xml:id="backmatter-references">
+  <references xml:id="backmatter-references" label="backmatter-references">
     <xi:include href="./meta_references.ptx"/>
   </references>
   
-  <index xml:id="backmatter-index">
+  <index xml:id="backmatter-index" label="backmatter-index">
     <title>Index</title>
     <index-list/>
   </index>
 
-  <colophon xml:id="backmatter-colophon">
+  <colophon xml:id="backmatter-colophon" label="backmatter-colophon">
     <p>
       This book was authored in <pretext/>.
     </p>

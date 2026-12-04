@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<section xml:id="sec-other_exponentials" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-other_exponentials" label="sec-other_exponentials" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Other Exponential Functions</title>
 
   <introduction>
@@ -9,7 +9,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-changing_the_base_of_the_exponential">
+  <subsection xml:id="subsec-changing_the_base_of_the_exponential" label="subsec-changing_the_base_of_the_exponential">
     <title>Changing the Base of the Exponential</title>
     <p>
       When we defined <em>the</em> exponential function <xref ref="sec-exponentials"/>, there was nothing <em>algebraically</em> interesting about using the number <m>e</m>.
@@ -102,7 +102,7 @@
     </figure>
   </subsection>
 
-  <subsection xml:id="subsec-properties_of_exponential_functions">
+  <subsection xml:id="subsec-properties_of_exponential_functions" label="subsec-properties_of_exponential_functions">
     <title>Properties of Exponential Functions</title>
     <p>
       Unsurprisingly, all of the same properties enjoyed by <m>\exp</m> are also enjoyed by <m>\Exp{a}</m>.
@@ -204,7 +204,7 @@
 
   <xi:include href="./worksheets/wksht-other_exponentials.ptx"/>
 
-  <exercises xml:id="exercises-other_exponentials" component="web">
+  <exercises xml:id="exercises-other_exponentials" label="exercises-other_exponentials" component="web">
     <introduction>
       <p>
 	Use the properties of exponential functions to rewrite each equation so there is only <alert>one</alert> exponential term.

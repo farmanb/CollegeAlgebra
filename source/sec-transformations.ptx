@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-transformations" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-transformations" label="sec-transformations" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Graph Transformations</title>
 
   <introduction>
@@ -11,7 +11,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-vertical_translation">
+  <subsection xml:id="subsec-vertical_translation" label="subsec-vertical_translation">
     <title>Vertical Translation</title>
     
     <definition xml:id="def-vertical_translation">
@@ -118,7 +118,7 @@
     </worksheet>
   </subsection>
   
-  <subsection xml:id="subsec-horizontal_translation">
+  <subsection xml:id="subsec-horizontal_translation" label="subsec-horizontal_translation">
     <title>Horizontal Translation</title>
 
     <definition xml:id="def-horizontal_translation">
@@ -225,7 +225,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-vertical_scaling">
+  <subsection xml:id="subsec-vertical_scaling" label="subsec-vertical_scaling">
     <title>Vertical Scaling</title>
 
     <definition xml:id="def-vertical_scaling">
@@ -329,7 +329,7 @@
     </worksheet>
   </subsection>
   
-  <subsection xml:id="subsec-reflection">
+  <subsection xml:id="subsec-reflection" label="subsec-reflection">
     <title>Reflection</title>
 
     <definition xml:id="def-reflection">
@@ -432,7 +432,7 @@
     </worksheet>
   </subsection>
   
-  <subsection xml:id="subsec-horizontal_scaling">
+  <subsection xml:id="subsec-horizontal_scaling" label="subsec-horizontal_scaling">
     <title>Horizontal Scaling</title>
     
     <definition xml:id="def-horizontal_scaling">
@@ -530,7 +530,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-combining_graph_transformations">
+  <subsection xml:id="subsec-combining_graph_transformations" label="subsec-combining_graph_transformations">
     <title>Combining Graph Transformations</title>
 
     <p>
@@ -637,7 +637,7 @@
 
   <xi:include href="worksheets/wksht-transformations.ptx"/>
 
-  <exercises xml:id="exercises-transformations" component="web">
+  <exercises xml:id="exercises-transformations" label="exercises-transformations" component="web">
     
     <exercise xml:id="ex-transformations_cubic">
       <statement>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-composition" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-composition" label="sec-composition" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Composition</title>
   <introduction>
     <p>
@@ -10,7 +10,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-composition_of_functions">
+  <subsection xml:id="subsec-composition_of_functions" label="subsec-composition_of_functions">
     <title>Composition of Functions</title>
 
   <definition xml:id="def-function_comp">
@@ -236,7 +236,7 @@
 
   <xi:include href="worksheets/wksht-composition.ptx"/>
 
-  <exercises xml:id="exercises-composition" component="web">
+  <exercises xml:id="exercises-composition" label="exercises-composition" component="web">
     <introduction>
       <p>
 	Compose each pair of functions.

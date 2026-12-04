@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-sets" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-sets" label="sec-sets" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Sets</title>
 
   <introduction xml:id="sets-intro">
@@ -20,7 +20,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-representation_of_sets">
+  <subsection xml:id="subsec-representation_of_sets" label="subsec-representation_of_sets">
     <title>Representations of Sets</title>
 
     <definition xml:id="def-set">
@@ -144,7 +144,7 @@
       </solution>
     </example>
     
-    <worksheet xml:id="wksht-set_examples" component="notes">
+    <worksheet xml:id="wksht-set_examples" label="wksht-set_examples" component="notes">
       <title/>
       <page>
 	<example>
@@ -165,7 +165,7 @@
 
   </subsection>
 
-  <subsection xml:id="subsec-subsets_and_equality">
+  <subsection xml:id="subsec-subsets_and_equality" label="subsec-subsets_and_equality">
     <title>Subsets and Equality</title>
 
     <p>
@@ -321,7 +321,7 @@
     
   </subsection>
   
-  <subsection xml:id="subsec-special_sets">
+  <subsection xml:id="subsec-special_sets" label="subsec-special_sets">
     <title>Special Sets</title>
     <p>
       Certain sets appear so frequently that mathematicians use an agreed upon symbol to refer to the set.
@@ -461,7 +461,7 @@
     </p>
   </subsection>
   
-  <subsection xml:id="subsec-intervals">
+  <subsection xml:id="subsec-intervals" label="subsec-intervals">
     <title>Intervals</title>
     <p>
       A particularly special class of subsets of <m>\R</m> are the <em>intervals</em>.
@@ -677,7 +677,7 @@
     </figure>
   </subsection>
 
-  <subsection xml:id="subsec-basic_set_operations">
+  <subsection xml:id="subsec-basic_set_operations" label="subsec-basic_set_operations">
     <title>Basic Set Operations</title>
     <p>
       There are two common operations that we will frequently need to perform on sets.
@@ -734,7 +734,7 @@
       </p>
     </remark>
 
-    <worksheet xml:id="wksht-examples_union_int" component="notes">
+    <worksheet xml:id="wksht-examples_union_int" label="wksht-examples_union_int" component="notes">
       <title/>
       <page>
 	<example>
@@ -906,7 +906,7 @@
 
   <xi:include href="./worksheets/wksht-sets.ptx"/>
 
-  <exercises xml:id="exercises-sets" component="web">
+  <exercises xml:id="exercises-sets" label="exercises-sets" component="web">
     <exercise xml:id="exercise-sets-interval-notation">
       <!-- A private solution for this exercise is kept in the solutions repository (CollegeAlgebra/collegealgebra.ptx). Revise it if this exercise changes. -->
       <statement>

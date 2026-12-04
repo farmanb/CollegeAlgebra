@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-linear_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-linear_functions" label="sec-linear_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Linear Functions</title>
   
   <introduction>
@@ -10,7 +10,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-linear_functions_and_slope">
+  <subsection xml:id="subsec-linear_functions_and_slope" label="subsec-linear_functions_and_slope">
     <title>Linear Functions and Slope</title>
     <definition xml:id="def-linear_function">
       <title>Linear Function</title>
@@ -73,7 +73,7 @@
     </theorem>
   </subsection>
   
-  <subsection xml:id="subsec-graphing_linear_functions">
+  <subsection xml:id="subsec-graphing_linear_functions" label="subsec-graphing_linear_functions">
     <title>Graphing Linear Functions</title>
     <p>
       Consider a linear function <m>y = mx + b</m> with <m>m \neq 0</m>.
@@ -193,7 +193,7 @@
 
   <xi:include href="worksheets/wksht-linear_functions.ptx"/>
 
-  <exercises xml:id="exercises-linear_functions" component="web">
+  <exercises xml:id="exercises-linear_functions" label="exercises-linear_functions" component="web">
     <exercise>
       <p>
 	Determine whether the equation <m>2x + 3yx = 3xy + 7y - 4</m> represents a linear function of <m>y</m> in terms of <m>x</m>.

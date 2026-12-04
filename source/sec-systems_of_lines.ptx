@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-sytems_of_lines" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-sytems_of_lines" label="sec-sytems_of_lines" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Two Dimensions</title>
 
   <introduction>
@@ -13,7 +13,7 @@
     </p>
   </introduction>
 
-  <subsection xml:id="subsec-systems_of_linear_equations_in_two_variables">
+  <subsection xml:id="subsec-systems_of_linear_equations_in_two_variables" label="subsec-systems_of_linear_equations_in_two_variables">
     <title>Systems of Linear Equations in Two Variables</title>
     <p>
       First we begin with a rigorous definition of a linear system.
@@ -152,7 +152,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-dependent_systems">
+  <subsection xml:id="subsec-dependent_systems" label="subsec-dependent_systems">
     <title>Dependent Systems</title>
     <p>
       A slightly stranger way for a linear system in the variables <m>x</m> and <m>y</m> to have a solution is when the lines are the same.
@@ -237,7 +237,7 @@
 
   </subsection>
 
-  <subsection xml:id="subsec-consistency">
+  <subsection xml:id="subsec-consistency" label="subsec-consistency">
     <title>Consistency</title>
     <p>
       In general, a system is not guaranteed to have <em>any</em> solutions.
@@ -320,7 +320,7 @@
     </example>
   </subsection>
 
-  <subsection xml:id="subsec-characterizing_solutions">
+  <subsection xml:id="subsec-characterizing_solutions" label="subsec-characterizing_solutions">
     <title>Characterizing Solutions</title>
     <p>
       It is a surprising fact of linear algebra that this essentially characterizes the behavior of <em>every</em> linear system <mdash/> regardless of the number of variables and equations.
@@ -362,7 +362,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="finding_solutions_algebraically">
+  <subsection xml:id="finding_solutions_algebraically" label="finding_solutions_algebraically">
     <title>Finding Solutions Algebraically</title>
     <p>
       The simplest way to find solutions to a linear system in two variables is to use a method called <term>substitution</term>
@@ -413,7 +413,7 @@
 
   <xi:include href="worksheets/wksht-systems_of_lines.ptx"/>
 
-  <exercises xml:id="exercises-sytems_of_lines" component="web">
+  <exercises xml:id="exercises-sytems_of_lines" label="exercises-sytems_of_lines" component="web">
     <introduction>
       <p>
 	For each system below, sketch a graph of the lines and determine whether the system is consistent or inconsistent.

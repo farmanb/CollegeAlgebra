@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<section xml:id="sec-quadratic_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="sec-quadratic_functions" label="sec-quadratic_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Quadratic Functions</title>
 
   <introduction>
@@ -10,7 +10,7 @@
     </p>
   </introduction>
   
-  <subsection xml:id="subsec-vertex_form">
+  <subsection xml:id="subsec-vertex_form" label="subsec-vertex_form">
     <title>Vertex Form</title>
 
     <definition xml:id="def-quadratic_function">
@@ -248,7 +248,7 @@
 
   </subsection>
 
-    <worksheet xml:id="wksht-quadratic_functions-graphing_from_vertex_form" component="notes">
+    <worksheet xml:id="wksht-quadratic_functions-graphing_from_vertex_form" label="wksht-quadratic_functions-graphing_from_vertex_form" component="notes">
       <title>Graphing from Vertex Form</title>
       <example>
 	<statement>
@@ -309,7 +309,7 @@
       </example>
     </worksheet>
     
-  <subsection xml:id="subsec-the_vertex_and_concavity">
+  <subsection xml:id="subsec-the_vertex_and_concavity" label="subsec-the_vertex_and_concavity">
     <title>The Vertex and Concavity</title>
     <p>
       If we follow the vertex, we can see the first operation moves the point <m>(0,0)</m> to <m>(h,0)</m>.
@@ -383,7 +383,7 @@
     </figure>
   </subsection>
 
-  <subsection xml:id="subsec-completing_the_square">
+  <subsection xml:id="subsec-completing_the_square" label="subsec-completing_the_square">
     <title>Completing the Square</title>
     <p>
       Surprisingly, every quadratic function can be placed into vertex form.
@@ -581,7 +581,7 @@
     </worksheet>
   </subsection>
 
-  <subsection xml:id="subsec-applications_to_circles">
+  <subsection xml:id="subsec-applications_to_circles" label="subsec-applications_to_circles">
     <title>Applications to Circles</title>
     <p>
       In <xref ref="sec-circles"/> we only encountered circles in standard form.
@@ -622,7 +622,7 @@
 
   <xi:include href="worksheets/wksht-quadratic_functions.ptx"/>
 
-  <exercises xml:id="exercises-quadratic_functions" component="web">
+  <exercises xml:id="exercises-quadratic_functions" label="exercises-quadratic_functions" component="web">
     <exercisegroup>
       <title>Quadratic Functions</title>
       

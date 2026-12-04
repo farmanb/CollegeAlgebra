@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<worksheet xml:id="wksht-functions" xmlns:xi="http://www.w3.org/2001/XInclude" component="notes">
+<worksheet xml:id="wksht-functions" label="wksht-functions" xmlns:xi="http://www.w3.org/2001/XInclude" component="notes">
   <title>Functions</title>
   <objectives>
     <ul>
